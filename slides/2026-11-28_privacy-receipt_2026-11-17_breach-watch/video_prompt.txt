@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Breach Watch)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Your Breach Watch privacy receipt. Email address & IP: Keeper shares your email and IP address with business vendors for support, analytics, and payment processing, under data-protection agreements. SpyCloud breach feeds: BreachWatch is built using SpyCloud third-party dark-web data feeds to populate the breach database your hashed credentials are checked against. Hashed password data: HMAC-processed password hashes that don't match a breach are stored on BreachWatch servers alongside your anonymized BreachWatch ID. Account data retention: Keeper retains your personal information for as long as your account is active or as needed to provide services. Ad-network cookies: A third-party ad partner uses cookies to track your activity on other websites and serve you Keeper ads based on your browsing history. Aggregated usage telemetry: Keeper collects and analyzes aggregated, anonymized usage and telemetry data to operate, secure, and improve its services. Our verdict: worth knowing. BreachWatch checks your passwords against third-party breach data and stores hashed results on its servers; your email, IP, and usage data are shared with vendors, and an ad partner tracks your browsing to serve Keeper ads. Full breakdown in the carousel - follow at tos underscore monitor for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #C8102E accent lighting looks at the
+camera and says: 'Your Breach Watch privacy receipt. BreachWatch checks your passwords against third-party breach data and stores hashed results on its servers; your email, IP, and usage data are shared with vendors, and an ad partner tracks your browsing to serve Keeper ads.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.
