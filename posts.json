@@ -1,5 +1,53 @@
 [
   {
+    "id": "2026-12-01_uber-privacy-drivers",
+    "app": "Uber",
+    "accent": "#000000",
+    "headline": "Uber adds Blacklane as a covered partner",
+    "subhead": "A new chauffeur platform now shares your data umbrella.",
+    "effective": "Updated December 01, 2026",
+    "changes": [
+      "Blacklane Chauffeur App/website added as a named Uber affiliate partner.",
+      "TrendyolGo App/website remains listed alongside new addition Blacklane.",
+      "Your driver data may now extend to Blacklane's chauffeur platform."
+    ],
+    "verdict": "WORTH_KNOWING",
+    "verdict_text": "A new affiliated platform, Blacklane, is explicitly named, meaning this policy now formally covers how your data flows to a chauffeur service.",
+    "actions": [
+      "Check if you work with or interact with Blacklane services.",
+      "Review Uber's affiliate data-sharing section for full partner list.",
+      "Contact Uber support if you want to know what data Blacklane receives."
+    ],
+    "categories": [
+      {
+        "tag": "third_party_sharing",
+        "explanation": "Blacklane Chauffeur App/website was added as a named affiliate in the policy, formally extending the data-sharing framework to cover this new chauffeur platform."
+      }
+    ],
+    "date": "2026-12-01",
+    "slide_folder": "2026-12-01_uber-privacy-drivers",
+    "slide_count": 6,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_verdict.png",
+      "05_action.png",
+      "06_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/tos/2026-12-01_uber-privacy-drivers_post.json",
+    "effective_date": "2026-12-01",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": "",
+    "preview_hook": "Source: https://www.uber.com/global/en/privacy-notice-drivers-delivery-people/",
+    "key_changes": []
+  },
+  {
     "id": "2026-11-28_privacy-receipt_2026-11-17_breach-watch",
     "app": "Breach Watch",
     "doc": "Privacy Receipt",

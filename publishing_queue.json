@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-01T02:59:50Z",
+  "generated_at": "2026-12-01T04:34:05Z",
   "post_date": "2026-11-30",
   "posts": [
     {
@@ -5142,6 +5142,78 @@
       "eligible_today": false
     },
     {
+      "app": "Uber",
+      "accent": "#000000",
+      "headline": "Uber adds Blacklane as a covered partner",
+      "subhead": "A new chauffeur platform now shares your data umbrella.",
+      "effective": "Updated December 01, 2026",
+      "changes": [
+        "Blacklane Chauffeur App/website added as a named Uber affiliate partner.",
+        "TrendyolGo App/website remains listed alongside new addition Blacklane.",
+        "Your driver data may now extend to Blacklane's chauffeur platform."
+      ],
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "A new affiliated platform, Blacklane, is explicitly named, meaning this policy now formally covers how your data flows to a chauffeur service.",
+      "actions": [
+        "Check if you work with or interact with Blacklane services.",
+        "Review Uber's affiliate data-sharing section for full partner list.",
+        "Contact Uber support if you want to know what data Blacklane receives."
+      ],
+      "caption": "Uber quietly updated its Driver and Delivery Privacy Notice to add Blacklane Chauffeur App/website as a named covered platform. This matters because the privacy notice explicitly governs how your personal data — including location, trip history, and earnings — is handled across all listed platforms. By naming Blacklane, Uber is formally signaling that your data may flow to or be shared within this chauffeur affiliate. TrendyolGo also remains on the list. If you are a driver and are unsure how your data is used across Uber's partner apps, now is a good time to review the affiliate section of Uber's driver privacy notice directly.",
+      "hashtags": [
+        "uber",
+        "rideshare",
+        "privacypolicy",
+        "blacklane",
+        "driverrights",
+        "dataprivacy",
+        "tosmonitor",
+        "appupdates"
+      ],
+      "video_script": "Hey, quick heads-up for Uber drivers. Uber just updated its Driver Privacy Notice, and there is a new name on the list: Blacklane, the chauffeur platform. That means this privacy policy now formally covers how your data could flow to Blacklane's app and website. TrendyolGo is still there too. Our verdict: worth knowing, especially if you have ever used or encountered Blacklane services. It is not an alarm bell, but it is a real policy change you should be aware of. Full breakdown in the carousel — follow at tos underscore monitor for the next change.",
+      "categories": [
+        {
+          "tag": "third_party_sharing",
+          "explanation": "Blacklane Chauffeur App/website was added as a named affiliate in the policy, formally extending the data-sharing framework to cover this new chauffeur platform."
+        }
+      ],
+      "caption_rendered": "Uber quietly updated its Driver and Delivery Privacy Notice to add Blacklane Chauffeur App/website as a named covered platform. This matters because the privacy notice explicitly governs how your personal data — including location, trip history, and earnings — is handled across all listed platforms. By naming Blacklane, Uber is formally signaling that your data may flow to or be shared within this chauffeur affiliate. TrendyolGo also remains on the list. If you are a driver and are unsure how your data is used across Uber's partner apps, now is a good time to review the affiliate section of Uber's driver privacy notice directly.\n\n#uber #rideshare #privacypolicy #blacklane #driverrights #dataprivacy #tosmonitor #appupdates #TOSMonitor",
+      "id": "2026-12-01_uber-privacy-drivers",
+      "source_type": "diff",
+      "post_source": "posts/tos/2026-12-01_uber-privacy-drivers_post.json",
+      "slide_folder": "2026-12-01_uber-privacy-drivers",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-01_uber-privacy-drivers/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-01_uber-privacy-drivers/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-01_uber-privacy-drivers/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-01_uber-privacy-drivers/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-01_uber-privacy-drivers/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-01_uber-privacy-drivers/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "date": "2026-12-01",
+      "priority": 100,
+      "instagram_caption": "Uber quietly updated its Driver and Delivery Privacy Notice to add Blacklane Chauffeur App/website as a named covered platform. This matters because the privacy notice explicitly governs how your personal data — including location, trip history, and earnings — is handled across all listed platforms. By naming Blacklane, Uber is formally signaling that your data may flow to or be shared within this chauffeur affiliate. TrendyolGo also remains on the list. If you are a driver and are unsure how your data is used across Uber's partner apps, now is a good time to review the affiliate section of Uber's driver privacy notice directly.\n\n#uber #rideshare #privacypolicy #blacklane #driverrights #dataprivacy #tosmonitor #appupdates #TOSMonitor",
+      "caption_sha256": "5b578de926dd89ddadf6bfdd459ad2db8f6f5eb102c2fb7cc42bcc8c99a7507c",
+      "published": false,
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
+      "site_status": "approved",
+      "post_days": "any",
+      "eligible_today": true
+    },
+    {
       "id": "2026-09-01_two-minute-fix_2026-08-23_amazon-privacy",
       "date": "2026-09-01",
       "app": "Amazon",
@@ -7184,11 +7256,11 @@
       "eligible_today": false
     }
   ],
-  "total": 97,
-  "queued_count": 1,
+  "total": 98,
+  "queued_count": 2,
   "published_count": 67,
   "baseline_count": 6,
   "held_count": 2,
   "expired_count": 1,
-  "eligible_today_count": 0
+  "eligible_today_count": 1
 }
