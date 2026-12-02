@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (ARTE)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+ARTE broadcaster data leaked on hacking forum. Data from several ARTE services was published to a public hacking forum 576,724 unique email addresses were included in the leaked data Approximately 20% of addresses appeared alongside the owner's name ARTE VOD, Médiathèque Numérique and Educ'ARTE platform users were affected Our verdict: worth knowing. Email addresses and some names were exposed. No passwords or financial data were listed in this breach. Full breakdown in the carousel - follow at tos underscore monitor for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #E11D48 accent lighting looks at the
+camera and says: 'ARTE broadcaster data leaked on hacking forum. Email addresses and some names were exposed. No passwords or financial data were listed in this breach.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.
