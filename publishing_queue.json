@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-03T15:16:19Z",
+  "generated_at": "2026-12-03T16:24:48Z",
   "post_date": "2026-12-03",
   "posts": [
     {
@@ -5471,6 +5471,225 @@
       "eligible_today": false
     },
     {
+      "app": "FanDuel",
+      "accent": "#1493FF",
+      "headline": "FanDuel quietly expanded its privacy policy scope",
+      "subhead": "More products now covered — what does that mean for you?",
+      "effective": "Effective December 2, 2026",
+      "changes": [
+        "FanDuel Group now replaces 'FanDuel Inc. and FanDuel SG LLC' as the named entity.",
+        "Policy now explicitly covers Sportsbook, FanDuel Predicts, and Casino apps.",
+        "Skill Games and DFS site descriptions simplified; specific research URL removed.",
+        "Scope broadened to 'other FanDuel products' on both web and mobile."
+      ],
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "More products and a broader corporate entity are now covered, meaning more of your activity falls under this single policy.",
+      "actions": [
+        "Re-read the full policy if you use Sportsbook, Casino, or Predicts.",
+        "Check your data-sharing preferences in each FanDuel app's settings.",
+        "Note the new entity name if you ever need to submit a data request."
+      ],
+      "caption": "FanDuel updated its Privacy Policy on December 2, 2026, and the most notable change is scope. The policy now names 'FanDuel Group' as the responsible entity instead of the two previously listed legal entities, and it explicitly brings FanDuel Sportsbook, FanDuel Casino, and FanDuel Predicts under its umbrella for the first time. That means if you use any of those products, your data collection and disclosure practices are now governed by this single document. For everyday users, the practical takeaway is straightforward: if you assumed your Sportsbook or Casino activity was covered by a separate policy, it may not have been. Now is a good time to review your privacy settings across every FanDuel app you use.",
+      "hashtags": [
+        "fanduel",
+        "privacypolicy",
+        "sportsbetting",
+        "fantasysports",
+        "dataprivacy",
+        "tosupdate",
+        "onlinegambling",
+        "privacyrights"
+      ],
+      "video_script": "Hey, FanDuel just updated its Privacy Policy and there are a couple of things worth knowing. First, the company is now referred to as FanDuel Group instead of the two separate legal entities listed before. Second, and more importantly, the policy now explicitly covers FanDuel Sportsbook, FanDuel Casino, and FanDuel Predicts — products that weren't called out before. So more of your activity is now under one policy umbrella. Verdict: worth knowing. Full breakdown in the carousel — follow at tos underscore monitor for the next change.",
+      "categories": [
+        {
+          "tag": "third_party_sharing",
+          "explanation": "The responsible entity changed from two specific legal companies to the broader 'FanDuel Group,' which could affect which entities within that group handle or share your data."
+        }
+      ],
+      "caption_rendered": "FanDuel updated its Privacy Policy on December 2, 2026, and the most notable change is scope. The policy now names 'FanDuel Group' as the responsible entity instead of the two previously listed legal entities, and it explicitly brings FanDuel Sportsbook, FanDuel Casino, and FanDuel Predicts under its umbrella for the first time. That means if you use any of those products, your data collection and disclosure practices are now governed by this single document. For everyday users, the practical takeaway is straightforward: if you assumed your Sportsbook or Casino activity was covered by a separate policy, it may not have been. Now is a good time to review your privacy settings across every FanDuel app you use.\n\n#fanduel #privacypolicy #sportsbetting #fantasysports #dataprivacy #tosupdate #onlinegambling #privacyrights #TOSMonitor",
+      "id": "2026-12-03_fanduel-privacy",
+      "source_type": "diff",
+      "post_source": "posts/tos/2026-12-03_fanduel-privacy_post.json",
+      "slide_folder": "2026-12-03_fanduel-privacy",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-03_fanduel-privacy/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-03_fanduel-privacy/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-03_fanduel-privacy/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-03_fanduel-privacy/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-03_fanduel-privacy/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-03_fanduel-privacy/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "date": "2026-12-03",
+      "priority": 100,
+      "instagram_caption": "FanDuel updated its Privacy Policy on December 2, 2026, and the most notable change is scope. The policy now names 'FanDuel Group' as the responsible entity instead of the two previously listed legal entities, and it explicitly brings FanDuel Sportsbook, FanDuel Casino, and FanDuel Predicts under its umbrella for the first time. That means if you use any of those products, your data collection and disclosure practices are now governed by this single document. For everyday users, the practical takeaway is straightforward: if you assumed your Sportsbook or Casino activity was covered by a separate policy, it may not have been. Now is a good time to review your privacy settings across every FanDuel app you use.\n\n#fanduel #privacypolicy #sportsbetting #fantasysports #dataprivacy #tosupdate #onlinegambling #privacyrights #TOSMonitor",
+      "caption_sha256": "16669250438fe657627cbd803a71a5323c19a555831389c15bfa1fad6fc065fe",
+      "published": false,
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
+      "site_status": "approved",
+      "post_days": "any",
+      "eligible_today": true
+    },
+    {
+      "app": "Roblox",
+      "accent": "#E8232A",
+      "headline": "Roblox updates a kids privacy resource link",
+      "subhead": "A COPPA guide link quietly got a new destination",
+      "effective": "Updated December 03, 2026",
+      "changes": [
+        "A kidSAFE COPPA guide link now points to a new PDF URL",
+        "The link text changed from a raw URL to 'A Parent's Guide to COPPA'",
+        "The new PDF is dated October 2026, replacing the older web page",
+        "No changes to actual data collection or privacy practices were made"
+      ],
+      "verdict": "MINOR",
+      "verdict_text": "Only a reference link and its display text were updated. No data practices, rights, or sharing changed.",
+      "actions": [
+        "Bookmark the new COPPA guide PDF directly if you are a parent on Roblox",
+        "Check Roblox privacy settings for any child accounts you manage",
+        "No urgent action needed; this is an informational link update only"
+      ],
+      "caption": "Roblox recently updated its Privacy Policy to change a reference link in the section about children's privacy. The raw URL pointing to the kidSAFE Seal Program's COPPA page was replaced with a cleaner link titled 'A Parent's Guide to COPPA' that leads to a PDF dated October 2026. This does not change how Roblox collects, uses, or shares your data or your child's data. It is simply a maintenance update to keep a parental resource current and readable. If you are a parent with a child on Roblox, the new PDF is worth bookmarking as a plain-language guide to your child's online privacy rights.",
+      "hashtags": [
+        "roblox",
+        "kidsprivacy",
+        "COPPA",
+        "privacypolicy",
+        "parentalcontrols",
+        "onlinesafety",
+        "tosupdate"
+      ],
+      "video_script": "Hey, quick heads-up for Roblox parents. Roblox just made a small tweak to its Privacy Policy - they updated a link in the kids' privacy section. The old raw URL to a kidSAFE COPPA guide has been swapped out for a cleaner link to a fresh October 2026 PDF called A Parent's Guide to COPPA. No changes to how your data is collected or shared - this is purely a resource update. Our verdict? Minor. Full breakdown in the carousel - follow at tos underscore monitor for the next change.",
+      "categories": [],
+      "caption_rendered": "Roblox recently updated its Privacy Policy to change a reference link in the section about children's privacy. The raw URL pointing to the kidSAFE Seal Program's COPPA page was replaced with a cleaner link titled 'A Parent's Guide to COPPA' that leads to a PDF dated October 2026. This does not change how Roblox collects, uses, or shares your data or your child's data. It is simply a maintenance update to keep a parental resource current and readable. If you are a parent with a child on Roblox, the new PDF is worth bookmarking as a plain-language guide to your child's online privacy rights.\n\n#roblox #kidsprivacy #COPPA #privacypolicy #parentalcontrols #onlinesafety #tosupdate #TOSMonitor",
+      "id": "2026-12-03_roblox-privacy",
+      "source_type": "diff",
+      "post_source": "posts/tos/2026-12-03_roblox-privacy_post.json",
+      "slide_folder": "2026-12-03_roblox-privacy",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-03_roblox-privacy/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-03_roblox-privacy/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-03_roblox-privacy/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-03_roblox-privacy/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-03_roblox-privacy/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-03_roblox-privacy/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "date": "2026-12-03",
+      "priority": 100,
+      "instagram_caption": "Roblox recently updated its Privacy Policy to change a reference link in the section about children's privacy. The raw URL pointing to the kidSAFE Seal Program's COPPA page was replaced with a cleaner link titled 'A Parent's Guide to COPPA' that leads to a PDF dated October 2026. This does not change how Roblox collects, uses, or shares your data or your child's data. It is simply a maintenance update to keep a parental resource current and readable. If you are a parent with a child on Roblox, the new PDF is worth bookmarking as a plain-language guide to your child's online privacy rights.\n\n#roblox #kidsprivacy #COPPA #privacypolicy #parentalcontrols #onlinesafety #tosupdate #TOSMonitor",
+      "caption_sha256": "74af083313f1f60c4afb97ea04b5cdcffa6554a777f426400546cbb1db6c023d",
+      "published": false,
+      "publishable": false,
+      "status": "held",
+      "instagram_status": "held",
+      "site_status": "approved",
+      "hold_reason": "minor_change",
+      "post_days": "any",
+      "eligible_today": false
+    },
+    {
+      "app": "WhatsApp",
+      "accent": "#25D366",
+      "headline": "WhatsApp adds payments, events, and data plans",
+      "subhead": "New features mean new data shared with third parties.",
+      "effective": "Effective December 2, 2026",
+      "changes": [
+        "WhatsApp now collects and shares payment details if you save a card or buy a data plan.",
+        "A new Events feature stores unencrypted event info and your RSVP, visible to other attendees.",
+        "If you accept an event invite as a guest, WhatsApp may now collect your phone number.",
+        "Scheduled messages are stored encrypted on WhatsApp servers for up to 30 days until delivered."
+      ],
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "New optional features introduce real data flows to third-party providers and unencrypted event storage users should be aware of.",
+      "actions": [
+        "Skip saving payment methods in WhatsApp if you prefer not to share billing data.",
+        "Review event privacy: event details and RSVPs are not end-to-end encrypted.",
+        "Avoid using guest event links if you do not want to share your phone number with WhatsApp."
+      ],
+      "caption": "WhatsApp updated its privacy policy on December 2, 2026, adding coverage for three new optional features: in-app payments, a mobile data plan purchase option, and a group Events tool. If you save a payment method or buy a data plan through WhatsApp, your billing details and location information are shared with Meta and the relevant third-party provider. The new Events feature stores details like event names, locations, cover photos, and your RSVP response in unencrypted form, meaning WhatsApp can read them. Non-WhatsApp guests who accept an event invitation may have their phone number collected. Scheduled messages are held on WhatsApp servers for up to 30 days. These are all optional features, but you should know what data each one involves before you use them.",
+      "hashtags": [
+        "whatsapp",
+        "privacypolicy",
+        "metaprivacy",
+        "appprivacy",
+        "dataprivacy",
+        "digitalrights",
+        "techpolicy",
+        "onlinesafety"
+      ],
+      "video_script": "WhatsApp just quietly updated its privacy policy, and there are a few things worth knowing. Three new optional features are now covered: in-app payments, mobile data plan purchases, and a group Events tool. If you use payments or buy a data plan, your billing info and location get shared with Meta and third-party providers. The Events feature is unencrypted, so WhatsApp can see your event details and who responded. And if you schedule a message, it sits on WhatsApp servers for up to 30 days. These are optional, but the data flows are real. Worth knowing before you tap. Full breakdown in the carousel - follow at tos underscore monitor for the next change.",
+      "categories": [
+        {
+          "tag": "third_party_sharing",
+          "explanation": "Payment details and location information are now shared with third-party mobile data plan and payment providers when users opt into those new features."
+        },
+        {
+          "tag": "permissions",
+          "explanation": "WhatsApp may now collect the phone number of non-WhatsApp users who accept an event invitation as a guest, expanding what information is gathered from people not signed up for the service."
+        }
+      ],
+      "caption_rendered": "WhatsApp updated its privacy policy on December 2, 2026, adding coverage for three new optional features: in-app payments, a mobile data plan purchase option, and a group Events tool. If you save a payment method or buy a data plan through WhatsApp, your billing details and location information are shared with Meta and the relevant third-party provider. The new Events feature stores details like event names, locations, cover photos, and your RSVP response in unencrypted form, meaning WhatsApp can read them. Non-WhatsApp guests who accept an event invitation may have their phone number collected. Scheduled messages are held on WhatsApp servers for up to 30 days. These are all optional features, but you should know what data each one involves before you use them.\n\n#whatsapp #privacypolicy #metaprivacy #appprivacy #dataprivacy #digitalrights #techpolicy #onlinesafety #TOSMonitor",
+      "id": "2026-12-03_whatsapp-privacy",
+      "source_type": "diff",
+      "post_source": "posts/tos/2026-12-03_whatsapp-privacy_post.json",
+      "slide_folder": "2026-12-03_whatsapp-privacy",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-03_whatsapp-privacy/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-03_whatsapp-privacy/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-03_whatsapp-privacy/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-03_whatsapp-privacy/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-03_whatsapp-privacy/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-03_whatsapp-privacy/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "date": "2026-12-03",
+      "priority": 100,
+      "instagram_caption": "WhatsApp updated its privacy policy on December 2, 2026, adding coverage for three new optional features: in-app payments, a mobile data plan purchase option, and a group Events tool. If you save a payment method or buy a data plan through WhatsApp, your billing details and location information are shared with Meta and the relevant third-party provider. The new Events feature stores details like event names, locations, cover photos, and your RSVP response in unencrypted form, meaning WhatsApp can read them. Non-WhatsApp guests who accept an event invitation may have their phone number collected. Scheduled messages are held on WhatsApp servers for up to 30 days. These are all optional features, but you should know what data each one involves before you use them.\n\n#whatsapp #privacypolicy #metaprivacy #appprivacy #dataprivacy #digitalrights #techpolicy #onlinesafety #TOSMonitor",
+      "caption_sha256": "516ad71e654316d9f287c7a6be309d58ef7e75ae0a80861c6f863f01ee40730e",
+      "published": false,
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
+      "site_status": "approved",
+      "post_days": "any",
+      "eligible_today": false,
+      "waiting_reason": "one_post_per_day"
+    },
+    {
       "id": "2026-09-01_two-minute-fix_2026-08-23_amazon-privacy",
       "date": "2026-09-01",
       "app": "Amazon",
@@ -7513,11 +7732,11 @@
       "eligible_today": false
     }
   ],
-  "total": 101,
-  "queued_count": 1,
+  "total": 104,
+  "queued_count": 3,
   "published_count": 68,
   "baseline_count": 6,
-  "held_count": 2,
+  "held_count": 3,
   "expired_count": 1,
-  "eligible_today_count": 0
+  "eligible_today_count": 1
 }

@@ -1,5 +1,151 @@
 [
   {
+    "id": "2026-12-03_whatsapp-privacy",
+    "app": "WhatsApp",
+    "accent": "#25D366",
+    "headline": "WhatsApp adds payments, events, and data plans",
+    "subhead": "New features mean new data shared with third parties.",
+    "effective": "Effective December 2, 2026",
+    "changes": [
+      "WhatsApp now collects and shares payment details if you save a card or buy a data plan.",
+      "A new Events feature stores unencrypted event info and your RSVP, visible to other attendees.",
+      "If you accept an event invite as a guest, WhatsApp may now collect your phone number.",
+      "Scheduled messages are stored encrypted on WhatsApp servers for up to 30 days until delivered."
+    ],
+    "verdict": "WORTH_KNOWING",
+    "verdict_text": "New optional features introduce real data flows to third-party providers and unencrypted event storage users should be aware of.",
+    "actions": [
+      "Skip saving payment methods in WhatsApp if you prefer not to share billing data.",
+      "Review event privacy: event details and RSVPs are not end-to-end encrypted.",
+      "Avoid using guest event links if you do not want to share your phone number with WhatsApp."
+    ],
+    "categories": [
+      {
+        "tag": "third_party_sharing",
+        "explanation": "Payment details and location information are now shared with third-party mobile data plan and payment providers when users opt into those new features."
+      },
+      {
+        "tag": "permissions",
+        "explanation": "WhatsApp may now collect the phone number of non-WhatsApp users who accept an event invitation as a guest, expanding what information is gathered from people not signed up for the service."
+      }
+    ],
+    "date": "2026-12-03",
+    "slide_folder": "2026-12-03_whatsapp-privacy",
+    "slide_count": 6,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_verdict.png",
+      "05_action.png",
+      "06_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/tos/2026-12-03_whatsapp-privacy_post.json",
+    "effective_date": "2026-12-03",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": "",
+    "preview_hook": "Source: https://raw.githubusercontent.com/OpenTermsArchive/pga-versions/main/WhatsApp/Privacy%20Policy.md",
+    "key_changes": []
+  },
+  {
+    "id": "2026-12-03_roblox-privacy",
+    "app": "Roblox",
+    "accent": "#E8232A",
+    "headline": "Roblox updates a kids privacy resource link",
+    "subhead": "A COPPA guide link quietly got a new destination",
+    "effective": "Updated December 03, 2026",
+    "changes": [
+      "A kidSAFE COPPA guide link now points to a new PDF URL",
+      "The link text changed from a raw URL to 'A Parent's Guide to COPPA'",
+      "The new PDF is dated October 2026, replacing the older web page",
+      "No changes to actual data collection or privacy practices were made"
+    ],
+    "verdict": "MINOR",
+    "verdict_text": "Only a reference link and its display text were updated. No data practices, rights, or sharing changed.",
+    "actions": [
+      "Bookmark the new COPPA guide PDF directly if you are a parent on Roblox",
+      "Check Roblox privacy settings for any child accounts you manage",
+      "No urgent action needed; this is an informational link update only"
+    ],
+    "categories": [],
+    "date": "2026-12-03",
+    "slide_folder": "2026-12-03_roblox-privacy",
+    "slide_count": 6,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_verdict.png",
+      "05_action.png",
+      "06_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/tos/2026-12-03_roblox-privacy_post.json",
+    "effective_date": "2026-12-03",
+    "site_status": "approved",
+    "instagram_status": "held",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": "",
+    "preview_hook": "Source: https://raw.githubusercontent.com/OpenTermsArchive/contrib-versions/main/Roblox/Privacy%20Policy.md",
+    "key_changes": []
+  },
+  {
+    "id": "2026-12-03_fanduel-privacy",
+    "app": "FanDuel",
+    "accent": "#1493FF",
+    "headline": "FanDuel quietly expanded its privacy policy scope",
+    "subhead": "More products now covered \u2014 what does that mean for you?",
+    "effective": "Effective December 2, 2026",
+    "changes": [
+      "FanDuel Group now replaces 'FanDuel Inc. and FanDuel SG LLC' as the named entity.",
+      "Policy now explicitly covers Sportsbook, FanDuel Predicts, and Casino apps.",
+      "Skill Games and DFS site descriptions simplified; specific research URL removed.",
+      "Scope broadened to 'other FanDuel products' on both web and mobile."
+    ],
+    "verdict": "WORTH_KNOWING",
+    "verdict_text": "More products and a broader corporate entity are now covered, meaning more of your activity falls under this single policy.",
+    "actions": [
+      "Re-read the full policy if you use Sportsbook, Casino, or Predicts.",
+      "Check your data-sharing preferences in each FanDuel app's settings.",
+      "Note the new entity name if you ever need to submit a data request."
+    ],
+    "categories": [
+      {
+        "tag": "third_party_sharing",
+        "explanation": "The responsible entity changed from two specific legal companies to the broader 'FanDuel Group,' which could affect which entities within that group handle or share your data."
+      }
+    ],
+    "date": "2026-12-03",
+    "slide_folder": "2026-12-03_fanduel-privacy",
+    "slide_count": 6,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_verdict.png",
+      "05_action.png",
+      "06_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/tos/2026-12-03_fanduel-privacy_post.json",
+    "effective_date": "2026-12-03",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": "",
+    "preview_hook": "Source: https://www.fanduel.com/privacy",
+    "key_changes": []
+  },
+  {
     "id": "2026-12-01_uber-privacy-drivers",
     "app": "Uber",
     "accent": "#000000",

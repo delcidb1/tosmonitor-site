@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (FanDuel)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Hey, FanDuel just updated its Privacy Policy and there are a couple of things worth knowing. First, the company is now referred to as FanDuel Group instead of the two separate legal entities listed before. Second, and more importantly, the policy now explicitly covers FanDuel Sportsbook, FanDuel Casino, and FanDuel Predicts — products that weren't called out before. So more of your activity is now under one policy umbrella. Verdict: worth knowing. Full breakdown in the carousel — follow at tos underscore monitor for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #1493FF accent lighting looks at the
+camera and says: 'FanDuel quietly expanded its privacy policy scope. More products and a broader corporate entity are now covered, meaning more of your activity falls under this single policy.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.

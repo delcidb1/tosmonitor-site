@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Roblox)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Hey, quick heads-up for Roblox parents. Roblox just made a small tweak to its Privacy Policy - they updated a link in the kids' privacy section. The old raw URL to a kidSAFE COPPA guide has been swapped out for a cleaner link to a fresh October 2026 PDF called A Parent's Guide to COPPA. No changes to how your data is collected or shared - this is purely a resource update. Our verdict? Minor. Full breakdown in the carousel - follow at tos underscore monitor for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #E8232A accent lighting looks at the
+camera and says: 'Roblox updates a kids privacy resource link. Only a reference link and its display text were updated. No data practices, rights, or sharing changed.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.
