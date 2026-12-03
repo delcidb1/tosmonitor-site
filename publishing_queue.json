@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-03T16:39:10Z",
+  "generated_at": "2026-12-03T17:29:27Z",
   "post_date": "2026-12-03",
   "posts": [
     {
@@ -5535,13 +5535,16 @@
       "priority": 100,
       "instagram_caption": "FanDuel updated its Privacy Policy on December 2, 2026, and the most notable change is scope. The policy now names 'FanDuel Group' as the responsible entity instead of the two previously listed legal entities, and it explicitly brings FanDuel Sportsbook, FanDuel Casino, and FanDuel Predicts under its umbrella for the first time. That means if you use any of those products, your data collection and disclosure practices are now governed by this single document. For everyday users, the practical takeaway is straightforward: if you assumed your Sportsbook or Casino activity was covered by a separate policy, it may not have been. Now is a good time to review your privacy settings across every FanDuel app you use.\n\n#fanduel #privacypolicy #sportsbetting #fantasysports #dataprivacy #tosupdate #onlinegambling #privacyrights #TOSMonitor",
       "caption_sha256": "16669250438fe657627cbd803a71a5323c19a555831389c15bfa1fad6fc065fe",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-03T16:35:25Z",
+      "instagram_post_id": "17899071234684585",
+      "instagram_permalink": "https://www.instagram.com/p/Dgfkkz6IPMT/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "app": "Roblox",
@@ -5687,7 +5690,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-09-01_two-minute-fix_2026-08-23_amazon-privacy",
@@ -7733,10 +7736,10 @@
     }
   ],
   "total": 104,
-  "queued_count": 3,
-  "published_count": 68,
+  "queued_count": 2,
+  "published_count": 69,
   "baseline_count": 6,
   "held_count": 3,
   "expired_count": 1,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
