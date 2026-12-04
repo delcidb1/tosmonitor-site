@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-03T20:31:41Z",
-  "post_date": "2026-12-03",
+  "generated_at": "2026-12-04T08:40:00Z",
+  "post_date": "2026-12-04",
   "posts": [
     {
       "app": "Flock Safety",
@@ -5689,8 +5689,7 @@
       "instagram_status": "queued",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "eligible_today": true
     },
     {
       "id": "2026-09-01_two-minute-fix_2026-08-23_amazon-privacy",
@@ -7741,5 +7740,5 @@
   "baseline_count": 6,
   "held_count": 3,
   "expired_count": 1,
-  "eligible_today_count": 0
+  "eligible_today_count": 1
 }
