@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-04T22:02:03Z",
+  "generated_at": "2026-12-04T22:44:09Z",
   "post_date": "2026-12-04",
   "posts": [
     {
@@ -5683,13 +5683,101 @@
       "priority": 100,
       "instagram_caption": "WhatsApp updated its privacy policy on December 2, 2026, adding coverage for three new optional features: in-app payments, a mobile data plan purchase option, and a group Events tool. If you save a payment method or buy a data plan through WhatsApp, your billing details and location information are shared with Meta and the relevant third-party provider. The new Events feature stores details like event names, locations, cover photos, and your RSVP response in unencrypted form, meaning WhatsApp can read them. Non-WhatsApp guests who accept an event invitation may have their phone number collected. Scheduled messages are held on WhatsApp servers for up to 30 days. These are all optional features, but you should know what data each one involves before you use them.\n\n#whatsapp #privacypolicy #metaprivacy #appprivacy #dataprivacy #digitalrights #techpolicy #onlinesafety #TOSMonitor",
       "caption_sha256": "516ad71e654316d9f287c7a6be309d58ef7e75ae0a80861c6f863f01ee40730e",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-04T16:34:56Z",
+      "instagram_post_id": "17991799440083226",
+      "instagram_permalink": "https://www.instagram.com/p/DgiJTd0kYbC/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
+    },
+    {
+      "id": "2026-12-04_breach_lifestance",
+      "date": "2026-12-04",
+      "app": "LifeStance",
+      "doc": "Data Breach",
+      "post_type": "data_breach",
+      "source_doc": "https://haveibeenpwned.com/PwnedWebsites#LifeStance",
+      "breach_source": "Have I Been Pwned",
+      "breach_record_id": "LifeStance",
+      "accent": "#E11D48",
+      "effective": "Reported 2026-12-02",
+      "categories": [],
+      "breach_evidence": [
+        "Organisation: LifeStance",
+        "Listed by: Have I Been Pwned on 2026-12-02",
+        "Website: lifestance.com",
+        "Date(s) of breach: 2026-12-01",
+        "People affected: 1,683,676 email addresses were in the leaked data",
+        "Data exposed: Appointments, Customer feedback, Email addresses, Health insurance information, Names, Personal health data, Phone numbers, Support tickets, Survey results",
+        "Details: In December 2026, the Redwire ransomware group published data they claimed to have obtained from LifeStance Health . The group sent emails directly to patients of the mental and behavioural health services provider, claiming the company had not paid a ransom and directing recipients to a website where the data had been published. The data contained 1.7M unique email addresses belonging to patients and staff, alongside names, phone numbers, healthcare providers, insurance carriers and appointment dates. The leak also included hundreds of thousands of survey responses, patient reviews and support tickets, some containing sensitive personal information."
+      ],
+      "materiality": "1,683,676 accounts in HIBP",
+      "headline": "LifeStance Health patient data leaked publicly",
+      "subhead": "Ransomware group published mental health patient records online",
+      "changes": [
+        "Redwire ransomware group published data claimed from LifeStance Health.",
+        "1.7 million unique email addresses belonging to patients and staff exposed.",
+        "Personal health data, insurance carriers, and appointment dates were leaked.",
+        "Hundreds of thousands of survey responses, patient reviews, and support tickets included."
+      ],
+      "verdict": "IMPORTANT",
+      "verdict_text": "Health data, insurance information, and over 1.6 million people are affected. This is serious.",
+      "actions": [
+        "Watch for phishing emails referencing your LifeStance appointments or insurance.",
+        "Contact your insurance carrier to flag potential fraud on your account.",
+        "Consider a credit or identity monitoring alert given the data exposed."
+      ],
+      "caption": "If you are or were a patient at LifeStance Health, your personal information may now be publicly available online. In December 2026, a ransomware group called Redwire claimed LifeStance did not pay a ransom and published the stolen data. Over 1.7 million email addresses were exposed, along with names, phone numbers, healthcare providers, insurance carriers, appointment dates, survey responses, patient reviews, and support tickets. The group even emailed patients directly to tell them. Because this involves mental and behavioural health records, the sensitivity of this breach is high. Take steps now to protect yourself from targeted scams. Source: Have I Been Pwned",
+      "hashtags": [
+        "DataBreach",
+        "LifeStance",
+        "HealthData",
+        "MentalHealth",
+        "Ransomware",
+        "PrivacyAlert",
+        "CyberSecurity",
+        "PatientPrivacy"
+      ],
+      "approved": false,
+      "draft": true,
+      "approval_note": "AI-drafted from the breach record; bullets passed the grounding guard. Breach posts always need approval - check the source link first.",
+      "caption_rendered": "If you are or were a patient at LifeStance Health, your personal information may now be publicly available online. In December 2026, a ransomware group called Redwire claimed LifeStance did not pay a ransom and published the stolen data. Over 1.7 million email addresses were exposed, along with names, phone numbers, healthcare providers, insurance carriers, appointment dates, survey responses, patient reviews, and support tickets. The group even emailed patients directly to tell them. Because this involves mental and behavioural health records, the sensitivity of this breach is high. Take steps now to protect yourself from targeted scams. Source: Have I Been Pwned\n\n#DataBreach #LifeStance #HealthData #MentalHealth #Ransomware #PrivacyAlert #CyberSecurity #PatientPrivacy #TOSMonitor",
+      "source_type": "breach",
+      "post_source": "posts/breaches/2026-12-04_breach_lifestance_post.json",
+      "slide_folder": "2026-12-04_breach_lifestance",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-04_breach_lifestance/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-04_breach_lifestance/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-04_breach_lifestance/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-04_breach_lifestance/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-04_breach_lifestance/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-04_breach_lifestance/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "priority": 100,
+      "instagram_caption": "If you are or were a patient at LifeStance Health, your personal information may now be publicly available online. In December 2026, a ransomware group called Redwire claimed LifeStance did not pay a ransom and published the stolen data. Over 1.7 million email addresses were exposed, along with names, phone numbers, healthcare providers, insurance carriers, appointment dates, survey responses, patient reviews, and support tickets. The group even emailed patients directly to tell them. Because this involves mental and behavioural health records, the sensitivity of this breach is high. Take steps now to protect yourself from targeted scams. Source: Have I Been Pwned\n\n#DataBreach #LifeStance #HealthData #MentalHealth #Ransomware #PrivacyAlert #CyberSecurity #PatientPrivacy #TOSMonitor",
+      "caption_sha256": "d66802a8a9bbfcc188ffd43b2e4be1d21a26fa9e248a4768c448a19326d22676",
+      "published": false,
+      "publishable": false,
+      "status": "requires_review",
+      "instagram_status": "requires_review",
+      "site_status": "requires_review",
+      "post_days": "any",
+      "eligible_today": false
     },
     {
       "id": "2026-09-01_two-minute-fix_2026-08-23_amazon-privacy",
@@ -7734,11 +7822,11 @@
       "eligible_today": false
     }
   ],
-  "total": 104,
-  "queued_count": 2,
-  "published_count": 69,
+  "total": 105,
+  "queued_count": 1,
+  "published_count": 70,
   "baseline_count": 6,
   "held_count": 3,
   "expired_count": 1,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
