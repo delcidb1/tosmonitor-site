@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Uber)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Hey, Uber just quietly updated its Driver privacy policy as of December 4th, and there are real changes worth knowing. First, Uber now collects health coverage info, vehicle battery range, and your trip preferences. Second, those Record My Ride recordings? They're now explicitly listed as inputs to safety reviews, legal cases, and even machine learning training. The automated matching section also now names your conflict history with specific riders as a factor. This is Worth Knowing - more data, more named uses, same platform. Full breakdown in the carousel - follow at tos underscore monitor for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #000000 accent lighting looks at the
+camera and says: 'Uber updated its Driver privacy policy. More data types are collected and more uses are named explicitly, including AI/ML training and expanded matching inputs. No new third-party sale disclosed.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.

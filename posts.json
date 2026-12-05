@@ -1,5 +1,119 @@
 [
   {
+    "id": "2026-12-05_uber-privacy-riders",
+    "app": "Uber",
+    "accent": "#000000",
+    "headline": "Uber quietly expanded what data it collects",
+    "subhead": "New account fields, AI training details, and more.",
+    "effective": "Effective December 04, 2026",
+    "changes": [
+      "Uber now collects disability self-ID, account type, Tax ID, and membership info at signup.",
+      "Rider data explicitly used to train AI for autonomous vehicle object and motion recognition.",
+      "New marketing section: Uber may share order history with merchants for personalized promotions.",
+      "Third-party fleet/taxi operator trip data (pickup, dropoff, distance) now listed as a data source."
+    ],
+    "verdict": "WORTH_KNOWING",
+    "verdict_text": "Expanded data collection at account level and explicit AI training use are meaningful changes everyday riders should be aware of.",
+    "actions": [
+      "Review your Uber account settings and disable personalized ads if preferred.",
+      "Check the Choice and Transparency section in Uber's privacy notice to opt out of promotions.",
+      "If in EEA, UK, or Switzerland, confirm asterisk-marked data uses do not apply to you."
+    ],
+    "categories": [
+      {
+        "tag": "ai_training",
+        "explanation": "Uber added explicit language stating that rider data, including autonomous vehicle recordings, is used to train machine learning models to help self-driving cars recognize objects and motion."
+      },
+      {
+        "tag": "third_party_sharing",
+        "explanation": "A new promotions section states Uber may share users' order history and preferences with merchants on its platform so those merchants can offer personalized promotions and discounts."
+      },
+      {
+        "tag": "data_retention",
+        "explanation": "A new data source category, third-party fleet and taxi operators, was added, meaning Uber now receives and retains booking and trip data (date, time, pickup and dropoff addresses, distance) from operators outside its direct network."
+      }
+    ],
+    "date": "2026-12-05",
+    "slide_folder": "2026-12-05_uber-privacy-riders",
+    "slide_count": 6,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_verdict.png",
+      "05_action.png",
+      "06_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/tos/2026-12-05_uber-privacy-riders_post.json",
+    "effective_date": "2026-12-05",
+    "site_status": "approved",
+    "instagram_status": "held",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": "",
+    "preview_hook": "Source: https://www.uber.com/global/en/privacy-notice-riders-order-recipients/",
+    "key_changes": []
+  },
+  {
+    "id": "2026-12-05_uber-privacy-drivers",
+    "app": "Uber",
+    "accent": "#000000",
+    "headline": "Uber updated its Driver privacy policy",
+    "subhead": "New data types, AI use, and fleet roles added",
+    "effective": "Effective December 04, 2026",
+    "changes": [
+      "Uber now collects health coverage info, vehicle battery range, and trip preferences from drivers.",
+      "Trip recordings (Record My Ride video/audio) now explicitly feed safety, support, legal, and R&D uses.",
+      "Matching and pricing sections now explicitly name personal data inputs, including prior negative experiences.",
+      "New worker category added: fleet depot and field support staff for autonomous rides or deliveries."
+    ],
+    "verdict": "WORTH_KNOWING",
+    "verdict_text": "More data types are collected and more uses are named explicitly, including AI/ML training and expanded matching inputs. No new third-party sale disclosed.",
+    "actions": [
+      "Review your in-app privacy settings and opt-out options under Section III.",
+      "Check whether Record My Ride is enabled and understand when recordings are accessed.",
+      "If you work in EEA, UK, or Switzerland, confirm which asterisked data uses are restricted for you."
+    ],
+    "categories": [
+      {
+        "tag": "ai_training",
+        "explanation": "The updated notice explicitly lists trip recordings as a data input for research and development, including training machine learning models used to enable Uber's services."
+      },
+      {
+        "tag": "permissions",
+        "explanation": "New data types are now collected from drivers, including health coverage information, vehicle battery range, vehicle capacity, and driver trip preferences, expanding the scope of data Uber gathers from workers."
+      },
+      {
+        "tag": "third_party_sharing",
+        "explanation": "Vehicle rental companies are newly named as a source from which Uber may receive driver data, alongside existing fleet transportation companies."
+      }
+    ],
+    "date": "2026-12-05",
+    "slide_folder": "2026-12-05_uber-privacy-drivers",
+    "slide_count": 6,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_verdict.png",
+      "05_action.png",
+      "06_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/tos/2026-12-05_uber-privacy-drivers_post.json",
+    "effective_date": "2026-12-05",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": "",
+    "preview_hook": "Source: https://www.uber.com/global/en/privacy-notice-drivers-delivery-people/",
+    "key_changes": []
+  },
+  {
     "id": "2026-12-03_whatsapp-privacy",
     "app": "WhatsApp",
     "accent": "#25D366",

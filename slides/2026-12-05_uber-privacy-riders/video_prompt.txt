@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Uber)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Hey, Uber just updated its privacy policy and there are a few things worth knowing. First, they now collect more data when you sign up, including disability self-ID, your account type, and even a Tax ID in some regions. Second, and this is the big one, Uber explicitly says your data is used to train AI for autonomous vehicles, helping self-driving cars recognize objects and motion. They also added a new section about sharing your order history with merchants for targeted promotions, with an opt-out available in settings. Our verdict: worth knowing. Full breakdown in the carousel, follow at tos underscore monitor for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #000000 accent lighting looks at the
+camera and says: 'Uber quietly expanded what data it collects. Expanded data collection at account level and explicit AI training use are meaningful changes everyday riders should be aware of.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.
