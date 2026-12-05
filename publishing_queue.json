@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-05T02:24:33Z",
-  "post_date": "2026-12-04",
+  "generated_at": "2026-12-05T13:24:17Z",
+  "post_date": "2026-12-05",
   "posts": [
     {
       "app": "Flock Safety",
@@ -7819,7 +7819,7 @@
       "post_days": [
         "Saturday"
       ],
-      "eligible_today": false
+      "eligible_today": true
     }
   ],
   "total": 105,
@@ -7828,5 +7828,5 @@
   "baseline_count": 6,
   "held_count": 3,
   "expired_count": 1,
-  "eligible_today_count": 0
+  "eligible_today_count": 1
 }
