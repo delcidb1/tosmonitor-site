@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-05T22:00:10Z",
+  "generated_at": "2026-12-05T22:11:56Z",
   "post_date": "2026-12-05",
   "posts": [
     {
@@ -8015,10 +8015,10 @@
       "source_post_id": "2026-11-13_pinterest-privacy",
       "series_id": "privacy-receipt",
       "series_title": "Privacy Receipt",
-      "approved": false,
-      "publish_to_site": false,
+      "approved": true,
+      "publish_to_site": true,
       "priority": 300,
-      "draft": true,
+      "draft": false,
       "headline": "Your Pinterest privacy receipt",
       "subhead": "5 things Pinterest's privacy policy says it does with your data.",
       "changes": [
@@ -8074,6 +8074,8 @@
         "https://policy.pinterest.com/en/privacy-policy"
       ],
       "caption_rendered": "PRIVACY RECEIPT · Pinterest\n\nThe receipt you never get after using Pinterest. Straight from its current privacy policy:\n\n🧾 Log data (kept): Log data (IP, browsing activity, searches, device info) is kept for 25 months to serve relevant ads and improve features.\n🧾 Hashed email & cookie ID (shared): Pinterest shares your cookie ID, IP address, and hashed email with Facebook Ads, Google Marketing Platform, and others to market Pinterest off-site.\n🧾 Inferred interests & prefs (inferred): Your clicks, boards, searches, and comments are combined with partner data to infer interests and preferences, then shared with ad networks.\n🧾 Offsite purchase history (collected): Advertisers share your visits to their sites and purchases you made with them so Pinterest can decide which ads to show you on and off Pinterest.\n🧾 Data after account deletion (kept): Pinterest retains data for legal and regulatory reasons even after your account is deleted, with no fixed end date stated.\n\nWhat you can do:\n1. Download everything Pinterest holds on you: Settings > Privacy and data > Request your data > Start request.\n2. Delete your account permanently: Settings > Account management > Delete account. Data removed in 7 days.\n3. Appeal a denied data request or raise a privacy concern directly at privacy-support@pinterest.com.\n\nSave this receipt and check it against your own settings.\n\n#PrivacyReceipt #DataPrivacy #KnowYourData #Pinterest #TOSMonitor",
+      "approved_at": "2026-12-05T22:11:56+00:00",
+      "approved_via": "email",
       "source_type": "evergreen",
       "post_source": "posts/evergreen/2026-12-05_privacy-receipt_2026-11-13_pinterest-privacy_post.json",
       "slide_folder": "2026-12-05_privacy-receipt_2026-11-13_pinterest-privacy",
@@ -8099,18 +8101,19 @@
       "instagram_caption": "PRIVACY RECEIPT · Pinterest\n\nThe receipt you never get after using Pinterest. Straight from its current privacy policy:\n\n🧾 Log data (kept): Log data (IP, browsing activity, searches, device info) is kept for 25 months to serve relevant ads and improve features.\n🧾 Hashed email & cookie ID (shared): Pinterest shares your cookie ID, IP address, and hashed email with Facebook Ads, Google Marketing Platform, and others to market Pinterest off-site.\n🧾 Inferred interests & prefs (inferred): Your clicks, boards, searches, and comments are combined with partner data to infer interests and preferences, then shared with ad networks.\n🧾 Offsite purchase history (collected): Advertisers share your visits to their sites and purchases you made with them so Pinterest can decide which ads to show you on and off Pinterest.\n🧾 Data after account deletion (kept): Pinterest retains data for legal and regulatory reasons even after your account is deleted, with no fixed end date stated.\n\nWhat you can do:\n1. Download everything Pinterest holds on you: Settings > Privacy and data > Request your data > Start request.\n2. Delete your account permanently: Settings > Account management > Delete account. Data removed in 7 days.\n3. Appeal a denied data request or raise a privacy concern directly at privacy-support@pinterest.com.\n\nSave this receipt and check it against your own settings.\n\n#PrivacyReceipt #DataPrivacy #KnowYourData #Pinterest #TOSMonitor",
       "caption_sha256": "63444e10047bed606785ddf460931b61c841401f2deb8c2c37d0e66e073ba0e8",
       "published": false,
-      "publishable": false,
-      "status": "requires_review",
-      "instagram_status": "requires_review",
-      "site_status": "requires_review",
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
+      "site_status": "approved",
       "post_days": [
         "Saturday"
       ],
-      "eligible_today": false
+      "eligible_today": false,
+      "waiting_reason": "one_post_per_day"
     }
   ],
   "total": 108,
-  "queued_count": 3,
+  "queued_count": 4,
   "published_count": 70,
   "baseline_count": 6,
   "held_count": 4,
