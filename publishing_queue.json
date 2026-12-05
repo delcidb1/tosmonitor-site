@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-05T21:55:47Z",
+  "generated_at": "2026-12-05T21:59:18Z",
   "post_date": "2026-12-05",
   "posts": [
     {
@@ -7984,9 +7984,128 @@
         "Saturday"
       ],
       "eligible_today": true
+    },
+    {
+      "id": "2026-12-05_privacy-receipt_2026-11-13_pinterest-privacy",
+      "date": "2026-12-05",
+      "effective": "Updated December 05, 2026",
+      "app": "Pinterest",
+      "doc": "Privacy Receipt",
+      "post_type": "series",
+      "accent": "#E60023",
+      "categories": [
+        {
+          "tag": "ai_training",
+          "explanation": "Pinterest now explicitly states it uses Pins and user content, regardless of when posted, to train machine learning and generative AI models, which was previously described in vaguer terms."
+        },
+        {
+          "tag": "third_party_sharing",
+          "explanation": "The updated policy discloses that data providers may supply information about users depending on location, and that third-party vendors may use automated tools to scan user messages — both are newly added disclosures."
+        },
+        {
+          "tag": "permissions",
+          "explanation": "Pinterest added language about collecting data from connected TVs and noted that connected TV settings may be used to manage ad data, indicating expanded data collection to a new class of device."
+        }
+      ],
+      "source_doc": "TOSMonitor series based on a monitored policy · 2026-11-13_pinterest-privacy",
+      "source_post_id": "2026-11-13_pinterest-privacy",
+      "series_id": "privacy-receipt",
+      "series_title": "Privacy Receipt",
+      "approved": false,
+      "publish_to_site": false,
+      "priority": 300,
+      "draft": true,
+      "headline": "Your Pinterest privacy receipt",
+      "subhead": "5 things Pinterest's privacy policy says it does with your data.",
+      "changes": [
+        "Log data: Log data (IP, browsing activity, searches, device info) is kept for 25 months to serve relevant ads and improve features.",
+        "Hashed email & cookie ID: Pinterest shares your cookie ID, IP address, and hashed email with Facebook Ads, Google Marketing Platform, and others to market Pinterest off-site.",
+        "Inferred interests & prefs: Your clicks, boards, searches, and comments are combined with partner data to infer interests and preferences, then shared with ad networks.",
+        "Offsite purchase history: Advertisers share your visits to their sites and purchases you made with them so Pinterest can decide which ads to show you on and off Pinterest.",
+        "Data after account deletion: Pinterest retains data for legal and regulatory reasons even after your account is deleted, with no fixed end date stated."
+      ],
+      "receipt_items": [
+        {
+          "item": "Log data",
+          "tag": "KEPT",
+          "detail": "Log data (IP, browsing activity, searches, device info) is kept for 25 months to serve relevant ads and improve features.",
+          "source_url": "https://policy.pinterest.com/en/privacy-policy"
+        },
+        {
+          "item": "Hashed email & cookie ID",
+          "tag": "SHARED",
+          "detail": "Pinterest shares your cookie ID, IP address, and hashed email with Facebook Ads, Google Marketing Platform, and others to market Pinterest off-site.",
+          "source_url": "https://policy.pinterest.com/en/privacy-policy"
+        },
+        {
+          "item": "Inferred interests & prefs",
+          "tag": "INFERRED",
+          "detail": "Your clicks, boards, searches, and comments are combined with partner data to infer interests and preferences, then shared with ad networks.",
+          "source_url": "https://policy.pinterest.com/en/notice-at-collection"
+        },
+        {
+          "item": "Offsite purchase history",
+          "tag": "COLLECTED",
+          "detail": "Advertisers share your visits to their sites and purchases you made with them so Pinterest can decide which ads to show you on and off Pinterest.",
+          "source_url": "https://policy.pinterest.com/en/privacy-policy"
+        },
+        {
+          "item": "Data after account deletion",
+          "tag": "KEPT",
+          "detail": "Pinterest retains data for legal and regulatory reasons even after your account is deleted, with no fixed end date stated.",
+          "source_url": "https://policy.pinterest.com/en/privacy-policy"
+        }
+      ],
+      "verdict": "IMPORTANT",
+      "verdict_text": "Pinterest tracks your browsing, infers your interests, and shares your data with ad networks on and off the platform—and keeps it even after you delete your account.",
+      "actions": [
+        "Download everything Pinterest holds on you: Settings > Privacy and data > Request your data > Start request.",
+        "Delete your account permanently: Settings > Account management > Delete account. Data removed in 7 days.",
+        "Appeal a denied data request or raise a privacy concern directly at privacy-support@pinterest.com."
+      ],
+      "receipt_sources": [
+        "https://help.pinterest.com/en/article/deactivate-or-close-your-account",
+        "https://help.pinterest.com/en/article/download-your-pinterest-data",
+        "https://policy.pinterest.com/en/notice-at-collection",
+        "https://policy.pinterest.com/en/privacy-policy"
+      ],
+      "caption_rendered": "PRIVACY RECEIPT · Pinterest\n\nThe receipt you never get after using Pinterest. Straight from its current privacy policy:\n\n🧾 Log data (kept): Log data (IP, browsing activity, searches, device info) is kept for 25 months to serve relevant ads and improve features.\n🧾 Hashed email & cookie ID (shared): Pinterest shares your cookie ID, IP address, and hashed email with Facebook Ads, Google Marketing Platform, and others to market Pinterest off-site.\n🧾 Inferred interests & prefs (inferred): Your clicks, boards, searches, and comments are combined with partner data to infer interests and preferences, then shared with ad networks.\n🧾 Offsite purchase history (collected): Advertisers share your visits to their sites and purchases you made with them so Pinterest can decide which ads to show you on and off Pinterest.\n🧾 Data after account deletion (kept): Pinterest retains data for legal and regulatory reasons even after your account is deleted, with no fixed end date stated.\n\nWhat you can do:\n1. Download everything Pinterest holds on you: Settings > Privacy and data > Request your data > Start request.\n2. Delete your account permanently: Settings > Account management > Delete account. Data removed in 7 days.\n3. Appeal a denied data request or raise a privacy concern directly at privacy-support@pinterest.com.\n\nSave this receipt and check it against your own settings.\n\n#PrivacyReceipt #DataPrivacy #KnowYourData #Pinterest #TOSMonitor",
+      "source_type": "evergreen",
+      "post_source": "posts/evergreen/2026-12-05_privacy-receipt_2026-11-13_pinterest-privacy_post.json",
+      "slide_folder": "2026-12-05_privacy-receipt_2026-11-13_pinterest-privacy",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-05_privacy-receipt_2026-11-13_pinterest-privacy/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-05_privacy-receipt_2026-11-13_pinterest-privacy/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-05_privacy-receipt_2026-11-13_pinterest-privacy/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-05_privacy-receipt_2026-11-13_pinterest-privacy/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-05_privacy-receipt_2026-11-13_pinterest-privacy/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-05_privacy-receipt_2026-11-13_pinterest-privacy/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "instagram_caption": "PRIVACY RECEIPT · Pinterest\n\nThe receipt you never get after using Pinterest. Straight from its current privacy policy:\n\n🧾 Log data (kept): Log data (IP, browsing activity, searches, device info) is kept for 25 months to serve relevant ads and improve features.\n🧾 Hashed email & cookie ID (shared): Pinterest shares your cookie ID, IP address, and hashed email with Facebook Ads, Google Marketing Platform, and others to market Pinterest off-site.\n🧾 Inferred interests & prefs (inferred): Your clicks, boards, searches, and comments are combined with partner data to infer interests and preferences, then shared with ad networks.\n🧾 Offsite purchase history (collected): Advertisers share your visits to their sites and purchases you made with them so Pinterest can decide which ads to show you on and off Pinterest.\n🧾 Data after account deletion (kept): Pinterest retains data for legal and regulatory reasons even after your account is deleted, with no fixed end date stated.\n\nWhat you can do:\n1. Download everything Pinterest holds on you: Settings > Privacy and data > Request your data > Start request.\n2. Delete your account permanently: Settings > Account management > Delete account. Data removed in 7 days.\n3. Appeal a denied data request or raise a privacy concern directly at privacy-support@pinterest.com.\n\nSave this receipt and check it against your own settings.\n\n#PrivacyReceipt #DataPrivacy #KnowYourData #Pinterest #TOSMonitor",
+      "caption_sha256": "63444e10047bed606785ddf460931b61c841401f2deb8c2c37d0e66e073ba0e8",
+      "published": false,
+      "publishable": false,
+      "status": "requires_review",
+      "instagram_status": "requires_review",
+      "site_status": "requires_review",
+      "post_days": [
+        "Saturday"
+      ],
+      "eligible_today": false
     }
   ],
-  "total": 107,
+  "total": 108,
   "queued_count": 2,
   "published_count": 70,
   "baseline_count": 6,

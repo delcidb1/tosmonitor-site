@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Pinterest)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Your Pinterest privacy receipt. Log data: Log data (IP, browsing activity, searches, device info) is kept for 25 months to serve relevant ads and improve features. Hashed email & cookie ID: Pinterest shares your cookie ID, IP address, and hashed email with Facebook Ads, Google Marketing Platform, and others to market Pinterest off-site. Inferred interests & prefs: Your clicks, boards, searches, and comments are combined with partner data to infer interests and preferences, then shared with ad networks. Offsite purchase history: Advertisers share your visits to their sites and purchases you made with them so Pinterest can decide which ads to show you on and off Pinterest. Data after account deletion: Pinterest retains data for legal and regulatory reasons even after your account is deleted, with no fixed end date stated. Our verdict: important. Pinterest tracks your browsing, infers your interests, and shares your data with ad networks on and off the platform—and keeps it even after you delete your account. Full breakdown in the carousel - follow at tos underscore monitor for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #E60023 accent lighting looks at the
+camera and says: 'Your Pinterest privacy receipt. Pinterest tracks your browsing, infers your interests, and shares your data with ad networks on and off the platform—and keeps it even after you delete your account.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.
