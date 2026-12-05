@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-05T22:11:56Z",
+  "generated_at": "2026-12-05T22:28:18Z",
   "post_date": "2026-12-05",
   "posts": [
     {
@@ -5781,7 +5781,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "app": "Uber",
@@ -5863,7 +5863,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "app": "Uber",
@@ -7979,15 +7979,18 @@
       "media_error": "",
       "instagram_caption": "PRIVACY RECEIPT · Breach Watch\n\nThe receipt you never get after using Breach Watch. Straight from its current privacy policy:\n\n🧾 Email address & IP (shared): Keeper shares your email and IP address with business vendors for support, analytics, and payment processing, under data-protection agreements.\n🧾 SpyCloud breach feeds (collected): BreachWatch is built using SpyCloud third-party dark-web data feeds to populate the breach database your hashed credentials are checked against.\n🧾 Hashed password data (kept): HMAC-processed password hashes that don't match a breach are stored on BreachWatch servers alongside your anonymized BreachWatch ID.\n🧾 Account data retention (kept): Keeper retains your personal information for as long as your account is active or as needed to provide services.\n🧾 Ad-network cookies (ads): A third-party ad partner uses cookies to track your activity on other websites and serve you Keeper ads based on your browsing history.\n🧾 Aggregated usage telemetry (collected): Keeper collects and analyzes aggregated, anonymized usage and telemetry data to operate, secure, and improve its services.\n\nWhat you can do:\n1. Delete your account: email deleteme@keepersecurity.com stating you want deactivation and data deletion.\n2. Opt out of marketing emails: visit keepersecurity.com/unsubscribe and submit your address.\n3. Block ad-tracking cookies: use your browser's opt-out for Keeper's ad partner via the Cookie Policy page.\n\nSave this receipt and check it against your own settings.\n\n#PrivacyReceipt #DataPrivacy #KnowYourData #BreachWatch #TOSMonitor",
       "caption_sha256": "19f18d11fdfd633917b87cbcd3d615e12e1cf4eae470cac4cfd94c651d92932e",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-05T16:32:50Z",
+      "instagram_post_id": "17937081015421198",
+      "instagram_permalink": "https://www.instagram.com/p/Dgkt3AxkW3Q/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": [
         "Saturday"
       ],
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-12-05_privacy-receipt_2026-11-13_pinterest-privacy",
@@ -8109,14 +8112,14 @@
         "Saturday"
       ],
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     }
   ],
   "total": 108,
-  "queued_count": 4,
-  "published_count": 70,
+  "queued_count": 3,
+  "published_count": 71,
   "baseline_count": 6,
   "held_count": 4,
   "expired_count": 1,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }

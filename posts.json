@@ -451,14 +451,14 @@
       "05_action.png",
       "06_outro.png"
     ],
-    "published": false,
+    "published": true,
     "post_source": "posts/evergreen/2026-11-28_privacy-receipt_2026-11-17_breach-watch_post.json",
     "effective_date": "2026-11-28",
     "site_status": "approved",
-    "instagram_status": "queued",
-    "instagram_permalink": "",
-    "instagram_post_id": "",
-    "published_at": ""
+    "instagram_status": "published",
+    "instagram_permalink": "https://www.instagram.com/p/Dgkt3AxkW3Q/",
+    "instagram_post_id": "17937081015421198",
+    "published_at": "2026-12-05T16:32:50Z"
   },
   {
     "id": "2026-11-24_discord-terms",
