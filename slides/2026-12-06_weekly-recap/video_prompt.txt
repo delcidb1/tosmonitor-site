@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (This Week in Privacy)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Woolworths: 14M records hit & Reddit's £14.47M fine final. Woolworths Group: attackers accessed a database of about 14 million Australian customer and Everyday Rewards records. Reddit withdrew its appeal and accepted a £14.47 million UK ICO fine for failing to protect children's data. LifeStance Health patient data leaked publicly FanDuel quietly expanded its privacy policy scope WhatsApp adds payments, events, and data plans Our verdict: worth knowing. This week's stories show hackers increasingly using AI to automate large-scale data theft while regulators in California and the UK are enforcing opt-out and children's privacy rules with real financial penalties. Full breakdown in the carousel - follow at tos underscore monitor for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #38BDF8 accent lighting looks at the
+camera and says: 'Woolworths: 14M records hit & Reddit's £14.47M fine final. This week's stories show hackers increasingly using AI to automate large-scale data theft while regulators in California and the UK are enforcing opt-out and children's privacy rules with real financial penalties.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.

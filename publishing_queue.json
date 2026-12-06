@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-06T21:55:23Z",
+  "generated_at": "2026-12-06T22:01:29Z",
   "post_date": "2026-12-06",
   "posts": [
     {
@@ -8111,9 +8111,138 @@
         "Saturday"
       ],
       "eligible_today": false
+    },
+    {
+      "id": "2026-12-06_weekly-recap",
+      "date": "2026-12-06",
+      "effective": "Nov 30 – Dec 6, 2026",
+      "app": "This Week in Privacy",
+      "doc": "This Week in Privacy",
+      "post_type": "series",
+      "accent": "#38BDF8",
+      "categories": [],
+      "cover_query": "cyber security padlock data",
+      "source_doc": "TOSMonitor weekly recap for Nov 30 – Dec 6, 2026",
+      "series_id": "weekly-recap",
+      "series_title": "This Week in Privacy",
+      "headline": "Woolworths: 14M records hit & Reddit's £14.47M fine final",
+      "subhead": "5 privacy and breach stories you may have missed",
+      "changes": [
+        "Woolworths Group: attackers accessed a database of about 14 million Australian customer and Everyday Rewards records.",
+        "Reddit withdrew its appeal and accepted a £14.47 million UK ICO fine for failing to protect children's data.",
+        "LifeStance Health patient data leaked publicly",
+        "FanDuel quietly expanded its privacy policy scope",
+        "WhatsApp adds payments, events, and data plans"
+      ],
+      "cover_lines": [
+        "Woolworths: 14M records hit",
+        "Reddit's £14.47M fine final",
+        "",
+        "",
+        ""
+      ],
+      "watch": [],
+      "edition": 4,
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "This week's stories show hackers increasingly using AI to automate large-scale data theft while regulators in California and the UK are enforcing opt-out and children's privacy rules with real financial penalties.",
+      "actions": [
+        "Check haveibeenpwned.com for any email you use to sign in",
+        "Turn on two-factor sign-in for your email and bank accounts",
+        "Open one app you use daily and review its privacy settings"
+      ],
+      "stories": [
+        {
+          "line": "Woolworths Group: attackers accessed a database of about 14 million Australian customer and Everyday Rewards records.",
+          "teaser": "Woolworths: 14M records hit",
+          "publisher": "BleepingComputer",
+          "source_url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+          "published": "2026-12-04",
+          "origin": "news"
+        },
+        {
+          "line": "Reddit withdrew its appeal and accepted a £14.47 million UK ICO fine for failing to protect children's data.",
+          "teaser": "Reddit's £14.47M fine final",
+          "publisher": "ppc.land",
+          "source_url": "https://ppc.land/reddit-drops-appeal-against-14-47m-uk-fine-over-childrens-data/",
+          "published": "2026-12-04",
+          "origin": "news"
+        },
+        {
+          "line": "LifeStance Health patient data leaked publicly",
+          "publisher": "TOSMonitor",
+          "source_url": "https://haveibeenpwned.com/PwnedWebsites#LifeStance",
+          "published": "2026-12-04",
+          "origin": "tosmonitor",
+          "teaser": "",
+          "app": "LifeStance"
+        },
+        {
+          "line": "FanDuel quietly expanded its privacy policy scope",
+          "publisher": "TOSMonitor",
+          "source_url": "https://delcidb1.github.io/tosmonitor-site/",
+          "published": "2026-12-03",
+          "origin": "tosmonitor",
+          "teaser": "",
+          "app": "FanDuel"
+        },
+        {
+          "line": "WhatsApp adds payments, events, and data plans",
+          "publisher": "TOSMonitor",
+          "source_url": "https://delcidb1.github.io/tosmonitor-site/",
+          "published": "2026-12-03",
+          "origin": "tosmonitor",
+          "teaser": "",
+          "app": "WhatsApp"
+        }
+      ],
+      "story_sources": [
+        "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+        "https://ppc.land/reddit-drops-appeal-against-14-47m-uk-fine-over-childrens-data/",
+        "https://haveibeenpwned.com/PwnedWebsites#LifeStance",
+        "https://delcidb1.github.io/tosmonitor-site/",
+        "https://delcidb1.github.io/tosmonitor-site/"
+      ],
+      "window_start": "2026-11-30",
+      "window_end": "2026-12-06",
+      "caption_rendered": "THIS WEEK IN PRIVACY · Nov 30 – Dec 6, 2026\n\nThe privacy and data-breach stories worth knowing from this week:\n1. Woolworths Group: attackers accessed a database of about 14 million Australian customer and Everyday Rewards records. (via BleepingComputer)\n2. Reddit withdrew its appeal and accepted a £14.47 million UK ICO fine for failing to protect children's data. (via ppc.land)\n3. LifeStance Health patient data leaked publicly (tracked by TOSMonitor)\n4. FanDuel quietly expanded its privacy policy scope (tracked by TOSMonitor)\n5. WhatsApp adds payments, events, and data plans (tracked by TOSMonitor)\n\n🔖 Save this for the next time a company emails you about your data.\n📤 Send this to someone who reuses passwords.\n🔔 Follow @tos_monitor. One recap every Sunday, so you don't have to read 50 articles.\n\n#DataPrivacy #DataBreach #PrivacyNews #CyberSecurity #WeekInReview #TOSMonitor",
+      "approved": false,
+      "publish_to_site": false,
+      "priority": 300,
+      "draft": true,
+      "source_type": "evergreen",
+      "post_source": "posts/evergreen/2026-12-06_weekly-recap_post.json",
+      "slide_folder": "2026-12-06_weekly-recap",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-06_weekly-recap/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-06_weekly-recap/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-06_weekly-recap/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-06_weekly-recap/04_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-06_weekly-recap/05_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_changes.png",
+        "05_outro.png"
+      ],
+      "slide_count": 5,
+      "has_slides": true,
+      "media_error": "",
+      "instagram_caption": "THIS WEEK IN PRIVACY · Nov 30 – Dec 6, 2026\n\nThe privacy and data-breach stories worth knowing from this week:\n1. Woolworths Group: attackers accessed a database of about 14 million Australian customer and Everyday Rewards records. (via BleepingComputer)\n2. Reddit withdrew its appeal and accepted a £14.47 million UK ICO fine for failing to protect children's data. (via ppc.land)\n3. LifeStance Health patient data leaked publicly (tracked by TOSMonitor)\n4. FanDuel quietly expanded its privacy policy scope (tracked by TOSMonitor)\n5. WhatsApp adds payments, events, and data plans (tracked by TOSMonitor)\n\n🔖 Save this for the next time a company emails you about your data.\n📤 Send this to someone who reuses passwords.\n🔔 Follow @tos_monitor. One recap every Sunday, so you don't have to read 50 articles.\n\n#DataPrivacy #DataBreach #PrivacyNews #CyberSecurity #WeekInReview #TOSMonitor",
+      "caption_sha256": "7382f53bf792cfe671e8c7bba6479670346e63f9f458201000fd710e02058a61",
+      "published": false,
+      "publishable": false,
+      "status": "requires_review",
+      "instagram_status": "requires_review",
+      "site_status": "requires_review",
+      "post_days": [
+        "Sunday"
+      ],
+      "eligible_today": false
     }
   ],
-  "total": 108,
+  "total": 109,
   "queued_count": 3,
   "published_count": 71,
   "baseline_count": 6,
