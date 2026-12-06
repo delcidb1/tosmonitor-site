@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-06T22:01:29Z",
+  "generated_at": "2026-12-06T22:29:18Z",
   "post_date": "2026-12-06",
   "posts": [
     {
@@ -5774,13 +5774,16 @@
       "priority": 100,
       "instagram_caption": "If you are or were a patient at LifeStance Health, your personal information may now be publicly available online. In December 2026, a ransomware group called Redwire claimed LifeStance did not pay a ransom and published the stolen data. Over 1.7 million email addresses were exposed, along with names, phone numbers, healthcare providers, insurance carriers, appointment dates, survey responses, patient reviews, and support tickets. The group even emailed patients directly to tell them. Because this involves mental and behavioural health records, the sensitivity of this breach is high. Take steps now to protect yourself from targeted scams. Source: Have I Been Pwned\n\n#DataBreach #LifeStance #HealthData #MentalHealth #Ransomware #PrivacyAlert #CyberSecurity #PatientPrivacy #TOSMonitor",
       "caption_sha256": "d66802a8a9bbfcc188ffd43b2e4be1d21a26fa9e248a4768c448a19326d22676",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-06T16:32:30Z",
+      "instagram_post_id": "18026717309722633",
+      "instagram_permalink": "https://www.instagram.com/p/DgnSoC3EUMl/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "app": "Uber",
@@ -5862,7 +5865,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "app": "Uber",
@@ -8243,10 +8246,10 @@
     }
   ],
   "total": 109,
-  "queued_count": 3,
-  "published_count": 71,
+  "queued_count": 2,
+  "published_count": 72,
   "baseline_count": 6,
   "held_count": 4,
   "expired_count": 1,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
