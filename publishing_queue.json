@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-07T01:49:53Z",
-  "post_date": "2026-12-06",
+  "generated_at": "2026-12-07T13:24:07Z",
+  "post_date": "2026-12-07",
   "posts": [
     {
       "app": "Flock Safety",
@@ -5864,8 +5864,7 @@
       "instagram_status": "queued",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "eligible_today": true
     },
     {
       "app": "Uber",
@@ -8236,8 +8235,8 @@
       "caption_sha256": "7382f53bf792cfe671e8c7bba6479670346e63f9f458201000fd710e02058a61",
       "published": false,
       "publishable": false,
-      "status": "requires_review",
-      "instagram_status": "requires_review",
+      "status": "expired",
+      "instagram_status": "expired",
       "site_status": "requires_review",
       "post_days": [
         "Sunday"
@@ -8250,6 +8249,6 @@
   "published_count": 72,
   "baseline_count": 6,
   "held_count": 4,
-  "expired_count": 1,
-  "eligible_today_count": 0
+  "expired_count": 2,
+  "eligible_today_count": 1
 }
