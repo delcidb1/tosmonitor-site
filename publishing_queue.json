@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-08T04:37:57Z",
-  "post_date": "2026-12-07",
+  "generated_at": "2026-12-08T06:44:07Z",
+  "post_date": "2026-12-08",
   "posts": [
     {
       "app": "Flock Safety",
@@ -5860,8 +5860,8 @@
       "caption_sha256": "0d7cb17ead14d682bc4ee6fff7e3e6acdb4388e6e486aa201a14ac574398b857",
       "published": true,
       "published_at": "2026-12-07T16:33:50Z",
-      "instagram_post_id": "18122888039078557",
       "instagram_permalink": "https://www.instagram.com/p/Dgp3kuzERtH/",
+      "instagram_post_id": "18122888039078557",
       "publishable": false,
       "status": "published",
       "instagram_status": "published",
