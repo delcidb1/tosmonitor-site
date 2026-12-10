@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Proliance Surgeons, Inc)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Proliance Surgeons hit by unauthorized access breach. Unauthorized access to Proliance Surgeons systems occurred on September 2, 2026 1,689,801 Washington residents were affected by the breach Breach was listed by the Washington Attorney General on December 1, 2026 Our verdict: important. Over 1.6 million people are affected, meeting the threshold for serious concern and action. Full breakdown in the carousel - follow at tos underscore monitor for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #E11D48 accent lighting looks at the
+camera and says: 'Proliance Surgeons hit by unauthorized access breach. Over 1.6 million people are affected, meeting the threshold for serious concern and action.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.
