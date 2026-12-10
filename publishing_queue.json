@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-09T13:23:57Z",
+  "generated_at": "2026-12-10T00:55:05Z",
   "post_date": "2026-12-09",
   "posts": [
     {
@@ -5943,13 +5943,12 @@
       "instagram_caption": "Uber updated its Rider Privacy Notice on December 4, 2026, and the changes go beyond cosmetic edits. The policy now lists more data collected at account creation, including disability self-identification, account type (such as Uber for Teens or Uber for Seniors), Tax ID in certain regions, and membership status. Uber also explicitly states that rider data is used to train machine learning models for autonomous vehicle technology, including helping self-driving cars recognize objects and motion. A new promotions section says Uber may share your order history with merchants so they can send you targeted deals. A new data source, third-party fleet and taxi operators, has also been added. None of these changes are alarming on their own, but together they represent a broader data footprint than before. Review your privacy settings in the Uber app and use the opt-out controls in the Choice and Transparency section of their notice.\n\n#uber #privacypolicy #dataprivacy #aitraining #autonomousvehicles #rideshare #termsofservice #personaldata #TOSMonitor",
       "caption_sha256": "aa67af96618931dcd3a0f9e0a77df02a866be8dbc56e3ee292f2aded5dd62ff4",
       "published": false,
-      "publishable": false,
-      "status": "held",
-      "instagram_status": "held",
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
       "site_status": "approved",
-      "hold_reason": "app_cooldown:last_published_2026-12-07",
       "post_days": "any",
-      "eligible_today": false
+      "eligible_today": true
     },
     {
       "id": "2026-12-08_breach_doordash-2026",
@@ -8411,10 +8410,10 @@
     }
   ],
   "total": 111,
-  "queued_count": 1,
+  "queued_count": 2,
   "published_count": 73,
   "baseline_count": 6,
-  "held_count": 4,
+  "held_count": 3,
   "expired_count": 2,
-  "eligible_today_count": 0
+  "eligible_today_count": 1
 }
