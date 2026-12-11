@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Google)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Hey, Google just quietly updated its privacy policy, and there are a few things worth knowing. First, Google can now receive information about your general age range from third parties - that's new. Second, if you direct Google on certain YouTube content, your data may be shared with advertising partners. They've also added 'unique identifiers' to the types of activity data they collect. These aren't panic-worthy changes, but they do expand how your data is used and shared. Our verdict: worth knowing. Full breakdown in the carousel - follow at tos underscore monitor for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #4285F4 accent lighting looks at the
+camera and says: 'Google's privacy policy just got several updates. Several concrete expansions to data collection and sharing, especially around age data and YouTube advertising, affect most Google users.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.

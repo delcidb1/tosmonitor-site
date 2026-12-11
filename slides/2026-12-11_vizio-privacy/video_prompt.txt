@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (VIZIO)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Hey, VIZIO just updated its privacy policy, and there's something WatchFree+ users need to know. If you decline consent to share your viewing data with third parties, VIZIO says it can still share your WatchFree+ App Data — which includes your streaming activity — as required by law or to run the service. That's a meaningful carve-out. On the plus side, mobile app users can now also anonymize their past data through the opt-out setting. Our verdict: worth knowing. Full breakdown in the carousel — follow at tos underscore monitor for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #000000 accent lighting looks at the
+camera and says: 'VIZIO clarifies when it shares your viewing data. Declining viewing data consent doesn't fully stop sharing. VIZIO retains rights to share App Data by law and for service delivery.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.

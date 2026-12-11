@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-11T06:05:45Z",
+  "generated_at": "2026-12-11T07:02:29Z",
   "post_date": "2026-12-11",
   "posts": [
     {
@@ -6282,6 +6282,158 @@
       "eligible_today": false
     },
     {
+      "app": "Google",
+      "accent": "#4285F4",
+      "headline": "Google's privacy policy just got several updates",
+      "subhead": "Age data from third parties, new YouTube ad sharing, more",
+      "effective": "Effective December 10, 2026",
+      "changes": [
+        "Google may now receive your general age range from third parties",
+        "Directing YouTube content can trigger data sharing with ad partners",
+        "'Unique identifiers' added to the list of activity data Google collects",
+        "Protection of users now explicitly includes ensuring age-appropriate experiences"
+      ],
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "Several concrete expansions to data collection and sharing, especially around age data and YouTube advertising, affect most Google users.",
+      "actions": [
+        "Review your Google Account's third-party app and data sharing settings",
+        "Check My Activity to see what interaction and identifier data Google stores",
+        "Visit Privacy Checkup at google.com/account to audit your current settings"
+      ],
+      "caption": "Google updated its Privacy Policy on December 10, 2026, with several changes everyday users should know about. Google can now receive information about your general age range from third-party sources to tailor experiences. If you direct Google on certain YouTube content, your data may be shared with advertising partners to support content providers. The list of activity data Google collects has been quietly expanded to include 'unique identifiers' alongside IP addresses and crash reports. The policy also now explicitly states that protecting users includes ensuring age-appropriate experiences. None of these are alarm-level changes, but they expand the ways your data moves. Review your third-party app permissions and run a Privacy Checkup to make sure your settings still reflect your preferences.",
+      "hashtags": [
+        "googleprivacy",
+        "privacypolicy",
+        "dataprivacy",
+        "youtube",
+        "digitalrights",
+        "onlineprivacy",
+        "techpolicy",
+        "tosupdate"
+      ],
+      "video_script": "Hey, Google just quietly updated its privacy policy, and there are a few things worth knowing. First, Google can now receive information about your general age range from third parties - that's new. Second, if you direct Google on certain YouTube content, your data may be shared with advertising partners. They've also added 'unique identifiers' to the types of activity data they collect. These aren't panic-worthy changes, but they do expand how your data is used and shared. Our verdict: worth knowing. Full breakdown in the carousel - follow at tos underscore monitor for the next change.",
+      "categories": [
+        {
+          "tag": "third_party_sharing",
+          "explanation": "Google added language allowing it to receive users' general age range from third parties and to share data with advertising partners for certain YouTube content when directed by the user."
+        },
+        {
+          "tag": "permissions",
+          "explanation": "Google expanded its activity data collection list to include 'unique identifiers' alongside existing items like IP addresses, broadening the device-level data it may collect."
+        }
+      ],
+      "caption_rendered": "Google updated its Privacy Policy on December 10, 2026, with several changes everyday users should know about. Google can now receive information about your general age range from third-party sources to tailor experiences. If you direct Google on certain YouTube content, your data may be shared with advertising partners to support content providers. The list of activity data Google collects has been quietly expanded to include 'unique identifiers' alongside IP addresses and crash reports. The policy also now explicitly states that protecting users includes ensuring age-appropriate experiences. None of these are alarm-level changes, but they expand the ways your data moves. Review your third-party app permissions and run a Privacy Checkup to make sure your settings still reflect your preferences.\n\n#googleprivacy #privacypolicy #dataprivacy #youtube #digitalrights #onlineprivacy #techpolicy #tosupdate #TOSMonitor",
+      "id": "2026-12-11_google-privacy",
+      "source_type": "diff",
+      "post_source": "posts/tos/2026-12-11_google-privacy_post.json",
+      "slide_folder": "2026-12-11_google-privacy",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-11_google-privacy/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-11_google-privacy/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-11_google-privacy/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-11_google-privacy/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-11_google-privacy/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-11_google-privacy/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "date": "2026-12-11",
+      "priority": 100,
+      "instagram_caption": "Google updated its Privacy Policy on December 10, 2026, with several changes everyday users should know about. Google can now receive information about your general age range from third-party sources to tailor experiences. If you direct Google on certain YouTube content, your data may be shared with advertising partners to support content providers. The list of activity data Google collects has been quietly expanded to include 'unique identifiers' alongside IP addresses and crash reports. The policy also now explicitly states that protecting users includes ensuring age-appropriate experiences. None of these are alarm-level changes, but they expand the ways your data moves. Review your third-party app permissions and run a Privacy Checkup to make sure your settings still reflect your preferences.\n\n#googleprivacy #privacypolicy #dataprivacy #youtube #digitalrights #onlineprivacy #techpolicy #tosupdate #TOSMonitor",
+      "caption_sha256": "efa88945dba4e13a2cc09f91bacb046dd4a5cdd5ae0a609beb0dfcf4a76aeaf9",
+      "published": false,
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
+      "site_status": "approved",
+      "post_days": "any",
+      "eligible_today": false,
+      "waiting_reason": "one_post_per_day"
+    },
+    {
+      "app": "VIZIO",
+      "accent": "#000000",
+      "headline": "VIZIO clarifies when it shares your viewing data",
+      "subhead": "Declining consent may not fully stop WatchFree+ data sharing.",
+      "effective": "Effective December 10, 2026",
+      "changes": [
+        "Declining third-party viewing consent still allows VIZIO to share WatchFree+ App Data as permitted by law.",
+        "Data anonymization opt-out on WatchFree+ now also covers mobile apps, not just websites.",
+        "VIZIO can still disclose WatchFree+ Streaming Data as needed to provide the streaming service.",
+        "Guest opt-out of viewing data disclosure is now described as available 'at any time'."
+      ],
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "Declining viewing data consent doesn't fully stop sharing. VIZIO retains rights to share App Data by law and for service delivery.",
+      "actions": [
+        "Open WatchFree+ Settings and turn 'Do Not Sell/Share My Data' to ON.",
+        "Review what WatchFree+ App Data includes versus Streaming Data in the policy.",
+        "Enable Global Privacy Control in your browser for an additional opt-out layer."
+      ],
+      "caption": "VIZIO updated its privacy policy on December 10, 2026, with changes that affect WatchFree+ users. The most significant update clarifies that if you decline consent to share your viewing information with third parties, VIZIO may still disclose your WatchFree+ App Data — which includes your streaming data — as permitted by law and as necessary to deliver the service. In plain terms, saying no to targeted sharing does not mean your data stops flowing entirely. The update also extends the data anonymization opt-out to mobile app users, which is a small positive step. If you use WatchFree+, go to Settings and switch 'Do Not Sell/Share My Data' to ON to limit sharing as much as the policy allows.",
+      "hashtags": [
+        "vizio",
+        "smarttv",
+        "privacypolicy",
+        "streamingprivacy",
+        "watchfreeplus",
+        "datasharing",
+        "tosupdate",
+        "privacyrights"
+      ],
+      "video_script": "Hey, VIZIO just updated its privacy policy, and there's something WatchFree+ users need to know. If you decline consent to share your viewing data with third parties, VIZIO says it can still share your WatchFree+ App Data — which includes your streaming activity — as required by law or to run the service. That's a meaningful carve-out. On the plus side, mobile app users can now also anonymize their past data through the opt-out setting. Our verdict: worth knowing. Full breakdown in the carousel — follow at tos underscore monitor for the next change.",
+      "categories": [
+        {
+          "tag": "third_party_sharing",
+          "explanation": "VIZIO added language clarifying that even if you decline viewing data consent, it may still share WatchFree+ App Data with third parties as permitted by law or to provide the service."
+        }
+      ],
+      "caption_rendered": "VIZIO updated its privacy policy on December 10, 2026, with changes that affect WatchFree+ users. The most significant update clarifies that if you decline consent to share your viewing information with third parties, VIZIO may still disclose your WatchFree+ App Data — which includes your streaming data — as permitted by law and as necessary to deliver the service. In plain terms, saying no to targeted sharing does not mean your data stops flowing entirely. The update also extends the data anonymization opt-out to mobile app users, which is a small positive step. If you use WatchFree+, go to Settings and switch 'Do Not Sell/Share My Data' to ON to limit sharing as much as the policy allows.\n\n#vizio #smarttv #privacypolicy #streamingprivacy #watchfreeplus #datasharing #tosupdate #privacyrights #TOSMonitor",
+      "id": "2026-12-11_vizio-privacy",
+      "source_type": "diff",
+      "post_source": "posts/tos/2026-12-11_vizio-privacy_post.json",
+      "slide_folder": "2026-12-11_vizio-privacy",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-11_vizio-privacy/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-11_vizio-privacy/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-11_vizio-privacy/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-11_vizio-privacy/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-11_vizio-privacy/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-11_vizio-privacy/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "date": "2026-12-11",
+      "priority": 100,
+      "instagram_caption": "VIZIO updated its privacy policy on December 10, 2026, with changes that affect WatchFree+ users. The most significant update clarifies that if you decline consent to share your viewing information with third parties, VIZIO may still disclose your WatchFree+ App Data — which includes your streaming data — as permitted by law and as necessary to deliver the service. In plain terms, saying no to targeted sharing does not mean your data stops flowing entirely. The update also extends the data anonymization opt-out to mobile app users, which is a small positive step. If you use WatchFree+, go to Settings and switch 'Do Not Sell/Share My Data' to ON to limit sharing as much as the policy allows.\n\n#vizio #smarttv #privacypolicy #streamingprivacy #watchfreeplus #datasharing #tosupdate #privacyrights #TOSMonitor",
+      "caption_sha256": "52b259b049665fa5b247ae9705d45ad621e698398e13f4fd3b2286d12fad4ae6",
+      "published": false,
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
+      "site_status": "approved",
+      "post_days": "any",
+      "eligible_today": false,
+      "waiting_reason": "one_post_per_day"
+    },
+    {
       "id": "2026-09-01_two-minute-fix_2026-08-23_amazon-privacy",
       "date": "2026-09-01",
       "app": "Amazon",
@@ -8655,8 +8807,8 @@
       "eligible_today": false
     }
   ],
-  "total": 114,
-  "queued_count": 2,
+  "total": 116,
+  "queued_count": 4,
   "published_count": 73,
   "baseline_count": 6,
   "held_count": 3,
