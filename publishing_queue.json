@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-12T06:04:22Z",
+  "generated_at": "2026-12-12T06:59:35Z",
   "post_date": "2026-12-12",
   "posts": [
     {
@@ -6522,6 +6522,80 @@
       "waiting_reason": "one_post_per_day"
     },
     {
+      "app": "Telegram",
+      "accent": "#2AABEE",
+      "headline": "Telegram adds a News Feed with ad targeting",
+      "subhead": "Premium users may now see ads too",
+      "effective": "Effective December 11, 2026",
+      "changes": [
+        "Telegram Premium users may now see ads in a new Premium-only News Feed",
+        "A new News Feed section shows posts from channels you follow or Telegram recommends",
+        "Telegram uses your channel subscriptions and post feedback to personalize the feed",
+        "You can hide posts or remove channels from the feed at any time"
+      ],
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "Premium users lose their fully ad-free experience, and a new feed uses subscription data to personalize content, which is a meaningful shift.",
+      "actions": [
+        "Check the News Feed section in settings and adjust your topic preferences",
+        "If you are a Premium user, review the new News Feed ads change",
+        "Hide unwanted posts using 'Not Interested' to limit feed personalization data"
+      ],
+      "caption": "Telegram updated its Privacy Policy on December 11, 2026, introducing a new News Feed feature and changing what Premium subscribers should expect. The biggest surprise: Premium users, who previously saw no ads at all, may now see ads inside a new Premium-only News Feed added in December 2026. For all users, the new News Feed uses your channel subscriptions and your feedback on individual posts to recommend content. Telegram says it does not use private chat contents or contact lists for this. You can remove channels and adjust topic preferences at any time. If you are a Premium subscriber, be aware your ad-free status now has an exception worth checking.",
+      "hashtags": [
+        "telegram",
+        "privacypolicy",
+        "newsfeed",
+        "telegramads",
+        "telegrampeg",
+        "dataprivacy",
+        "appupdate",
+        "tosmonitor"
+      ],
+      "video_script": "Hey, Telegram just quietly updated its privacy policy, and there are two things you need to know. First, they added a brand new News Feed that recommends posts based on the channels you subscribe to and how you interact with content. Second, and this one stings a little, Telegram Premium users used to be completely ad-free, but now they may see ads inside this new Premium-only News Feed. It is worth knowing about, especially if you paid for Premium expecting zero ads. Full breakdown in the carousel - follow at tos underscore monitor for the next change.",
+      "categories": [
+        {
+          "tag": "third_party_sharing",
+          "explanation": "Telegram now processes channel subscription data and post feedback to personalize the new News Feed, expanding the data used for content recommendations beyond what was previously described."
+        }
+      ],
+      "caption_rendered": "Telegram updated its Privacy Policy on December 11, 2026, introducing a new News Feed feature and changing what Premium subscribers should expect. The biggest surprise: Premium users, who previously saw no ads at all, may now see ads inside a new Premium-only News Feed added in December 2026. For all users, the new News Feed uses your channel subscriptions and your feedback on individual posts to recommend content. Telegram says it does not use private chat contents or contact lists for this. You can remove channels and adjust topic preferences at any time. If you are a Premium subscriber, be aware your ad-free status now has an exception worth checking.\n\n#telegram #privacypolicy #newsfeed #telegramads #telegrampeg #dataprivacy #appupdate #tosmonitor #TOSMonitor",
+      "id": "2026-12-12_telegram-privacy",
+      "source_type": "diff",
+      "post_source": "posts/tos/2026-12-12_telegram-privacy_post.json",
+      "slide_folder": "2026-12-12_telegram-privacy",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-12_telegram-privacy/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-12_telegram-privacy/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-12_telegram-privacy/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-12_telegram-privacy/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-12_telegram-privacy/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-12_telegram-privacy/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "date": "2026-12-12",
+      "priority": 100,
+      "instagram_caption": "Telegram updated its Privacy Policy on December 11, 2026, introducing a new News Feed feature and changing what Premium subscribers should expect. The biggest surprise: Premium users, who previously saw no ads at all, may now see ads inside a new Premium-only News Feed added in December 2026. For all users, the new News Feed uses your channel subscriptions and your feedback on individual posts to recommend content. Telegram says it does not use private chat contents or contact lists for this. You can remove channels and adjust topic preferences at any time. If you are a Premium subscriber, be aware your ad-free status now has an exception worth checking.\n\n#telegram #privacypolicy #newsfeed #telegramads #telegrampeg #dataprivacy #appupdate #tosmonitor #TOSMonitor",
+      "caption_sha256": "d174567d2eb757d8daae56484f13b4c97303b54e76013d354d7b7ea747be32cc",
+      "published": false,
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
+      "site_status": "approved",
+      "post_days": "any",
+      "eligible_today": false,
+      "waiting_reason": "one_post_per_day"
+    },
+    {
       "id": "2026-09-01_two-minute-fix_2026-08-23_amazon-privacy",
       "date": "2026-09-01",
       "app": "Amazon",
@@ -8895,8 +8969,8 @@
       "eligible_today": false
     }
   ],
-  "total": 117,
-  "queued_count": 3,
+  "total": 118,
+  "queued_count": 4,
   "published_count": 74,
   "baseline_count": 6,
   "held_count": 3,

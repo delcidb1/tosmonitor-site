@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Telegram)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Hey, Telegram just quietly updated its privacy policy, and there are two things you need to know. First, they added a brand new News Feed that recommends posts based on the channels you subscribe to and how you interact with content. Second, and this one stings a little, Telegram Premium users used to be completely ad-free, but now they may see ads inside this new Premium-only News Feed. It is worth knowing about, especially if you paid for Premium expecting zero ads. Full breakdown in the carousel - follow at tos underscore monitor for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #2AABEE accent lighting looks at the
+camera and says: 'Telegram adds a News Feed with ad targeting. Premium users lose their fully ad-free experience, and a new feed uses subscription data to personalize content, which is a meaningful shift.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.
