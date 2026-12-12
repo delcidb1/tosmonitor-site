@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-12T07:06:29Z",
+  "generated_at": "2026-12-12T07:50:50Z",
   "post_date": "2026-12-12",
   "posts": [
     {
@@ -6438,14 +6438,16 @@
       "priority": 100,
       "instagram_caption": "Google updated its Privacy Policy on December 10, 2026, with several changes everyday users should know about. Google can now receive information about your general age range from third-party sources to tailor experiences. If you direct Google on certain YouTube content, your data may be shared with advertising partners to support content providers. The list of activity data Google collects has been quietly expanded to include 'unique identifiers' alongside IP addresses and crash reports. The policy also now explicitly states that protecting users includes ensuring age-appropriate experiences. None of these are alarm-level changes, but they expand the ways your data moves. Review your third-party app permissions and run a Privacy Checkup to make sure your settings still reflect your preferences.\n\n#googleprivacy #privacypolicy #dataprivacy #youtube #digitalrights #onlineprivacy #techpolicy #tosupdate #TOSMonitor",
       "caption_sha256": "efa88945dba4e13a2cc09f91bacb046dd4a5cdd5ae0a609beb0dfcf4a76aeaf9",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-11T16:35:46Z",
+      "instagram_post_id": "18118132298588136",
+      "instagram_permalink": "https://www.instagram.com/p/Dg0K9pzlFXC/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "eligible_today": false
     },
     {
       "app": "VIZIO",
@@ -8970,8 +8972,8 @@
     }
   ],
   "total": 118,
-  "queued_count": 4,
-  "published_count": 74,
+  "queued_count": 3,
+  "published_count": 75,
   "baseline_count": 6,
   "held_count": 3,
   "expired_count": 2,
