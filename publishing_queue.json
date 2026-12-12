@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-12T03:23:07Z",
-  "post_date": "2026-12-11",
+  "generated_at": "2026-12-12T06:04:22Z",
+  "post_date": "2026-12-12",
   "posts": [
     {
       "app": "Flock Safety",
@@ -6444,7 +6444,8 @@
       "instagram_status": "queued",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false,
+      "waiting_reason": "one_post_per_day"
     },
     {
       "app": "VIZIO",
@@ -8684,7 +8685,7 @@
       "post_days": [
         "Saturday"
       ],
-      "eligible_today": false
+      "eligible_today": true
     },
     {
       "id": "2026-12-06_weekly-recap",
