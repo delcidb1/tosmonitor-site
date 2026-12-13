@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Fnatic)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Fnatic Data Breach Hits 270K Accounts. 269,727 unique email addresses were found in the leaked data Exposed data included hashed passwords, dates of birth, and usernames Geographic locations, purchases, and linked social media profiles were also compromised Fnatic attributed the breach to a sophisticated, AI-assisted cyber attack Our verdict: important. Hashed passwords and personal identity details were exposed, making this breach worth acting on immediately. Full breakdown in the carousel - follow at tos underscore monitor for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #E11D48 accent lighting looks at the
+camera and says: 'Fnatic Data Breach Hits 270K Accounts. Hashed passwords and personal identity details were exposed, making this breach worth acting on immediately.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.
