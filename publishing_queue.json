@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-12T13:24:06Z",
+  "generated_at": "2026-12-13T00:20:33Z",
   "post_date": "2026-12-12",
   "posts": [
     {
@@ -6521,7 +6521,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "app": "Telegram",
@@ -6595,7 +6595,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-09-01_two-minute-fix_2026-08-23_amazon-privacy",
@@ -8753,15 +8753,18 @@
       "media_error": "",
       "instagram_caption": "PRIVACY RECEIPT · Pinterest\n\nThe receipt you never get after using Pinterest. Straight from its current privacy policy:\n\n🧾 Log data (kept): Log data (IP, browsing activity, searches, device info) is kept for 25 months to serve relevant ads and improve features.\n🧾 Hashed email & cookie ID (shared): Pinterest shares your cookie ID, IP address, and hashed email with Facebook Ads, Google Marketing Platform, and others to market Pinterest off-site.\n🧾 Inferred interests & prefs (inferred): Your clicks, boards, searches, and comments are combined with partner data to infer interests and preferences, then shared with ad networks.\n🧾 Offsite purchase history (collected): Advertisers share your visits to their sites and purchases you made with them so Pinterest can decide which ads to show you on and off Pinterest.\n🧾 Data after account deletion (kept): Pinterest retains data for legal and regulatory reasons even after your account is deleted, with no fixed end date stated.\n\nWhat you can do:\n1. Download everything Pinterest holds on you: Settings > Privacy and data > Request your data > Start request.\n2. Delete your account permanently: Settings > Account management > Delete account. Data removed in 7 days.\n3. Appeal a denied data request or raise a privacy concern directly at privacy-support@pinterest.com.\n\nSave this receipt and check it against your own settings.\n\n#PrivacyReceipt #DataPrivacy #KnowYourData #Pinterest #TOSMonitor",
       "caption_sha256": "63444e10047bed606785ddf460931b61c841401f2deb8c2c37d0e66e073ba0e8",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-12T16:36:33Z",
+      "instagram_post_id": "18048276845838931",
+      "instagram_permalink": "https://www.instagram.com/p/Dg2v2RJEcYB/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": [
         "Saturday"
       ],
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-12-06_weekly-recap",
@@ -8972,10 +8975,10 @@
     }
   ],
   "total": 118,
-  "queued_count": 3,
-  "published_count": 75,
+  "queued_count": 2,
+  "published_count": 76,
   "baseline_count": 6,
   "held_count": 3,
   "expired_count": 2,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
