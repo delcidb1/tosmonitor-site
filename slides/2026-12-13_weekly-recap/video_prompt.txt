@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (This Week in Privacy)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+8-state GPC opt-out sweep & Ryanair: 500K passengers hit. CalPrivacy and eight state AGs opened a sweep targeting businesses that ignore Global Privacy Control opt-out signals. Ryanair confirmed a breach at APEXX exposed names, contacts, and booking references of approximately 500,000 passengers. Telegram adds a News Feed with ad targeting Google's privacy policy just got several updates VIZIO clarifies when it shares your viewing data Our verdict: worth knowing. Regulators and courts are tightening enforcement of data opt-out rights, while third-party vendors continue to be a weak link exposing millions of consumers. Full breakdown in the carousel - follow at tos underscore monitor for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #38BDF8 accent lighting looks at the
+camera and says: '8-state GPC opt-out sweep & Ryanair: 500K passengers hit. Regulators and courts are tightening enforcement of data opt-out rights, while third-party vendors continue to be a weak link exposing millions of consumers.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.

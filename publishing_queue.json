@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-13T05:39:02Z",
+  "generated_at": "2026-12-13T05:42:21Z",
   "post_date": "2026-12-13",
   "posts": [
     {
@@ -8971,9 +8971,159 @@
       "site_status": "requires_review",
       "post_days": "any",
       "eligible_today": false
+    },
+    {
+      "id": "2026-12-13_weekly-recap",
+      "date": "2026-12-13",
+      "effective": "Dec 7–13, 2026",
+      "app": "This Week in Privacy",
+      "doc": "This Week in Privacy",
+      "post_type": "series",
+      "accent": "#38BDF8",
+      "categories": [],
+      "cover_query": "cyber security padlock data",
+      "source_doc": "TOSMonitor weekly recap for Dec 7–13, 2026",
+      "series_id": "weekly-recap",
+      "series_title": "This Week in Privacy",
+      "headline": "8-state GPC opt-out sweep & Ryanair: 500K passengers hit",
+      "subhead": "5 privacy and breach stories you may have missed",
+      "changes": [
+        "CalPrivacy and eight state AGs opened a sweep targeting businesses that ignore Global Privacy Control opt-out signals.",
+        "Ryanair confirmed a breach at APEXX exposed names, contacts, and booking references of approximately 500,000 passengers.",
+        "Telegram adds a News Feed with ad targeting",
+        "Google's privacy policy just got several updates",
+        "VIZIO clarifies when it shares your viewing data"
+      ],
+      "cover_lines": [
+        "8-state GPC opt-out sweep",
+        "Ryanair: 500K passengers hit",
+        "",
+        "",
+        ""
+      ],
+      "watch": [
+        {
+          "date": "2026-12-15",
+          "line": "Simplilearn $3M video privacy settlement claim deadline for US users",
+          "publisher": "Settlement Insight",
+          "source_url": "https://settlementinsight.com/news/simplilearn-settlement-3-million-video-privacy-claim-deadline-december-15-2026-anyone-who-used-site-or-app-since-february-26-2023-hearing-january-2027"
+        },
+        {
+          "date": "2026-12-16",
+          "line": "HRB Digital California website tracking settlement claim deadline",
+          "publisher": "Claim Money",
+          "source_url": "https://claimmoney.com/settlements/category/data-privacy/"
+        },
+        {
+          "date": "2026-12-21",
+          "line": "Prime Healthcare pixel privacy settlement claim deadline for patients",
+          "publisher": "Claim Money",
+          "source_url": "https://claimmoney.com/settlements/category/data-privacy/"
+        }
+      ],
+      "edition": 5,
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "Regulators and courts are tightening enforcement of data opt-out rights, while third-party vendors continue to be a weak link exposing millions of consumers.",
+      "actions": [
+        "Check haveibeenpwned.com for any email you use to sign in",
+        "Turn on two-factor sign-in for your email and bank accounts",
+        "Open one app you use daily and review its privacy settings"
+      ],
+      "stories": [
+        {
+          "line": "CalPrivacy and eight state AGs opened a sweep targeting businesses that ignore Global Privacy Control opt-out signals.",
+          "teaser": "8-state GPC opt-out sweep",
+          "publisher": "California Privacy Protection Agency",
+          "source_url": "https://privacy.ca.gov/2026/12/calprivacy-nationwide-partners-announce-bipartisan-privacy-sweep-opt-out-preference-signals",
+          "published": "2026-12-10",
+          "origin": "news"
+        },
+        {
+          "line": "Ryanair confirmed a breach at APEXX exposed names, contacts, and booking references of approximately 500,000 passengers.",
+          "teaser": "Ryanair: 500K passengers hit",
+          "publisher": "SC World",
+          "source_url": "https://www.scworld.com/brief/ryanair-passenger-data-exposed-in-third-party-payment-provider-breach",
+          "published": "2026-12-11",
+          "origin": "news"
+        },
+        {
+          "line": "Telegram adds a News Feed with ad targeting",
+          "publisher": "TOSMonitor",
+          "source_url": "https://delcidb1.github.io/tosmonitor-site/",
+          "published": "2026-12-12",
+          "origin": "tosmonitor",
+          "teaser": "",
+          "app": "Telegram"
+        },
+        {
+          "line": "Google's privacy policy just got several updates",
+          "publisher": "TOSMonitor",
+          "source_url": "https://delcidb1.github.io/tosmonitor-site/",
+          "published": "2026-12-11",
+          "origin": "tosmonitor",
+          "teaser": "",
+          "app": "Google"
+        },
+        {
+          "line": "VIZIO clarifies when it shares your viewing data",
+          "publisher": "TOSMonitor",
+          "source_url": "https://delcidb1.github.io/tosmonitor-site/",
+          "published": "2026-12-11",
+          "origin": "tosmonitor",
+          "teaser": "",
+          "app": "VIZIO"
+        }
+      ],
+      "story_sources": [
+        "https://privacy.ca.gov/2026/12/calprivacy-nationwide-partners-announce-bipartisan-privacy-sweep-opt-out-preference-signals",
+        "https://www.scworld.com/brief/ryanair-passenger-data-exposed-in-third-party-payment-provider-breach",
+        "https://delcidb1.github.io/tosmonitor-site/",
+        "https://delcidb1.github.io/tosmonitor-site/",
+        "https://delcidb1.github.io/tosmonitor-site/"
+      ],
+      "window_start": "2026-12-07",
+      "window_end": "2026-12-13",
+      "caption_rendered": "THIS WEEK IN PRIVACY · Dec 7–13, 2026\n\nWhat to watch in the next two weeks:\n📅 Dec 15: Simplilearn $3M video privacy settlement claim deadline for US users (via Settlement Insight)\n📅 Dec 16: HRB Digital California website tracking settlement claim deadline (via Claim Money)\n📅 Dec 21: Prime Healthcare pixel privacy settlement claim deadline for patients (via Claim Money)\n\nLast week's top privacy and data-breach stories:\n1. CalPrivacy and eight state AGs opened a sweep targeting businesses that ignore Global Privacy Control opt-out signals. (via California Privacy Protection Agency)\n2. Ryanair confirmed a breach at APEXX exposed names, contacts, and booking references of approximately 500,000 passengers. (via SC World)\n3. Telegram adds a News Feed with ad targeting (tracked by TOSMonitor)\n4. Google's privacy policy just got several updates (tracked by TOSMonitor)\n5. VIZIO clarifies when it shares your viewing data (tracked by TOSMonitor)\n\n🔖 Save this so you don't miss those deadlines.\n📤 Know a Ryanair customer? Send this to them.\n🔔 Follow @tos_monitor. One recap every Sunday, so you don't have to read 50 articles.\n\n#DataPrivacy #DataBreach #PrivacyNews #CyberSecurity #WeekInReview #TOSMonitor",
+      "approved": false,
+      "publish_to_site": false,
+      "priority": 300,
+      "draft": true,
+      "source_type": "evergreen",
+      "post_source": "posts/evergreen/2026-12-13_weekly-recap_post.json",
+      "slide_folder": "2026-12-13_weekly-recap",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-13_weekly-recap/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-13_weekly-recap/02_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-13_weekly-recap/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-13_weekly-recap/04_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-13_weekly-recap/05_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-13_weekly-recap/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_hook.png",
+        "03_changes.png",
+        "04_changes.png",
+        "05_changes.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "instagram_caption": "THIS WEEK IN PRIVACY · Dec 7–13, 2026\n\nWhat to watch in the next two weeks:\n📅 Dec 15: Simplilearn $3M video privacy settlement claim deadline for US users (via Settlement Insight)\n📅 Dec 16: HRB Digital California website tracking settlement claim deadline (via Claim Money)\n📅 Dec 21: Prime Healthcare pixel privacy settlement claim deadline for patients (via Claim Money)\n\nLast week's top privacy and data-breach stories:\n1. CalPrivacy and eight state AGs opened a sweep targeting businesses that ignore Global Privacy Control opt-out signals. (via California Privacy Protection Agency)\n2. Ryanair confirmed a breach at APEXX exposed names, contacts, and booking references of approximately 500,000 passengers. (via SC World)\n3. Telegram adds a News Feed with ad targeting (tracked by TOSMonitor)\n4. Google's privacy policy just got several updates (tracked by TOSMonitor)\n5. VIZIO clarifies when it shares your viewing data (tracked by TOSMonitor)\n\n🔖 Save this so you don't miss those deadlines.\n📤 Know a Ryanair customer? Send this to them.\n🔔 Follow @tos_monitor. One recap every Sunday, so you don't have to read 50 articles.\n\n#DataPrivacy #DataBreach #PrivacyNews #CyberSecurity #WeekInReview #TOSMonitor",
+      "caption_sha256": "21d24a27446a4c705b46d8fcc06518923123a34c6d9422d311f8c557ca32a392",
+      "published": false,
+      "publishable": false,
+      "status": "requires_review",
+      "instagram_status": "requires_review",
+      "site_status": "requires_review",
+      "post_days": [
+        "Sunday"
+      ],
+      "eligible_today": false
     }
   ],
-  "total": 118,
+  "total": 119,
   "queued_count": 2,
   "published_count": 76,
   "baseline_count": 6,
