@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-14T04:54:11Z",
-  "post_date": "2026-12-13",
+  "generated_at": "2026-12-14T05:08:20Z",
+  "post_date": "2026-12-14",
   "posts": [
     {
       "app": "Flock Safety",
@@ -6596,8 +6596,7 @@
       "instagram_status": "queued",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "eligible_today": true
     },
     {
       "id": "2026-12-13_breach_fnatic",
@@ -9202,8 +9201,8 @@
       "caption_sha256": "21d24a27446a4c705b46d8fcc06518923123a34c6d9422d311f8c557ca32a392",
       "published": false,
       "publishable": false,
-      "status": "requires_review",
-      "instagram_status": "requires_review",
+      "status": "expired",
+      "instagram_status": "expired",
       "site_status": "requires_review",
       "post_days": [
         "Sunday"
@@ -9216,6 +9215,6 @@
   "published_count": 77,
   "baseline_count": 6,
   "held_count": 3,
-  "expired_count": 2,
-  "eligible_today_count": 0
+  "expired_count": 3,
+  "eligible_today_count": 1
 }
