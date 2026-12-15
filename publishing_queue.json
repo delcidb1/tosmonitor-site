@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-14T13:24:18Z",
+  "generated_at": "2026-12-15T00:05:42Z",
   "post_date": "2026-12-14",
   "posts": [
     {
@@ -6590,13 +6590,16 @@
       "priority": 100,
       "instagram_caption": "Telegram updated its Privacy Policy on December 11, 2026, introducing a new News Feed feature and changing what Premium subscribers should expect. The biggest surprise: Premium users, who previously saw no ads at all, may now see ads inside a new Premium-only News Feed added in December 2026. For all users, the new News Feed uses your channel subscriptions and your feedback on individual posts to recommend content. Telegram says it does not use private chat contents or contact lists for this. You can remove channels and adjust topic preferences at any time. If you are a Premium subscriber, be aware your ad-free status now has an exception worth checking.\n\n#telegram #privacypolicy #newsfeed #telegramads #telegrampeg #dataprivacy #appupdate #tosmonitor #TOSMonitor",
       "caption_sha256": "d174567d2eb757d8daae56484f13b4c97303b54e76013d354d7b7ea747be32cc",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-14T16:32:54Z",
+      "instagram_post_id": "18144866446746257",
+      "instagram_permalink": "https://www.instagram.com/p/Dg75B9HkXwC/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-12-13_breach_fnatic",
@@ -9211,10 +9214,10 @@
     }
   ],
   "total": 120,
-  "queued_count": 1,
-  "published_count": 77,
+  "queued_count": 0,
+  "published_count": 78,
   "baseline_count": 6,
   "held_count": 3,
   "expired_count": 3,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
