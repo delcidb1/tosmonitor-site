@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (FanDuel)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+What FanDuel's policy change really means. FanDuel Group now replaces 'FanDuel Inc. and FanDuel SG LLC' as the named entity. Policy now explicitly covers Sportsbook, FanDuel Predicts, and Casino apps. Skill Games and DFS site descriptions simplified; specific research URL removed. Our verdict: worth knowing. More products and a broader corporate entity are now covered, meaning more of your activity falls under this single policy. Full breakdown in the carousel - follow at tos underscore monitor for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #1493FF accent lighting looks at the
+camera and says: 'What FanDuel's policy change really means. More products and a broader corporate entity are now covered, meaning more of your activity falls under this single policy.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.

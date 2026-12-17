@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-17T19:04:52Z",
+  "generated_at": "2026-12-17T19:12:27Z",
   "post_date": "2026-12-17",
   "posts": [
     {
@@ -9211,9 +9211,78 @@
         "Sunday"
       ],
       "eligible_today": false
+    },
+    {
+      "id": "2026-12-17_clause-really-means_2026-12-03_fanduel-privacy",
+      "date": "2026-12-17",
+      "effective": "Updated December 17, 2026",
+      "app": "FanDuel",
+      "doc": "What This Clause Really Means",
+      "post_type": "series",
+      "accent": "#1493FF",
+      "categories": [
+        {
+          "tag": "third_party_sharing",
+          "explanation": "The responsible entity changed from two specific legal companies to the broader 'FanDuel Group,' which could affect which entities within that group handle or share your data."
+        }
+      ],
+      "source_doc": "TOSMonitor series based on a monitored policy · 2026-12-03_fanduel-privacy",
+      "source_post_id": "2026-12-03_fanduel-privacy",
+      "series_id": "clause-really-means",
+      "series_title": "What This Clause Really Means",
+      "approved": false,
+      "publish_to_site": false,
+      "priority": 300,
+      "draft": true,
+      "headline": "What FanDuel's policy change really means",
+      "subhead": "Plain English for the part most people would otherwise skip.",
+      "changes": [
+        "FanDuel Group now replaces 'FanDuel Inc. and FanDuel SG LLC' as the named entity.",
+        "Policy now explicitly covers Sportsbook, FanDuel Predicts, and Casino apps.",
+        "Skill Games and DFS site descriptions simplified; specific research URL removed."
+      ],
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "More products and a broader corporate entity are now covered, meaning more of your activity falls under this single policy.",
+      "actions": [
+        "Re-read the full policy if you use Sportsbook, Casino, or Predicts.",
+        "Check your data-sharing preferences in each FanDuel app's settings.",
+        "Note the new entity name if you ever need to submit a data request."
+      ],
+      "caption_rendered": "WHAT THIS CLAUSE REALLY MEANS · FanDuel\n\nFanDuel quietly expanded its privacy policy scope\n\nIn plain English:\n• FanDuel Group now replaces 'FanDuel Inc. and FanDuel SG LLC' as the named entity.\n• Policy now explicitly covers Sportsbook, FanDuel Predicts, and Casino apps.\n• Skill Games and DFS site descriptions simplified; specific research URL removed.\n\nRead the source policy before making account decisions.\n\n#PrivacyExplained #TermsOfService #DataPrivacy #ConsumerRights #TOSMonitor",
+      "source_type": "evergreen",
+      "post_source": "posts/evergreen/2026-12-17_clause-really-means_2026-12-03_fanduel-privacy_post.json",
+      "slide_folder": "2026-12-17_clause-really-means_2026-12-03_fanduel-privacy",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-17_clause-really-means_2026-12-03_fanduel-privacy/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-17_clause-really-means_2026-12-03_fanduel-privacy/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-17_clause-really-means_2026-12-03_fanduel-privacy/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-17_clause-really-means_2026-12-03_fanduel-privacy/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-17_clause-really-means_2026-12-03_fanduel-privacy/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-17_clause-really-means_2026-12-03_fanduel-privacy/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "instagram_caption": "WHAT THIS CLAUSE REALLY MEANS · FanDuel\n\nFanDuel quietly expanded its privacy policy scope\n\nIn plain English:\n• FanDuel Group now replaces 'FanDuel Inc. and FanDuel SG LLC' as the named entity.\n• Policy now explicitly covers Sportsbook, FanDuel Predicts, and Casino apps.\n• Skill Games and DFS site descriptions simplified; specific research URL removed.\n\nRead the source policy before making account decisions.\n\n#PrivacyExplained #TermsOfService #DataPrivacy #ConsumerRights #TOSMonitor",
+      "caption_sha256": "fdb196a0f6d658e07d80a6ae675e553c4b0482f4405b3054e8ead80f321f4497",
+      "published": false,
+      "publishable": false,
+      "status": "requires_review",
+      "instagram_status": "requires_review",
+      "site_status": "requires_review",
+      "post_days": "any",
+      "eligible_today": false
     }
   ],
-  "total": 120,
+  "total": 121,
   "queued_count": 0,
   "published_count": 78,
   "baseline_count": 6,
