@@ -1,5 +1,50 @@
 [
   {
+    "id": "2026-12-13_breach_fnatic",
+    "app": "Fnatic",
+    "doc": "Data Breach",
+    "post_type": "data_breach",
+    "accent": "#E11D48",
+    "headline": "Fnatic Data Breach Hits 270K Accounts",
+    "subhead": "Passwords, purchases, and personal details exposed in breach",
+    "effective": "Reported 2026-12-12",
+    "changes": [
+      "269,727 unique email addresses were found in the leaked data",
+      "Exposed data included hashed passwords, dates of birth, and usernames",
+      "Geographic locations, purchases, and linked social media profiles were also compromised",
+      "Fnatic attributed the breach to a sophisticated, AI-assisted cyber attack"
+    ],
+    "verdict": "IMPORTANT",
+    "verdict_text": "Hashed passwords and personal identity details were exposed, making this breach worth acting on immediately.",
+    "actions": [
+      "Change your Fnatic password and any reused passwords immediately",
+      "Enable two-factor authentication on your Fnatic account",
+      "Watch for phishing emails targeting your exposed email address"
+    ],
+    "categories": [],
+    "source_doc": "https://haveibeenpwned.com/PwnedWebsites#Fnatic",
+    "date": "2026-12-13",
+    "slide_folder": "2026-12-13_breach_fnatic",
+    "slide_count": 6,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_verdict.png",
+      "05_action.png",
+      "06_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/breaches/2026-12-13_breach_fnatic_post.json",
+    "effective_date": "2026-12-13",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
     "id": "2026-12-12_telegram-privacy",
     "app": "Telegram",
     "accent": "#2AABEE",
@@ -149,6 +194,140 @@
     "published_at": "2026-12-11T16:35:46Z",
     "preview_hook": "Source: https://policies.google.com/privacy",
     "key_changes": []
+  },
+  {
+    "id": "2026-12-11_breach_breachforums-breached-st",
+    "app": "BreachForums (breached.st)",
+    "doc": "Data Breach",
+    "post_type": "data_breach",
+    "accent": "#E11D48",
+    "headline": "BreachForums itself got breached in 2026",
+    "subhead": "Hacker forum's own user data leaked to rivals",
+    "effective": "Reported 2026-12-10",
+    "changes": [
+      "330,428 unique email addresses were exposed in the leaked data",
+      "Usernames and display names were also included in the breach",
+      "Data was published to a rival forum in December 2026",
+      "Account creation dates running through to early December 2026 were included"
+    ],
+    "verdict": "WORTH_KNOWING",
+    "verdict_text": "No passwords or financial data were listed as exposed. Email addresses, usernames, and display names were affected.",
+    "actions": [
+      "Check if your email appears on Have I Been Pwned",
+      "Be alert for phishing emails targeting your exposed address",
+      "Consider using a unique alias email for forum accounts"
+    ],
+    "categories": [],
+    "source_doc": "https://haveibeenpwned.com/PwnedWebsites#BreachForumsBreachedSt",
+    "date": "2026-12-11",
+    "slide_folder": "2026-12-11_breach_breachforums-breached-st",
+    "slide_count": 6,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_verdict.png",
+      "05_action.png",
+      "06_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/breaches/2026-12-11_breach_breachforums-breached-st_post.json",
+    "effective_date": "2026-12-11",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
+    "id": "2026-12-10_breach_proliance-surgeons-inc",
+    "app": "Proliance Surgeons, Inc",
+    "doc": "Data Breach",
+    "post_type": "data_breach",
+    "accent": "#E11D48",
+    "headline": "Proliance Surgeons hit by unauthorized access breach",
+    "subhead": "Over 1.6 million Washington residents' data affected",
+    "effective": "Reported 2026-12-01",
+    "changes": [
+      "Unauthorized access to Proliance Surgeons systems occurred on September 2, 2026",
+      "1,689,801 Washington residents were affected by the breach",
+      "Breach was listed by the Washington Attorney General on December 1, 2026"
+    ],
+    "verdict": "IMPORTANT",
+    "verdict_text": "Over 1.6 million people are affected, meeting the threshold for serious concern and action.",
+    "actions": [
+      "Monitor any mail or emails from Proliance Surgeons closely",
+      "Place a free fraud alert or credit freeze with all three bureaus",
+      "Watch your financial and health accounts for any suspicious activity"
+    ],
+    "categories": [],
+    "source_doc": "https://www.atg.wa.gov/data-breach-notifications",
+    "date": "2026-12-10",
+    "slide_folder": "2026-12-10_breach_proliance-surgeons-inc",
+    "slide_count": 6,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_verdict.png",
+      "05_action.png",
+      "06_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/breaches/2026-12-10_breach_proliance-surgeons-inc_post.json",
+    "effective_date": "2026-12-10",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
+    "id": "2026-12-08_breach_doordash-2026",
+    "app": "DoorDash (2026)",
+    "doc": "Data Breach",
+    "post_type": "data_breach",
+    "accent": "#E11D48",
+    "headline": "DoorDash Hit: 274 Million Email Addresses Exposed",
+    "subhead": "Names, phones, and addresses also leaked in massive breach",
+    "effective": "Reported 2026-12-07",
+    "changes": [
+      "DoorDash identified an AI-powered cyberattack commencing October 22, 2026",
+      "A group called 'The Cabal' claimed responsibility and published sample data",
+      "273.9 million unique email addresses were included in the leaked data",
+      "Names, phone numbers, and physical addresses were also exposed"
+    ],
+    "verdict": "IMPORTANT",
+    "verdict_text": "Over 273 million people affected. Names, emails, phone numbers, and physical addresses were all exposed.",
+    "actions": [
+      "Check your DoorDash email for a direct notification from them",
+      "Watch for phishing emails or texts using your name and address",
+      "Consider using a unique email alias for food delivery apps going forward"
+    ],
+    "categories": [],
+    "source_doc": "https://haveibeenpwned.com/PwnedWebsites#DoorDash2026",
+    "date": "2026-12-08",
+    "slide_folder": "2026-12-08_breach_doordash-2026",
+    "slide_count": 6,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_verdict.png",
+      "05_action.png",
+      "06_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/breaches/2026-12-08_breach_doordash-2026_post.json",
+    "effective_date": "2026-12-08",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
   },
   {
     "id": "2026-12-05_uber-privacy-riders",
@@ -422,50 +601,6 @@
     "key_changes": []
   },
   {
-    "id": "2026-12-03_roblox-privacy",
-    "app": "Roblox",
-    "accent": "#E8232A",
-    "headline": "Roblox updates a kids privacy resource link",
-    "subhead": "A COPPA guide link quietly got a new destination",
-    "effective": "Updated December 03, 2026",
-    "changes": [
-      "A kidSAFE COPPA guide link now points to a new PDF URL",
-      "The link text changed from a raw URL to 'A Parent's Guide to COPPA'",
-      "The new PDF is dated October 2026, replacing the older web page",
-      "No changes to actual data collection or privacy practices were made"
-    ],
-    "verdict": "MINOR",
-    "verdict_text": "Only a reference link and its display text were updated. No data practices, rights, or sharing changed.",
-    "actions": [
-      "Bookmark the new COPPA guide PDF directly if you are a parent on Roblox",
-      "Check Roblox privacy settings for any child accounts you manage",
-      "No urgent action needed; this is an informational link update only"
-    ],
-    "categories": [],
-    "date": "2026-12-03",
-    "slide_folder": "2026-12-03_roblox-privacy",
-    "slide_count": 6,
-    "has_slides": true,
-    "media_files": [
-      "01_hook.png",
-      "02_changes.png",
-      "03_changes.png",
-      "04_verdict.png",
-      "05_action.png",
-      "06_outro.png"
-    ],
-    "published": false,
-    "post_source": "posts/tos/2026-12-03_roblox-privacy_post.json",
-    "effective_date": "2026-12-03",
-    "site_status": "approved",
-    "instagram_status": "held",
-    "instagram_permalink": "",
-    "instagram_post_id": "",
-    "published_at": "",
-    "preview_hook": "Source: https://raw.githubusercontent.com/OpenTermsArchive/contrib-versions/main/Roblox/Privacy%20Policy.md",
-    "key_changes": []
-  },
-  {
     "id": "2026-12-03_fanduel-privacy",
     "app": "FanDuel",
     "accent": "#1493FF",
@@ -515,6 +650,51 @@
     "key_changes": []
   },
   {
+    "id": "2026-12-02_breach_breachforums-2026",
+    "app": "BreachForums (2026)",
+    "doc": "Data Breach",
+    "post_type": "data_breach",
+    "accent": "#E11D48",
+    "headline": "BreachForums itself got breached by rivals",
+    "subhead": "Hacker forum hacked; 711k emails exposed publicly",
+    "effective": "Reported 2026-12-02",
+    "changes": [
+      "A rival forum breached BreachForums in December 2026 and published data publicly",
+      "711,462 unique email addresses were found in the leaked data",
+      "Registered user records included usernames and Argon2 password hashes",
+      "Private messages and forum posts were also part of the exposed data"
+    ],
+    "verdict": "IMPORTANT",
+    "verdict_text": "Passwords and private messages were exposed. Over 711,000 people are affected.",
+    "actions": [
+      "Change your BreachForums password immediately if you have an account",
+      "Change the same password anywhere else you reused it",
+      "Check haveibeenpwned.com to see if your email was in the leak"
+    ],
+    "categories": [],
+    "source_doc": "https://haveibeenpwned.com/PwnedWebsites#BreachForums2026",
+    "date": "2026-12-02",
+    "slide_folder": "2026-12-02_breach_breachforums-2026",
+    "slide_count": 6,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_verdict.png",
+      "05_action.png",
+      "06_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/breaches/2026-12-02_breach_breachforums-2026_post.json",
+    "effective_date": "2026-12-02",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
     "id": "2026-12-01_uber-privacy-drivers",
     "app": "Uber",
     "accent": "#000000",
@@ -561,6 +741,51 @@
     "published_at": "2026-12-01T16:32:45Z",
     "preview_hook": "Source: https://www.uber.com/global/en/privacy-notice-drivers-delivery-people/",
     "key_changes": []
+  },
+  {
+    "id": "2026-12-01_breach_decathlon",
+    "app": "Decathlon",
+    "doc": "Data Breach",
+    "post_type": "data_breach",
+    "accent": "#E11D48",
+    "headline": "Decathlon breach exposes 137,000 customers' data",
+    "subhead": "Order and delivery details leaked to a hacking forum",
+    "effective": "Reported 2026-11-29",
+    "changes": [
+      "An external service provider was the source of the breach",
+      "Data published to a popular hacking forum after the breach",
+      "Exposed: names, phone numbers, physical addresses, and purchases",
+      "Decathlon confirmed no passwords or banking information were compromised"
+    ],
+    "verdict": "WORTH_KNOWING",
+    "verdict_text": "No passwords or financial data were exposed, but your name, address, and order history were leaked.",
+    "actions": [
+      "Watch for phishing emails or texts using your name and order details",
+      "Be cautious of unexpected delivery-related messages or calls",
+      "Consider updating your Decathlon account email if you want extra caution"
+    ],
+    "categories": [],
+    "source_doc": "https://haveibeenpwned.com/PwnedWebsites#Decathlon",
+    "date": "2026-12-01",
+    "slide_folder": "2026-12-01_breach_decathlon",
+    "slide_count": 6,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_verdict.png",
+      "05_action.png",
+      "06_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/breaches/2026-12-01_breach_decathlon_post.json",
+    "effective_date": "2026-12-01",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
   },
   {
     "id": "2026-11-28_privacy-receipt_2026-11-17_breach-watch",
@@ -837,6 +1062,147 @@
     "effective_date": "2026-11-22",
     "site_status": "approved",
     "instagram_status": "expired",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
+    "id": "2026-11-21_privacy-receipt_2026-11-04_oura-privacy",
+    "app": "Oura",
+    "doc": "Privacy Receipt",
+    "post_type": "series",
+    "accent": "#1a1a2e",
+    "headline": "Your Oura privacy receipt",
+    "subhead": "6 things Oura's privacy policy says it does with your data.",
+    "effective": "Updated November 21, 2026",
+    "changes": [
+      "Your data for Oura's AI: Oura may collect and use your personal data to develop, test, and improve its own AI and large language model-powered features.",
+      "Reproductive health data: Oura collects reproductive and sexual health information, which its policy treats as sensitive data.",
+      "Data at merger/acquisition: Your data may be disclosed if Oura is part of a merger, acquisition or sale.",
+      "Cancelled account data: Cancelling your Oura Membership does NOT delete your data. Data is only removed if you separately delete your account.",
+      "Aggregated health trends: Oura uses anonymised, aggregated data to identify and publicly share broad health trends, e.g. average Sleep Score by country.",
+      "Third-party integrations: If you connect another app, the data you send it is governed by that app's own privacy policy."
+    ],
+    "verdict": "WORTH_KNOWING",
+    "verdict_text": "Oura collects sensitive health data, including reproductive health, can use it to build its AI, and keeps it after you cancel unless you delete your account.",
+    "actions": [
+      "Delete health data by range: App menu > Settings > Security & Privacy > Manage data > Delete data",
+      "Submit data access, correction, or deletion requests by emailing dataprotection@ouraring.com"
+    ],
+    "categories": [
+      {
+        "tag": "third_party_sharing",
+        "explanation": "Oura inserted itself as a potential independent controller of research data alongside the Research Sponsor, changing the data responsibility structure and potentially how your health data is used or shared."
+      }
+    ],
+    "source_doc": "TOSMonitor series based on a monitored policy \u00b7 2026-11-04_oura-privacy",
+    "date": "2026-11-21",
+    "slide_folder": "2026-11-21_privacy-receipt_2026-11-04_oura-privacy",
+    "slide_count": 6,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_verdict.png",
+      "05_action.png",
+      "06_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/evergreen/2026-11-21_privacy-receipt_2026-11-04_oura-privacy_post.json",
+    "effective_date": "2026-11-21",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
+    "id": "2026-11-20_breach_too-lost",
+    "app": "Too Lost",
+    "doc": "Data Breach",
+    "post_type": "data_breach",
+    "accent": "#E11D48",
+    "headline": "Too Lost breach hits 724,000 music accounts",
+    "subhead": "Passwords, IDs, and payment data exposed in breach",
+    "effective": "Reported 2026-11-20",
+    "changes": [
+      "724,323 unique email addresses belonging to artists, collaborators, and fans were exposed",
+      "Some records contained bcrypt password hashes",
+      "A small subset included passport, driver's licence, or national ID numbers",
+      "Partial credit card data (last 4 digits and card type) and payouts to artists were also leaked"
+    ],
+    "verdict": "IMPORTANT",
+    "verdict_text": "Passwords, government-issued ID numbers, and partial financial data were exposed. This is a serious breach.",
+    "actions": [
+      "Change your Too Lost password immediately and anywhere you reused it",
+      "Monitor bank and card statements for any suspicious activity",
+      "Watch for phishing emails targeting your name, email, or payout details"
+    ],
+    "categories": [],
+    "source_doc": "https://haveibeenpwned.com/PwnedWebsites#TooLost",
+    "date": "2026-11-20",
+    "slide_folder": "2026-11-20_breach_too-lost",
+    "slide_count": 6,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_verdict.png",
+      "05_action.png",
+      "06_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/breaches/2026-11-20_breach_too-lost_post.json",
+    "effective_date": "2026-11-20",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
+    "id": "2026-11-20_breach_careers360",
+    "app": "Careers360",
+    "doc": "Data Breach",
+    "post_type": "data_breach",
+    "accent": "#E11D48",
+    "headline": "Careers360 breach exposes 3.6M users' data",
+    "subhead": "Education platform leak includes exam results and caste data",
+    "effective": "Reported 2026-11-20",
+    "changes": [
+      "3,609,421 unique email addresses were found in the leaked data",
+      "Records included names, phone numbers, genders, and caste categories",
+      "Most records also contained entrance exam results, ranks, and marks",
+      "Data allegedly appeared on a public hacking forum in November 2026"
+    ],
+    "verdict": "IMPORTANT",
+    "verdict_text": "Over 3.6 million people are affected. Sensitive academic records, caste data, and personal details were exposed.",
+    "actions": [
+      "Change your Careers360 password immediately and enable two-factor authentication",
+      "Watch for phishing emails targeting students using your exam or personal details",
+      "Check Have I Been Pwned to confirm if your email was included"
+    ],
+    "categories": [],
+    "source_doc": "https://haveibeenpwned.com/PwnedWebsites#Careers360",
+    "date": "2026-11-20",
+    "slide_folder": "2026-11-20_breach_careers360",
+    "slide_count": 6,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_verdict.png",
+      "05_action.png",
+      "06_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/breaches/2026-11-20_breach_careers360_post.json",
+    "effective_date": "2026-11-20",
+    "site_status": "approved",
+    "instagram_status": "queued",
     "instagram_permalink": "",
     "instagram_post_id": "",
     "published_at": ""
@@ -1137,6 +1503,90 @@
     "key_changes": []
   },
   {
+    "id": "2026-11-12_breach_vanguard-group",
+    "app": "Vanguard Group",
+    "doc": "Data Breach",
+    "post_type": "data_breach",
+    "accent": "#E11D48",
+    "headline": "Vanguard Group data breach confirmed",
+    "subhead": "What we know and what to do now",
+    "effective": "Reported 2026-11-11",
+    "changes": [
+      "The California Attorney General listed a Vanguard Group data breach on 2026-11-11.",
+      "Breach date(s) on record: 2026-07-29, 2026-07-30, 2026-07-31."
+    ],
+    "verdict": "WORTH_KNOWING",
+    "verdict_text": "If you have an account with them, take a few minutes to secure it.",
+    "actions": [
+      "Change your Vanguard Group password and any reused elsewhere.",
+      "Turn on two-factor authentication for this account.",
+      "Distrust emails or texts mentioning Vanguard Group - phishing follows breaches."
+    ],
+    "categories": [],
+    "source_doc": "https://oag.ca.gov/privacy/databreach/list",
+    "date": "2026-11-12",
+    "slide_folder": "2026-11-12_breach_vanguard-group",
+    "slide_count": 5,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_verdict.png",
+      "04_action.png",
+      "05_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/breaches/2026-11-12_breach_vanguard-group_post.json",
+    "effective_date": "2026-11-12",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
+    "id": "2026-11-12_breach_uber-technologies",
+    "app": "Uber Technologies",
+    "doc": "Data Breach",
+    "post_type": "data_breach",
+    "accent": "#E11D48",
+    "headline": "Uber Technologies data breach confirmed",
+    "subhead": "What we know and what to do now",
+    "effective": "Reported 2026-11-10",
+    "changes": [
+      "The California Attorney General listed a Uber Technologies data breach on 2026-11-10.",
+      "Breach date(s) on record: 2026-10-07."
+    ],
+    "verdict": "WORTH_KNOWING",
+    "verdict_text": "If you have an account with them, take a few minutes to secure it.",
+    "actions": [
+      "Change your Uber Technologies password and any reused elsewhere.",
+      "Turn on two-factor authentication for this account.",
+      "Distrust emails or texts mentioning Uber Technologies - phishing follows breaches."
+    ],
+    "categories": [],
+    "source_doc": "https://oag.ca.gov/privacy/databreach/list",
+    "date": "2026-11-12",
+    "slide_folder": "2026-11-12_breach_uber-technologies",
+    "slide_count": 5,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_verdict.png",
+      "04_action.png",
+      "05_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/breaches/2026-11-12_breach_uber-technologies_post.json",
+    "effective_date": "2026-11-12",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
     "id": "2026-11-12_breach_telecare-health",
     "app": "Telecare Health",
     "doc": "Data Breach",
@@ -1179,6 +1629,51 @@
     "instagram_permalink": "https://www.instagram.com/p/Df08g2DDLzK/",
     "instagram_post_id": "18116073821135197",
     "published_at": "2026-11-17T03:17:22Z"
+  },
+  {
+    "id": "2026-11-11_breach_youhack",
+    "app": "YouHack",
+    "doc": "Data Breach",
+    "post_type": "data_breach",
+    "accent": "#E11D48",
+    "headline": "YouHack Forum Breach Exposed 7M Email Addresses",
+    "subhead": "Passwords and usernames leaked from Russian hacking forum",
+    "effective": "Reported 2026-11-11",
+    "changes": [
+      "7.2 million unique email addresses were exposed in the breach",
+      "Forum members' MD5 password hashes were leaked, most unsalted",
+      "Usernames and IP addresses of forum members were also exposed",
+      "Forum posts contained email and password pairs of other victims"
+    ],
+    "verdict": "IMPORTANT",
+    "verdict_text": "Passwords were exposed. If you reused credentials from YouHack elsewhere, those accounts may be at risk.",
+    "actions": [
+      "Check if your email appears on Have I Been Pwned",
+      "Change any password reused from YouHack on other sites",
+      "Enable two-factor authentication on accounts using the same password"
+    ],
+    "categories": [],
+    "source_doc": "https://haveibeenpwned.com/PwnedWebsites#YouHack",
+    "date": "2026-11-11",
+    "slide_folder": "2026-11-11_breach_youhack",
+    "slide_count": 6,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_verdict.png",
+      "05_action.png",
+      "06_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/breaches/2026-11-11_breach_youhack_post.json",
+    "effective_date": "2026-11-11",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
   },
   {
     "id": "2026-11-11_breach_premise-health-holding",
@@ -1224,6 +1719,51 @@
     "instagram_permalink": "https://www.instagram.com/p/DgF0qq7IJ9y/",
     "instagram_post_id": "18040782611892836",
     "published_at": "2026-11-23T16:35:51Z"
+  },
+  {
+    "id": "2026-11-10_breach_quantum-health",
+    "app": "Quantum Health",
+    "doc": "Data Breach",
+    "post_type": "data_breach",
+    "accent": "#E11D48",
+    "headline": "Quantum Health cyberattack hit 15,000 Washington residents",
+    "subhead": "A cyberattack exposed data of thousands of members.",
+    "effective": "Reported 2026-10-27",
+    "changes": [
+      "A cyberattack targeted Quantum Health on June 1, 2026.",
+      "15,321 Washington residents were affected by the breach.",
+      "The breach was listed by the Washington Attorney General.",
+      "Attack type was classified as other cyberattack."
+    ],
+    "verdict": "WORTH_KNOWING",
+    "verdict_text": "The record confirms a cyberattack but does not specify what personal data was exposed.",
+    "actions": [
+      "Check your email for any notice from Quantum Health.",
+      "Monitor your accounts for any unusual or unexpected activity.",
+      "Contact Quantum Health directly to ask what data was affected."
+    ],
+    "categories": [],
+    "source_doc": "https://www.atg.wa.gov/data-breach-notifications",
+    "date": "2026-11-10",
+    "slide_folder": "2026-11-10_breach_quantum-health",
+    "slide_count": 6,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_verdict.png",
+      "05_action.png",
+      "06_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/breaches/2026-11-10_breach_quantum-health_post.json",
+    "effective_date": "2026-11-10",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
   },
   {
     "id": "2026-11-09_microsoft-privacy",
@@ -2112,50 +2652,6 @@
     "key_changes": []
   },
   {
-    "id": "2026-10-21_nanit-privacy",
-    "app": "Nanit",
-    "accent": "#1a1a2e",
-    "headline": "Nanit updates privacy policy contact details",
-    "subhead": "New EU and UK reps named \u2014 here's what changed",
-    "effective": "Effective October 21, 2026",
-    "changes": [
-      "Nanit now lists a formal EU Representative (MyEDPO Ltd, Ireland) for GDPR contacts",
-      "UK Representative (MyEDPO UK Ltd, London) explicitly added for UK data queries",
-      "DPO contact address reformatted and clarified \u2014 same address, cleaner presentation",
-      "Data Privacy Framework adherence statement moved and kept, no substance removed"
-    ],
-    "verdict": "MINOR",
-    "verdict_text": "Changes are administrative \u2014 new regional contacts for EU/UK users, no data collection or sharing practices altered.",
-    "actions": [
-      "EU/UK users: note the new regional contact for data requests or complaints",
-      "Check privacy@nanit.com still works if you have an active data access request",
-      "No account setting changes needed \u2014 your data practices are unchanged"
-    ],
-    "categories": [],
-    "date": "2026-10-21",
-    "slide_folder": "2026-10-21_nanit-privacy",
-    "slide_count": 6,
-    "has_slides": true,
-    "media_files": [
-      "01_hook.png",
-      "02_changes.png",
-      "03_changes.png",
-      "04_verdict.png",
-      "05_action.png",
-      "06_outro.png"
-    ],
-    "published": false,
-    "post_source": "posts/tos/2026-10-21_nanit-privacy_post.json",
-    "effective_date": "2026-10-21",
-    "site_status": "approved",
-    "instagram_status": "held",
-    "instagram_permalink": "",
-    "instagram_post_id": "",
-    "published_at": "",
-    "preview_hook": "Source: https://www.nanit.com/pages/privacy-policy",
-    "key_changes": []
-  },
-  {
     "id": "2026-10-16_google-privacy",
     "app": "Google",
     "accent": "#4285F4",
@@ -2410,53 +2906,6 @@
     "instagram_permalink": "https://www.instagram.com/p/DeQWgGqGxtx/",
     "instagram_post_id": "18068293997775617",
     "published_at": "2026-10-09T01:41:08Z"
-  },
-  {
-    "id": "2026-10-01_google-privacy",
-    "app": "Google",
-    "accent": "#4285F4",
-    "headline": "Google quietly trimmed two policy explainers",
-    "subhead": "Small removals \u2014 but what did they say?",
-    "effective": "Updated October 01, 2026",
-    "changes": [
-      "Two 'Learn more' help links removed from the privacy policy text",
-      "Link near Google Photos albums section no longer present",
-      "Link near health and fitness data section also removed",
-      "Underlying data practices described in surrounding text unchanged"
-    ],
-    "verdict": "MINOR",
-    "verdict_text": "Only inline help links were removed; no data collection, sharing, or retention rules changed.",
-    "actions": [
-      "Re-read the Google Photos and health data sections directly for full context",
-      "Check Google's Help Center if you want deeper explanations previously linked",
-      "No account setting changes are needed at this time"
-    ],
-    "categories": [],
-    "date": "2026-10-01",
-    "slide_folder": "2026-10-01_google-privacy",
-    "slide_count": 6,
-    "has_slides": true,
-    "media_files": [
-      "01_hook.png",
-      "02_changes.png",
-      "03_changes.png",
-      "04_verdict.png",
-      "05_action.png",
-      "06_outro.png"
-    ],
-    "published": false,
-    "post_source": "posts/tos/2026-10-01_google-privacy_post.json",
-    "effective_date": "2026-10-01",
-    "site_status": "approved",
-    "instagram_status": "held",
-    "instagram_permalink": "",
-    "instagram_post_id": "",
-    "published_at": "",
-    "preview_hook": "Source: https://policies.google.com/privacy",
-    "key_changes": [
-      "Two \"Learn more\" links were removed \u2014 one near the section explaining how Gmail flight confirmation emails trigger features, and one near the section about health/fitness data collection from Fitbit, Pixel Watch, Nest, and Google Fit.",
-      "No substantive policy language was added or removed; the actual descriptions of data collection, sharing, or use remain identical."
-    ]
   },
   {
     "id": "2026-10-01_clause-really-means_2026-08-15_amazon-terms",
@@ -3425,43 +3874,6 @@
     "instagram_permalink": "https://www.instagram.com/p/DdwUCr0kaBi/",
     "instagram_post_id": "17871993129649914",
     "published_at": "2026-09-26T15:03:56Z"
-  },
-  {
-    "id": "2026-09-03_clause-really-means_2026-08-04_google-privacy",
-    "app": "Google",
-    "doc": "What This Clause Really Means",
-    "post_type": "series",
-    "accent": "#4285F4",
-    "headline": "What Google's policy change really means",
-    "subhead": "Plain English for the part most people would otherwise skip.",
-    "changes": [
-      "Only navigation menu links were removed from the policy page",
-      "No substantive data collection or sharing rules appear changed",
-      "Policy text body and user-facing terms remain intact"
-    ],
-    "verdict": "MINOR",
-    "verdict_text": "The diff shows only duplicate navigation links removed. No actual policy language affecting user data was changed.",
-    "actions": [
-      "Re-read Google's full privacy policy at policies.google.com/privacy",
-      "Check your Google Account data settings at myaccount.google.com",
-      "Follow @tos_monitor for alerts if substantive changes appear"
-    ],
-    "categories": [],
-    "source_doc": "TOSMonitor series based on a monitored policy \u00b7 2026-08-04_google-privacy",
-    "date": "2026-09-03",
-    "slide_folder": "",
-    "slide_count": 0,
-    "has_slides": false,
-    "media_files": [],
-    "published": false,
-    "post_source": "posts/evergreen/2026-09-03_clause-really-means_2026-08-04_google-privacy_post.json",
-    "effective": "2026-09-03",
-    "effective_date": "2026-09-03",
-    "site_status": "approved",
-    "instagram_status": "requires_review",
-    "instagram_permalink": "",
-    "instagram_post_id": "",
-    "published_at": ""
   },
   {
     "id": "2026-09-02_two-minute-fix_2026-08-05_snapchat-privacy",
