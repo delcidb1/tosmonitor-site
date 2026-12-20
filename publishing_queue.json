@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-19T22:57:38Z",
-  "post_date": "2026-12-19",
+  "generated_at": "2026-12-20T13:24:11Z",
+  "post_date": "2026-12-20",
   "posts": [
     {
       "app": "Flock Safety",
@@ -755,8 +755,7 @@
       "instagram_status": "queued",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "eligible_today": true
     },
     {
       "app": "Albertsons",
@@ -7502,7 +7501,7 @@
       "post_days": [
         "Saturday"
       ],
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-11-22_weekly-recap",
