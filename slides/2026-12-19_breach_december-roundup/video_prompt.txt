@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (December Breaches)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+December's data breaches so far: 6 you should know. DoorDash: 274M email addresses leaked along with names, phone numbers and home addresses Proliance Surgeons: unauthorized access affected 1.69M Washington residents Fnatic: 270K esports accounts exposed, including hashed passwords, birth dates and purchases Decathlon: 138K customers' names, addresses, phone numbers and purchases leaked through an outside vendor BreachForums (bf.st): rival hackers leaked 711K emails, passwords and private messages BreachForums (breached.st): 330K emails and usernames posted to a rival forum Our verdict: important. DoorDash alone put 274 million email addresses, with names and home addresses, into circulation. That's everything a convincing phishing message needs. Full breakdown in the carousel - follow at tos underscore monitor for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #E11D48 accent lighting looks at the
+camera and says: 'December's data breaches so far: 6 you should know. DoorDash alone put 274 million email addresses, with names and home addresses, into circulation. That's everything a convincing phishing message needs.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.
