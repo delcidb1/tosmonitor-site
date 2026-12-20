@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Discord)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Your Discord privacy receipt. Game you're playing: While Discord runs it can log limited device info, like the game you're playing, plus IP, OS and mic and camera settings. Posts in big servers: Content in larger spaces may be used to develop and power Discord's services, including the models it builds. Your ID or selfie: Outside vendors check it and must delete it. Discord keeps your age group and a log of how you confirmed it. Your messages: No fixed retention period. Kept until Discord decides it's no longer needed. Data from others: Advertisers and third-party data providers may send Discord demographic and engagement data about you. Our verdict: worth knowing. Discord says it doesn't sell your data. But it can log what you play, use posts in big servers to build its models, and keep messages with no set end date. Full breakdown in the carousel - follow at tos underscore monitor for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #5865F2 accent lighting looks at the
+camera and says: 'Your Discord privacy receipt. Discord says it doesn't sell your data. But it can log what you play, use posts in big servers to build its models, and keep messages with no set end date.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.

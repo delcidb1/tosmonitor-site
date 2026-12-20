@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Snapchat)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Snapchat wants to upload your whole camera roll.. A new optional setting, Camera Roll understanding, is reaching US users 18 and older Tap Allow and Snap keeps uploading your photos, videos and screenshots to its servers Its AI picks out places, activities and objects, and Snap keeps what it learns about you That powers Recaps and Flashbacks, plus Spotlight, Lenses, shopping and the ads you see Snap says advertisers never get your camera roll, and face recognition isn't part of it Decline, and you may be offered screenshots only, which also reads on-screen text Our verdict: worth knowing. It's opt-in, and switching it off deletes the uploads and what Snap learned. But Allow means every new photo and screenshot keeps going to Snap, and Snap's help page doesn't say whether that media trains its AI. Full breakdown in the carousel - follow at tos underscore monitor for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #FFFC00 accent lighting looks at the
+camera and says: 'Snapchat wants to upload your whole camera roll.. It's opt-in, and switching it off deletes the uploads and what Snap learned. But Allow means every new photo and screenshot keeps going to Snap, and Snap's help page doesn't say whether that media trains its AI.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the policy text.

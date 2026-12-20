@@ -1,5 +1,150 @@
 [
   {
+    "id": "2026-12-25_snapchat-2026-recap",
+    "app": "Snapchat",
+    "doc": "2026 Recap",
+    "post_type": "tldr",
+    "accent": "#FFFC00",
+    "headline": "Your Snapchat Recap shows what Snap keeps.",
+    "effective": "Released December 15, 2026",
+    "changes": [
+      "Snapchat's 2026 Recap landed December 15 in Memories",
+      "It's stitched from Snaps you saved to Memories, plus stats on how you used the app",
+      "Memories are stored by Snap, not just on your phone, until you delete them",
+      "With Camera Roll understanding on, Snap can build Recaps from your phone's photos too",
+      "Deleting a Memory can't be undone, so save a copy first if you want one"
+    ],
+    "verdict": "MINOR",
+    "verdict_text": "Nothing new is being collected here. The Recap just makes visible what Snap already holds, which makes it a good moment to tidy up.",
+    "actions": [
+      "Watch your Recap, then scroll Memories for anything you'd rather not keep",
+      "Settings > My Data to request a copy of everything Snap holds",
+      "Settings > Memories > Camera Roll to check what Snap can read from your phone"
+    ],
+    "categories": [
+      "data_retention"
+    ],
+    "date": "2026-12-25",
+    "slide_folder": "2026-12-25_snapchat-2026-recap",
+    "slide_count": 7,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_changes.png",
+      "05_verdict.png",
+      "06_action.png",
+      "07_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/manual/snapchat-2026-recap_post.json",
+    "effective_date": "2026-12-25",
+    "site_status": "approved",
+    "instagram_status": "held",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
+    "id": "2026-12-22_snapchat-camera-roll-understanding",
+    "app": "Snapchat",
+    "doc": "Camera Roll understanding",
+    "post_type": "tldr",
+    "accent": "#FFFC00",
+    "headline": "Snapchat wants to upload your whole camera roll.",
+    "effective": "Opt-in for US adults, December 2026",
+    "changes": [
+      "A new optional setting, Camera Roll understanding, is reaching US users 18 and older",
+      "Tap Allow and Snap keeps uploading your photos, videos and screenshots to its servers",
+      "Its AI picks out places, activities and objects, and Snap keeps what it learns about you",
+      "That powers Recaps and Flashbacks, plus Spotlight, Lenses, shopping and the ads you see",
+      "Snap says advertisers never get your camera roll, and face recognition isn't part of it",
+      "Decline, and you may be offered screenshots only, which also reads on-screen text"
+    ],
+    "verdict": "WORTH_KNOWING",
+    "verdict_text": "It's opt-in, and switching it off deletes the uploads and what Snap learned. But Allow means every new photo and screenshot keeps going to Snap, and Snap's help page doesn't say whether that media trains its AI.",
+    "actions": [
+      "Don't tap Allow on the Camera Roll prompt unless you want ongoing uploads",
+      "Already on? Profile > Settings > Memories > Camera Roll > Disable",
+      "Screenshots hold receipts, chats and codes. Think twice before screenshots-only too"
+    ],
+    "categories": [
+      "permissions",
+      "data_retention"
+    ],
+    "date": "2026-12-22",
+    "slide_folder": "2026-12-22_snapchat-camera-roll-understanding",
+    "slide_count": 7,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_changes.png",
+      "05_verdict.png",
+      "06_action.png",
+      "07_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/manual/snapchat-camera-roll-understanding_post.json",
+    "effective_date": "2026-12-22",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
+    "id": "2026-12-21_discord-messages-on-google",
+    "app": "Discord",
+    "doc": "Channel Messages",
+    "post_type": "tldr",
+    "accent": "#5865F2",
+    "headline": "Your Discord messages can now show up on Google.",
+    "effective": "Rolling out from December 15, 2026",
+    "changes": [
+      "Discord's new terms took effect December 15. Public channels in Discoverable servers can now appear on web pages",
+      "For adults in the US, it's on by default",
+      "EU, UK, Canada, Brazil, Australia and South Korea: off unless you turn it on",
+      "DMs, group chats, private servers and teen accounts are left out",
+      "Names and avatars are hidden, but anything you typed, like your town or school, stays visible",
+      "Turning it off only stops new messages. Old ones stay up until you delete them"
+    ],
+    "verdict": "IMPORTANT",
+    "verdict_text": "On by default, forward-only, and search engines can keep copies after you delete. If you post in big public servers, assume what you write can be googled.",
+    "actions": [
+      "Desktop or browser: User Settings > Data & Privacy > turn off showing your messages on web pages",
+      "Server admins: Server Settings > Web Presence to choose which channels appear",
+      "Delete anything you don't want public, before you leave the server"
+    ],
+    "categories": [
+      "third_party_sharing",
+      "permissions"
+    ],
+    "date": "2026-12-21",
+    "slide_folder": "2026-12-21_discord-messages-on-google",
+    "slide_count": 7,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_changes.png",
+      "05_verdict.png",
+      "06_action.png",
+      "07_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/manual/discord-messages-on-google_post.json",
+    "effective_date": "2026-12-21",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
     "id": "2026-12-13_breach_fnatic",
     "app": "Fnatic",
     "doc": "Data Breach",
@@ -39,7 +184,7 @@
     "post_source": "posts/breaches/2026-12-13_breach_fnatic_post.json",
     "effective_date": "2026-12-13",
     "site_status": "approved",
-    "instagram_status": "queued",
+    "instagram_status": "cancelled",
     "instagram_permalink": "",
     "instagram_post_id": "",
     "published_at": ""
@@ -235,7 +380,7 @@
     "post_source": "posts/breaches/2026-12-11_breach_breachforums-breached-st_post.json",
     "effective_date": "2026-12-11",
     "site_status": "approved",
-    "instagram_status": "queued",
+    "instagram_status": "cancelled",
     "instagram_permalink": "",
     "instagram_post_id": "",
     "published_at": ""
@@ -279,7 +424,7 @@
     "post_source": "posts/breaches/2026-12-10_breach_proliance-surgeons-inc_post.json",
     "effective_date": "2026-12-10",
     "site_status": "approved",
-    "instagram_status": "queued",
+    "instagram_status": "cancelled",
     "instagram_permalink": "",
     "instagram_post_id": "",
     "published_at": ""
@@ -689,7 +834,7 @@
     "post_source": "posts/breaches/2026-12-02_breach_breachforums-2026_post.json",
     "effective_date": "2026-12-02",
     "site_status": "approved",
-    "instagram_status": "queued",
+    "instagram_status": "cancelled",
     "instagram_permalink": "",
     "instagram_post_id": "",
     "published_at": ""
@@ -782,7 +927,7 @@
     "post_source": "posts/breaches/2026-12-01_breach_decathlon_post.json",
     "effective_date": "2026-12-01",
     "site_status": "approved",
-    "instagram_status": "queued",
+    "instagram_status": "cancelled",
     "instagram_permalink": "",
     "instagram_post_id": "",
     "published_at": ""
@@ -1157,7 +1302,7 @@
     "post_source": "posts/breaches/2026-11-20_breach_too-lost_post.json",
     "effective_date": "2026-11-20",
     "site_status": "approved",
-    "instagram_status": "queued",
+    "instagram_status": "cancelled",
     "instagram_permalink": "",
     "instagram_post_id": "",
     "published_at": ""
@@ -1202,7 +1347,7 @@
     "post_source": "posts/breaches/2026-11-20_breach_careers360_post.json",
     "effective_date": "2026-11-20",
     "site_status": "approved",
-    "instagram_status": "queued",
+    "instagram_status": "cancelled",
     "instagram_permalink": "",
     "instagram_post_id": "",
     "published_at": ""
@@ -1539,7 +1684,7 @@
     "post_source": "posts/breaches/2026-11-12_breach_vanguard-group_post.json",
     "effective_date": "2026-11-12",
     "site_status": "approved",
-    "instagram_status": "queued",
+    "instagram_status": "cancelled",
     "instagram_permalink": "",
     "instagram_post_id": "",
     "published_at": ""
@@ -1581,7 +1726,7 @@
     "post_source": "posts/breaches/2026-11-12_breach_uber-technologies_post.json",
     "effective_date": "2026-11-12",
     "site_status": "approved",
-    "instagram_status": "queued",
+    "instagram_status": "cancelled",
     "instagram_permalink": "",
     "instagram_post_id": "",
     "published_at": ""
@@ -1670,7 +1815,7 @@
     "post_source": "posts/breaches/2026-11-11_breach_youhack_post.json",
     "effective_date": "2026-11-11",
     "site_status": "approved",
-    "instagram_status": "queued",
+    "instagram_status": "cancelled",
     "instagram_permalink": "",
     "instagram_post_id": "",
     "published_at": ""
@@ -1760,7 +1905,7 @@
     "post_source": "posts/breaches/2026-11-10_breach_quantum-health_post.json",
     "effective_date": "2026-11-10",
     "site_status": "approved",
-    "instagram_status": "queued",
+    "instagram_status": "cancelled",
     "instagram_permalink": "",
     "instagram_post_id": "",
     "published_at": ""

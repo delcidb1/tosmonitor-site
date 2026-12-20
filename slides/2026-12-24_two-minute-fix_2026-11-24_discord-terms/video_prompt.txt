@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Discord)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+The 2-minute fix: keep your right to take Discord to court. Discord's terms send US and Canadian users' disputes to private arbitration, not court. You can opt out of that one section and keep the rest of your account as is. The window is 30 days from December 22, 2026, so about January 21, 2027. Our verdict: worth knowing. Opting out costs one email and keeps the courthouse door open. Miss the window and arbitration is the only route for any dispute with Discord. Full breakdown in the carousel - follow at tos underscore monitor for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #5865F2 accent lighting looks at the
+camera and says: 'The 2-minute fix: keep your right to take Discord to court. Opting out costs one email and keeps the courthouse door open. Miss the window and arbitration is the only route for any dispute with Discord.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.

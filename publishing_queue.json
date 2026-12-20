@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-20T19:35:20Z",
+  "generated_at": "2026-12-20T22:40:25Z",
   "post_date": "2026-12-20",
   "posts": [
     {
@@ -384,6 +384,76 @@
       "eligible_today": false
     },
     {
+      "id": "2026-12-21_discord-messages-on-google",
+      "date": "2026-12-21",
+      "app": "Discord",
+      "doc": "Channel Messages",
+      "post_type": "tldr",
+      "accent": "#5865F2",
+      "headline": "Your Discord messages can now show up on Google.",
+      "effective": "Rolling out from December 15, 2026",
+      "changes": [
+        "Discord's new terms took effect December 15. Public channels in Discoverable servers can now appear on web pages",
+        "For adults in the US, it's on by default",
+        "EU, UK, Canada, Brazil, Australia and South Korea: off unless you turn it on",
+        "DMs, group chats, private servers and teen accounts are left out",
+        "Names and avatars are hidden, but anything you typed, like your town or school, stays visible",
+        "Turning it off only stops new messages. Old ones stay up until you delete them"
+      ],
+      "verdict": "IMPORTANT",
+      "verdict_text": "On by default, forward-only, and search engines can keep copies after you delete. If you post in big public servers, assume what you write can be googled.",
+      "actions": [
+        "Desktop or browser: User Settings > Data & Privacy > turn off showing your messages on web pages",
+        "Server admins: Server Settings > Web Presence to choose which channels appear",
+        "Delete anything you don't want public, before you leave the server"
+      ],
+      "categories": [
+        "third_party_sharing",
+        "permissions"
+      ],
+      "caption_rendered": "Discord's new terms took effect December 15, and one change puts your messages on the open web.\n\nIt's called Channel Messages. Public channels in Discoverable servers (the big ones listed in Discord's directory) can now appear on web pages that search engines index. Discord says the rollout is gradual and only covers messages sent after the new terms began.\n\nWho's affected: adults in the US are opted in by default. In the EU, UK, Canada, Brazil, Australia and South Korea it stays off unless you turn it on. DMs, group chats, private servers and teen accounts are excluded.\n\nYour username and avatar aren't shown, but what you type is. Mention your school, town or job and that's public too.\n\nTwo catches: switching it off only stops new messages, and deleting a message removes it from Discord but not from search engines that already cached it.\n\nTo turn it off: User Settings > Data & Privacy on desktop or in a browser. Admins can control it per channel under Server Settings > Web Presence.\n\nSource: Discord, Important Policy Updates (effective Dec 15, 2026).\n\n#discord #privacy #dataprivacy #tosmonitor #google #privacysettings #onlineprivacy #termsofservice",
+      "cover_query": "laptop search screen night",
+      "source_type": "manual",
+      "post_source": "posts/manual/discord-messages-on-google_post.json",
+      "approved": true,
+      "publish_to_site": true,
+      "priority": 1,
+      "caption_field": "caption_rendered",
+      "configured_slide_folder": "2026-12-21_discord-messages-on-google",
+      "slide_folder": "2026-12-21_discord-messages-on-google",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-21_discord-messages-on-google/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-21_discord-messages-on-google/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-21_discord-messages-on-google/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-21_discord-messages-on-google/04_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-21_discord-messages-on-google/05_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-21_discord-messages-on-google/06_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-21_discord-messages-on-google/07_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_changes.png",
+        "05_verdict.png",
+        "06_action.png",
+        "07_outro.png"
+      ],
+      "slide_count": 7,
+      "has_slides": true,
+      "media_error": "",
+      "instagram_caption": "🔖 Worth saving. 📤 Worth sending to anyone who uses Discord.\n\nDiscord's new terms took effect December 15, and one change puts your messages on the open web.\n\nIt's called Channel Messages. Public channels in Discoverable servers (the big ones listed in Discord's directory) can now appear on web pages that search engines index. Discord says the rollout is gradual and only covers messages sent after the new terms began.\n\nWho's affected: adults in the US are opted in by default. In the EU, UK, Canada, Brazil, Australia and South Korea it stays off unless you turn it on. DMs, group chats, private servers and teen accounts are excluded.\n\nYour username and avatar aren't shown, but what you type is. Mention your school, town or job and that's public too.\n\nTwo catches: switching it off only stops new messages, and deleting a message removes it from Discord but not from search engines that already cached it.\n\nTo turn it off: User Settings > Data & Privacy on desktop or in a browser. Admins can control it per channel under Server Settings > Web Presence.\n\nSource: Discord, Important Policy Updates (effective Dec 15, 2026).\n\n#discord #privacy #dataprivacy #tosmonitor #google #privacysettings #onlineprivacy #termsofservice",
+      "caption_sha256": "ab0e6e17737bfd9b6eafe150d3c781e9da373fcb5584897188c976d3880061a3",
+      "published": false,
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
+      "site_status": "approved",
+      "post_days": "any",
+      "eligible_today": false,
+      "waiting_reason": "already_posted_today"
+    },
+    {
       "id": "2026-11-02_flock-safety-court-ruling",
       "date": "2026-11-02",
       "app": "Flock Safety",
@@ -455,6 +525,76 @@
       "eligible_today": false
     },
     {
+      "id": "2026-12-22_snapchat-camera-roll-understanding",
+      "date": "2026-12-22",
+      "app": "Snapchat",
+      "doc": "Camera Roll understanding",
+      "post_type": "tldr",
+      "accent": "#FFFC00",
+      "headline": "Snapchat wants to upload your whole camera roll.",
+      "effective": "Opt-in for US adults, December 2026",
+      "changes": [
+        "A new optional setting, Camera Roll understanding, is reaching US users 18 and older",
+        "Tap Allow and Snap keeps uploading your photos, videos and screenshots to its servers",
+        "Its AI picks out places, activities and objects, and Snap keeps what it learns about you",
+        "That powers Recaps and Flashbacks, plus Spotlight, Lenses, shopping and the ads you see",
+        "Snap says advertisers never get your camera roll, and face recognition isn't part of it",
+        "Decline, and you may be offered screenshots only, which also reads on-screen text"
+      ],
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "It's opt-in, and switching it off deletes the uploads and what Snap learned. But Allow means every new photo and screenshot keeps going to Snap, and Snap's help page doesn't say whether that media trains its AI.",
+      "actions": [
+        "Don't tap Allow on the Camera Roll prompt unless you want ongoing uploads",
+        "Already on? Profile > Settings > Memories > Camera Roll > Disable",
+        "Screenshots hold receipts, chats and codes. Think twice before screenshots-only too"
+      ],
+      "categories": [
+        "permissions",
+        "data_retention"
+      ],
+      "caption_rendered": "Snapchat is asking some users for something bigger than camera access: their entire camera roll.\n\nThe feature is called Camera Roll understanding. It's optional and, for now, limited to eligible US users 18 and older. If you tap Allow, Snap uploads photos, videos and screenshots from your phone to its servers on an ongoing basis, uses AI to recognize places, activities and objects, and keeps what it learns about your interests.\n\nSnap says it uses that for Recaps, Flashbacks and Featured Stories, and to personalize Spotlight, Lenses, Map picks, shopping and ads. It says it never shares your camera roll with advertisers and that face recognition isn't part of this feature.\n\nSay no, and you may get a screenshots-only option instead. That one reads the text on your screenshots too.\n\nThe good part: choosing Disable stops uploads and deletes the media and what Snap learned from it. What Snap's help page doesn't say is how long uploads are kept while the setting is on, or whether they're used to train AI.\n\nTo check: Profile > Settings > Memories > Camera Roll.\n\nSources: Snapchat Support, \"What is Camera Roll understanding on Snapchat?\"; Social Media Today, Dec 17, 2026.\n\n#snapchat #privacy #dataprivacy #tosmonitor #ai #aiprivacy #privacysettings #cameraroll",
+      "cover_query": "phone photo gallery scrolling",
+      "source_type": "manual",
+      "post_source": "posts/manual/snapchat-camera-roll-understanding_post.json",
+      "approved": true,
+      "publish_to_site": true,
+      "priority": 2,
+      "caption_field": "caption_rendered",
+      "configured_slide_folder": "2026-12-22_snapchat-camera-roll-understanding",
+      "slide_folder": "2026-12-22_snapchat-camera-roll-understanding",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-22_snapchat-camera-roll-understanding/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-22_snapchat-camera-roll-understanding/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-22_snapchat-camera-roll-understanding/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-22_snapchat-camera-roll-understanding/04_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-22_snapchat-camera-roll-understanding/05_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-22_snapchat-camera-roll-understanding/06_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-22_snapchat-camera-roll-understanding/07_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_changes.png",
+        "05_verdict.png",
+        "06_action.png",
+        "07_outro.png"
+      ],
+      "slide_count": 7,
+      "has_slides": true,
+      "media_error": "",
+      "instagram_caption": "🔖 Worth saving. 📤 Worth sending to anyone who uses Snapchat.\n\nSnapchat is asking some users for something bigger than camera access: their entire camera roll.\n\nThe feature is called Camera Roll understanding. It's optional and, for now, limited to eligible US users 18 and older. If you tap Allow, Snap uploads photos, videos and screenshots from your phone to its servers on an ongoing basis, uses AI to recognize places, activities and objects, and keeps what it learns about your interests.\n\nSnap says it uses that for Recaps, Flashbacks and Featured Stories, and to personalize Spotlight, Lenses, Map picks, shopping and ads. It says it never shares your camera roll with advertisers and that face recognition isn't part of this feature.\n\nSay no, and you may get a screenshots-only option instead. That one reads the text on your screenshots too.\n\nThe good part: choosing Disable stops uploads and deletes the media and what Snap learned from it. What Snap's help page doesn't say is how long uploads are kept while the setting is on, or whether they're used to train AI.\n\nTo check: Profile > Settings > Memories > Camera Roll.\n\nSources: Snapchat Support, \"What is Camera Roll understanding on Snapchat?\"; Social Media Today, Dec 17, 2026.\n\n#snapchat #privacy #dataprivacy #tosmonitor #ai #aiprivacy #privacysettings #cameraroll",
+      "caption_sha256": "14f085d188fe52d0f17918cd9c123be279118c0fcdd0f19f738d248efa406160",
+      "published": false,
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
+      "site_status": "approved",
+      "post_days": "any",
+      "eligible_today": false,
+      "waiting_reason": "already_posted_today"
+    },
+    {
       "id": "2026-11-02_apple-ios-27-2-age-verification",
       "date": "2026-11-02",
       "app": "Apple",
@@ -522,6 +662,80 @@
       "status": "published",
       "instagram_status": "published",
       "site_status": "approved",
+      "post_days": "any",
+      "eligible_today": false
+    },
+    {
+      "id": "2026-12-24_two-minute-fix_2026-11-24_discord-terms",
+      "date": "2026-12-24",
+      "effective": "Opt-out deadline: January 21, 2027",
+      "app": "Discord",
+      "doc": "The 2-Minute Fix",
+      "post_type": "series",
+      "accent": "#5865F2",
+      "categories": [
+        {
+          "tag": "arbitration_waiver",
+          "explanation": "Discord's terms send US and Canadian users' disputes to binding arbitration unless the user emails an opt-out notice within 30 days of December 22, 2026, or of registering, whichever is later."
+        }
+      ],
+      "source_doc": "TOSMonitor series based on a monitored policy · 2026-11-24_discord-terms",
+      "source_post_id": "2026-11-24_discord-terms",
+      "series_id": "two-minute-fix",
+      "series_title": "The 2-Minute Fix",
+      "approved": false,
+      "publish_to_site": false,
+      "priority": 3,
+      "draft": true,
+      "headline": "The 2-minute fix: keep your right to take Discord to court",
+      "subhead": "One email, before January 21, 2027.",
+      "changes": [
+        "Discord's terms send US and Canadian users' disputes to private arbitration, not court.",
+        "You can opt out of that one section and keep the rest of your account as is.",
+        "The window is 30 days from December 22, 2026, so about January 21, 2027."
+      ],
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "Opting out costs one email and keeps the courthouse door open. Miss the window and arbitration is the only route for any dispute with Discord.",
+      "actions": [
+        "Email arbitration-opt-out@discord.com from the address on your account.",
+        "Say you're opting out of arbitration. Add your username and email.",
+        "Send it by January 21, 2027 and keep a copy. Opted out before? Send it again."
+      ],
+      "how_to_sources": [
+        "https://discord.com/terms",
+        "https://discord.com/blog/important-policy-updates",
+        ""
+      ],
+      "caption_rendered": "THE 2-MINUTE FIX · Discord\n\nDiscord's updated terms (effective Dec 15, 2026) say disputes from US and Canadian users go to binding arbitration, not a courtroom. There's one exit, and it has a deadline: email an opt-out notice within 30 days of December 22, 2026. New accounts get 30 days from sign-up.\n\n1. Email arbitration-opt-out@discord.com from the address on your account.\n2. Say you're opting out of arbitration. Add your username and email.\n3. Send it by January 21, 2027 and keep a copy. Opted out before? Send it again, because the new terms don't say whether old opt-outs carry over.\n\nOpting out changes nothing else about your account.\n\nNot legal advice. Source: Discord Terms of Service, effective Dec 15, 2026.\n\n#Discord #Arbitration #ConsumerRights #PrivacyTips #TOSMonitor",
+      "source_type": "evergreen",
+      "post_source": "posts/evergreen/2026-12-24_two-minute-fix_2026-11-24_discord-terms_post.json",
+      "slide_folder": "2026-12-24_two-minute-fix_2026-11-24_discord-terms",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-24_two-minute-fix_2026-11-24_discord-terms/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-24_two-minute-fix_2026-11-24_discord-terms/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-24_two-minute-fix_2026-11-24_discord-terms/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-24_two-minute-fix_2026-11-24_discord-terms/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-24_two-minute-fix_2026-11-24_discord-terms/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-24_two-minute-fix_2026-11-24_discord-terms/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "instagram_caption": "📤 Know someone who uses Discord? Send them this. 🔖 Save it for later.\n\nTHE 2-MINUTE FIX · Discord\n\nDiscord's updated terms (effective Dec 15, 2026) say disputes from US and Canadian users go to binding arbitration, not a courtroom. There's one exit, and it has a deadline: email an opt-out notice within 30 days of December 22, 2026. New accounts get 30 days from sign-up.\n\n1. Email arbitration-opt-out@discord.com from the address on your account.\n2. Say you're opting out of arbitration. Add your username and email.\n3. Send it by January 21, 2027 and keep a copy. Opted out before? Send it again, because the new terms don't say whether old opt-outs carry over.\n\nOpting out changes nothing else about your account.\n\nNot legal advice. Source: Discord Terms of Service, effective Dec 15, 2026.\n\n#Discord #Arbitration #ConsumerRights #PrivacyTips #TOSMonitor",
+      "caption_sha256": "3c111e4772d1709d756cf82bbc17cfec9a033fcf6c358ae940fa9bec61a9a709",
+      "published": false,
+      "publishable": false,
+      "status": "requires_review",
+      "instagram_status": "requires_review",
+      "site_status": "requires_review",
       "post_days": "any",
       "eligible_today": false
     },
@@ -598,6 +812,122 @@
       "eligible_today": false
     },
     {
+      "id": "2026-12-26_privacy-receipt_2026-11-24_discord-privacy",
+      "date": "2026-12-26",
+      "effective": "Updated December 26, 2026",
+      "app": "Discord",
+      "doc": "Privacy Receipt",
+      "post_type": "series",
+      "accent": "#5865F2",
+      "categories": [
+        {
+          "tag": "ai_training",
+          "explanation": "Discord's privacy policy says content in larger spaces may be used to develop, improve and power its services, including the models it builds, and offers a setting to limit this."
+        },
+        {
+          "tag": "data_retention",
+          "explanation": "The policy sets no fixed retention period for messages and keeps data until Discord determines it is no longer needed; account deletion anonymizes some data rather than erasing it."
+        },
+        {
+          "tag": "permissions",
+          "explanation": "Discord may collect limited device information while running, such as the game you are playing, along with IP address, OS and microphone and camera settings."
+        }
+      ],
+      "source_doc": "TOSMonitor series based on a monitored policy · 2026-11-24_discord-privacy",
+      "source_post_id": "2026-11-24_discord-privacy",
+      "series_id": "privacy-receipt",
+      "series_title": "Privacy Receipt",
+      "approved": false,
+      "publish_to_site": false,
+      "priority": 4,
+      "draft": true,
+      "headline": "Your Discord privacy receipt",
+      "subhead": "5 things Discord's privacy policy says it does with your data.",
+      "changes": [
+        "Game you're playing: While Discord runs it can log limited device info, like the game you're playing, plus IP, OS and mic and camera settings.",
+        "Posts in big servers: Content in larger spaces may be used to develop and power Discord's services, including the models it builds.",
+        "Your ID or selfie: Outside vendors check it and must delete it. Discord keeps your age group and a log of how you confirmed it.",
+        "Your messages: No fixed retention period. Kept until Discord decides it's no longer needed.",
+        "Data from others: Advertisers and third-party data providers may send Discord demographic and engagement data about you."
+      ],
+      "receipt_items": [
+        {
+          "item": "Game you're playing",
+          "tag": "COLLECTED",
+          "detail": "While Discord runs it can log limited device info, like the game you're playing, plus IP, OS and mic and camera settings.",
+          "source_url": "https://discord.com/privacy"
+        },
+        {
+          "item": "Posts in big servers",
+          "tag": "AI TRAINING",
+          "detail": "Content in larger spaces may be used to develop and power Discord's services, including the models it builds.",
+          "source_url": "https://discord.com/privacy"
+        },
+        {
+          "item": "Your ID or selfie",
+          "tag": "KEPT",
+          "detail": "Outside vendors check it and must delete it. Discord keeps your age group and a log of how you confirmed it.",
+          "source_url": "https://discord.com/privacy"
+        },
+        {
+          "item": "Your messages",
+          "tag": "KEPT",
+          "detail": "No fixed retention period. Kept until Discord decides it's no longer needed.",
+          "source_url": "https://discord.com/privacy"
+        },
+        {
+          "item": "Data from others",
+          "tag": "COLLECTED",
+          "detail": "Advertisers and third-party data providers may send Discord demographic and engagement data about you.",
+          "source_url": "https://discord.com/privacy"
+        }
+      ],
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "Discord says it doesn't sell your data. But it can log what you play, use posts in big servers to build its models, and keep messages with no set end date.",
+      "actions": [
+        "User Settings > Data & Privacy > turn on \"Limit our ability to use your data to improve our services.\"",
+        "Same page: request a copy of your data to see what Discord holds on you.",
+        "Delete old messages before you leave a server. Once you lose access, you can't."
+      ],
+      "receipt_sources": [
+        "https://discord.com/privacy"
+      ],
+      "caption_rendered": "PRIVACY RECEIPT · Discord\n\nThe receipt you never get after using Discord. Straight from its current privacy policy (effective Dec 15, 2026):\n\n🧾 Game you're playing (collected): While Discord runs it can log limited device info, like the game you're playing, plus IP, OS and mic and camera settings.\n🧾 Posts in big servers (AI training): Content in larger spaces may be used to develop and power Discord's services, including the models it builds.\n🧾 Your ID or selfie (kept): Outside vendors check it and must delete it. Discord keeps your age group and a log of how you confirmed it.\n🧾 Your messages (kept): No fixed retention period. Kept until Discord decides it's no longer needed.\n🧾 Data from others (collected): Advertisers and third-party data providers may send Discord demographic and engagement data about you.\n\nWhat you can do:\n1. User Settings > Data & Privacy > turn on \"Limit our ability to use your data to improve our services.\"\n2. Same page: request a copy of your data to see what Discord holds on you.\n3. Delete old messages before you leave a server. Once you lose access, you can't.\n\nSave this receipt and check it against your own settings.\n\n#PrivacyReceipt #DataPrivacy #KnowYourData #Discord #TOSMonitor",
+      "source_type": "evergreen",
+      "post_source": "posts/evergreen/2026-12-26_privacy-receipt_2026-11-24_discord-privacy_post.json",
+      "slide_folder": "2026-12-26_privacy-receipt_2026-11-24_discord-privacy",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-26_privacy-receipt_2026-11-24_discord-privacy/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-26_privacy-receipt_2026-11-24_discord-privacy/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-26_privacy-receipt_2026-11-24_discord-privacy/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-26_privacy-receipt_2026-11-24_discord-privacy/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-26_privacy-receipt_2026-11-24_discord-privacy/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-26_privacy-receipt_2026-11-24_discord-privacy/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "instagram_caption": "🔖 Save this for later, and send it to someone who uses Discord.\n\nPRIVACY RECEIPT · Discord\n\nThe receipt you never get after using Discord. Straight from its current privacy policy (effective Dec 15, 2026):\n\n🧾 Game you're playing (collected): While Discord runs it can log limited device info, like the game you're playing, plus IP, OS and mic and camera settings.\n🧾 Posts in big servers (AI training): Content in larger spaces may be used to develop and power Discord's services, including the models it builds.\n🧾 Your ID or selfie (kept): Outside vendors check it and must delete it. Discord keeps your age group and a log of how you confirmed it.\n🧾 Your messages (kept): No fixed retention period. Kept until Discord decides it's no longer needed.\n🧾 Data from others (collected): Advertisers and third-party data providers may send Discord demographic and engagement data about you.\n\nWhat you can do:\n1. User Settings > Data & Privacy > turn on \"Limit our ability to use your data to improve our services.\"\n2. Same page: request a copy of your data to see what Discord holds on you.\n3. Delete old messages before you leave a server. Once you lose access, you can't.\n\nSave this receipt and check it against your own settings.\n\n#PrivacyReceipt #DataPrivacy #KnowYourData #Discord #TOSMonitor",
+      "caption_sha256": "0fdf8c0642b4f288fb7d7640102b85a613beead9f026a26585cc12d9df41866c",
+      "published": false,
+      "publishable": false,
+      "status": "requires_review",
+      "instagram_status": "requires_review",
+      "site_status": "requires_review",
+      "post_days": [
+        "Saturday"
+      ],
+      "eligible_today": false
+    },
+    {
       "id": "2026-11-02_google-privacy-gmail-ads",
       "date": "2026-11-02",
       "app": "Google",
@@ -670,6 +1000,74 @@
       "eligible_today": false
     },
     {
+      "id": "2026-12-25_snapchat-2026-recap",
+      "date": "2026-12-25",
+      "app": "Snapchat",
+      "doc": "2026 Recap",
+      "post_type": "tldr",
+      "accent": "#FFFC00",
+      "headline": "Your Snapchat Recap shows what Snap keeps.",
+      "effective": "Released December 15, 2026",
+      "changes": [
+        "Snapchat's 2026 Recap landed December 15 in Memories",
+        "It's stitched from Snaps you saved to Memories, plus stats on how you used the app",
+        "Memories are stored by Snap, not just on your phone, until you delete them",
+        "With Camera Roll understanding on, Snap can build Recaps from your phone's photos too",
+        "Deleting a Memory can't be undone, so save a copy first if you want one"
+      ],
+      "verdict": "MINOR",
+      "verdict_text": "Nothing new is being collected here. The Recap just makes visible what Snap already holds, which makes it a good moment to tidy up.",
+      "actions": [
+        "Watch your Recap, then scroll Memories for anything you'd rather not keep",
+        "Settings > My Data to request a copy of everything Snap holds",
+        "Settings > Memories > Camera Roll to check what Snap can read from your phone"
+      ],
+      "categories": [
+        "data_retention"
+      ],
+      "caption_rendered": "Snapchat's 2026 Recap dropped December 15: a short video of your year plus stats on how you used the app. It's fun. It's also a clear look at what Snap keeps.\n\nThe Recap is built from Snaps you saved to Memories, and Memories are stored by Snap until you delete them. If you've switched on the new Camera Roll understanding setting, Snap can build Recaps and Flashbacks from the photos on your phone too.\n\nNothing new is collected by the Recap itself. But if it surfaces something you'd rather not have sitting on Snap's servers, this is a good week to clean up. Deleting a Memory is permanent, so save a copy first.\n\nTo request everything Snap holds on you: Settings > My Data.\n\nSources: Snapchat, 2026 Recap (Dec 15, 2026); Snapchat Support, Camera Roll understanding.\n\n#snapchat #privacy #dataprivacy #tosmonitor #snapchatrecap #yearinreview #privacytips",
+      "cover_query": "friends phone year review",
+      "source_type": "manual",
+      "post_source": "posts/manual/snapchat-2026-recap_post.json",
+      "approved": true,
+      "publish_to_site": true,
+      "priority": 5,
+      "caption_field": "caption_rendered",
+      "configured_slide_folder": "2026-12-25_snapchat-2026-recap",
+      "slide_folder": "2026-12-25_snapchat-2026-recap",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-25_snapchat-2026-recap/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-25_snapchat-2026-recap/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-25_snapchat-2026-recap/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-25_snapchat-2026-recap/04_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-25_snapchat-2026-recap/05_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-25_snapchat-2026-recap/06_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-25_snapchat-2026-recap/07_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_changes.png",
+        "05_verdict.png",
+        "06_action.png",
+        "07_outro.png"
+      ],
+      "slide_count": 7,
+      "has_slides": true,
+      "media_error": "",
+      "instagram_caption": "🔖 Worth saving. 📤 Worth sending to anyone who uses Snapchat.\n\nSnapchat's 2026 Recap dropped December 15: a short video of your year plus stats on how you used the app. It's fun. It's also a clear look at what Snap keeps.\n\nThe Recap is built from Snaps you saved to Memories, and Memories are stored by Snap until you delete them. If you've switched on the new Camera Roll understanding setting, Snap can build Recaps and Flashbacks from the photos on your phone too.\n\nNothing new is collected by the Recap itself. But if it surfaces something you'd rather not have sitting on Snap's servers, this is a good week to clean up. Deleting a Memory is permanent, so save a copy first.\n\nTo request everything Snap holds on you: Settings > My Data.\n\nSources: Snapchat, 2026 Recap (Dec 15, 2026); Snapchat Support, Camera Roll understanding.\n\n#snapchat #privacy #dataprivacy #tosmonitor #snapchatrecap #yearinreview #privacytips",
+      "caption_sha256": "0888a94d7eb8032f3e1684d37a3bff14f0c8d13219046019e569e23faabee385",
+      "published": false,
+      "publishable": false,
+      "status": "held",
+      "instagram_status": "held",
+      "site_status": "approved",
+      "hold_reason": "app_cooldown:another_post_queued_first",
+      "post_days": "any",
+      "eligible_today": false
+    },
+    {
       "id": "2026-12-08_breach_doordash-2026",
       "date": "2026-12-08",
       "app": "DoorDash (2026)",
@@ -725,6 +1123,7 @@
       "publish_to_site": true,
       "approved_at": "2026-12-19T16:24:18+00:00",
       "approved_via": "content-manager",
+      "instagram_cancelled": "merged_into:2026-12-19_breach_december-roundup",
       "source_type": "breach",
       "post_source": "posts/breaches/2026-12-08_breach_doordash-2026_post.json",
       "slide_folder": "2026-12-08_breach_doordash-2026",
@@ -751,8 +1150,8 @@
       "caption_sha256": "e17b537bfcc7241f6ca889e3a0927b21a3b07db1d1aae563bf65e185a253b67d",
       "published": true,
       "published_at": "2026-12-20T16:33:03Z",
-      "instagram_post_id": "18123455761800439",
       "instagram_permalink": "https://www.instagram.com/p/DhLVxdGEeG_/",
+      "instagram_post_id": "18123455761800439",
       "publishable": false,
       "status": "published",
       "instagram_status": "published",
@@ -3589,6 +3988,7 @@
       "publish_to_site": true,
       "approved_at": "2026-12-19T16:27:56+00:00",
       "approved_via": "content-manager",
+      "instagram_cancelled": "merged_into:2026-11-30_breach_november-roundup",
       "source_type": "breach",
       "post_source": "posts/breaches/2026-11-10_breach_quantum-health_post.json",
       "slide_folder": "2026-11-10_breach_quantum-health",
@@ -3615,13 +4015,13 @@
       "instagram_caption": "🔖 Save this, and send it to anyone who might be affected.\n\nQuantum Health reported a cyberattack that affected 15,321 Washington state residents, with the breach occurring on June 1, 2026. The incident was listed by the Washington Attorney General on October 27, 2026. The type of cyberattack is recorded only as other, and the specific data exposed has not been detailed in the official record. If you are or were a Quantum Health member in Washington, it is worth reaching out to the company to find out whether your personal information was involved and what steps they are taking to protect you. Source: Washington Attorney General.\n\n#QuantumHealth #DataBreach #WashingtonState #CyberAttack #DataPrivacy #BreachAlert #ConsumerProtection #InfoSec #TOSMonitor",
       "caption_sha256": "963f09eea1c9a173ae33bf4cd5cf5153f9de1f28ff84ae9b63533a5e41423285",
       "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "publishable": false,
+      "status": "cancelled",
+      "instagram_status": "cancelled",
       "site_status": "approved",
+      "hold_reason": "cancelled:merged_into:2026-11-30_breach_november-roundup",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "eligible_today": false
     },
     {
       "id": "2026-11-11_breach_premise-health-holding",
@@ -3767,6 +4167,7 @@
       "publish_to_site": true,
       "approved_at": "2026-12-19T16:27:51+00:00",
       "approved_via": "content-manager",
+      "instagram_cancelled": "merged_into:2026-11-30_breach_november-roundup",
       "source_type": "breach",
       "post_source": "posts/breaches/2026-11-11_breach_youhack_post.json",
       "slide_folder": "2026-11-11_breach_youhack",
@@ -3793,13 +4194,13 @@
       "instagram_caption": "🔖 Worth saving. 📤 Worth sending to anyone who might be affected.\n\nIn May 2013, the Russian-language hacking forum YouHack suffered a data breach affecting over 7 million unique email addresses. The breach exposed forum members' usernames, IP addresses, and MD5 password hashes, most of which were unsalted and easier to crack. Forum posts also contained email and password pairs belonging to people outside the forum, dramatically widening the impact. The data was later redistributed as part of a larger collection and listed by Have I Been Pwned in November 2026. If you ever registered on YouHack or had credentials mentioned in its posts, treat those passwords as compromised. Source: Have I Been Pwned\n\n#DataBreach #YouHack #PasswordSecurity #EmailLeak #CyberSecurity #HaveIBeenPwned #AccountSecurity #DataPrivacy #TOSMonitor",
       "caption_sha256": "42ceb01009234e7e12e95f5cc47215653538e898a3d5b7a5daf113f5c51c7f78",
       "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "publishable": false,
+      "status": "cancelled",
+      "instagram_status": "cancelled",
       "site_status": "approved",
+      "hold_reason": "cancelled:merged_into:2026-11-30_breach_november-roundup",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "eligible_today": false
     },
     {
       "id": "2026-11-12_breach_telecare-health",
@@ -3937,6 +4338,7 @@
       "publish_to_site": true,
       "approved_at": "2026-12-19T16:27:42+00:00",
       "approved_via": "content-manager",
+      "instagram_cancelled": "merged_into:2026-11-30_breach_november-roundup",
       "source_type": "breach",
       "post_source": "posts/breaches/2026-11-12_breach_uber-technologies_post.json",
       "slide_folder": "2026-11-12_breach_uber-technologies",
@@ -3961,13 +4363,13 @@
       "instagram_caption": "🔖 Worth saving. 📤 Worth sending to anyone who might be affected.\n\nUber Technologies has a confirmed data breach on record with the California Attorney General (listed 2026-11-10). If you have an account, here is what to do: Change your Uber Technologies password and any reused elsewhere. Turn on two-factor authentication for this account. Distrust emails or texts mentioning Uber Technologies - phishing follows breaches. Source: https://oag.ca.gov/privacy/databreach/list\n\n#UberTechnologies #UberTechnologiesBreach #DataBreach #Cybersecurity #DataPrivacy #IdentityTheft #PrivacyAlert #TOSMonitor",
       "caption_sha256": "d875f45309e411857fa39ab9e95b760e55aa8b16eb7afe7f3b8b8248140bed6d",
       "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "publishable": false,
+      "status": "cancelled",
+      "instagram_status": "cancelled",
       "site_status": "approved",
+      "hold_reason": "cancelled:merged_into:2026-11-30_breach_november-roundup",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "eligible_today": false
     },
     {
       "id": "2026-11-12_breach_vanguard-group",
@@ -4017,6 +4419,7 @@
       "publish_to_site": true,
       "approved_at": "2026-12-19T16:27:48+00:00",
       "approved_via": "content-manager",
+      "instagram_cancelled": "merged_into:2026-11-30_breach_november-roundup",
       "source_type": "breach",
       "post_source": "posts/breaches/2026-11-12_breach_vanguard-group_post.json",
       "slide_folder": "2026-11-12_breach_vanguard-group",
@@ -4041,13 +4444,13 @@
       "instagram_caption": "🔖 Worth saving. 📤 Worth sending to anyone who might be affected.\n\nVanguard Group has a confirmed data breach on record with the California Attorney General (listed 2026-11-11). If you have an account, here is what to do: Change your Vanguard Group password and any reused elsewhere. Turn on two-factor authentication for this account. Distrust emails or texts mentioning Vanguard Group - phishing follows breaches. Source: https://oag.ca.gov/privacy/databreach/list\n\n#VanguardGroup #VanguardGroupBreach #DataBreach #Cybersecurity #DataPrivacy #IdentityTheft #PrivacyAlert #TOSMonitor",
       "caption_sha256": "ccdf356aa13ebca6b64a227a928fd95c67435b84aa0fd81c643b5ee2bc01e611",
       "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "publishable": false,
+      "status": "cancelled",
+      "instagram_status": "cancelled",
       "site_status": "approved",
+      "hold_reason": "cancelled:merged_into:2026-11-30_breach_november-roundup",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "eligible_today": false
     },
     {
       "app": "Temu",
@@ -4356,6 +4759,7 @@
       "publish_to_site": true,
       "approved_at": "2026-12-19T16:28:35+00:00",
       "approved_via": "content-manager",
+      "instagram_cancelled": "merged_into:2026-11-30_breach_november-roundup",
       "source_type": "breach",
       "post_source": "posts/breaches/2026-11-20_breach_careers360_post.json",
       "slide_folder": "2026-11-20_breach_careers360",
@@ -4382,13 +4786,13 @@
       "instagram_caption": "📤 Know someone who could be affected? Send them this. 🔖 Save it for later.\n\nIn November 2026, data allegedly taken from Indian education and careers platform Careers360 appeared on a public hacking forum. Over 3.6 million unique email addresses were included, along with names, phone numbers, genders, caste categories, and for most records, students' entrance exam results including ranks and marks. This is especially sensitive because it combines personal identity details with academic performance data and caste information, which could be used to target individuals. If you have ever used Careers360 to explore college admissions or career options in India, your information may be in this dataset. Source: Have I Been Pwned\n\n#DataBreach #Careers360 #StudentData #India #EducationBreach #PersonalData #HaveIBeenPwned #CyberSecurity #TOSMonitor",
       "caption_sha256": "bb610ff90427c47e340520ee11c36ca71b8c2f3fa61f4b41768af94e01e5c17e",
       "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "publishable": false,
+      "status": "cancelled",
+      "instagram_status": "cancelled",
       "site_status": "approved",
+      "hold_reason": "cancelled:merged_into:2026-11-30_breach_november-roundup",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "eligible_today": false
     },
     {
       "id": "2026-11-20_breach_too-lost",
@@ -4445,6 +4849,7 @@
       "publish_to_site": true,
       "approved_at": "2026-12-19T16:28:29+00:00",
       "approved_via": "content-manager",
+      "instagram_cancelled": "merged_into:2026-11-30_breach_november-roundup",
       "source_type": "breach",
       "post_source": "posts/breaches/2026-11-20_breach_too-lost_post.json",
       "slide_folder": "2026-11-20_breach_too-lost",
@@ -4471,13 +4876,13 @@
       "instagram_caption": "📤 Know someone who could be affected? Send them this. 🔖 Save it for later.\n\nToo Lost, a music distributor for independent artists, suffered a data breach in November 2026 affecting over 724,000 people including artists, collaborators, and fans. An unauthorised party claimed to have obtained data that included names, email addresses, passwords, physical addresses, dates and places of birth, and in some cases passport numbers, driver's licences, or national IDs. A small number of records also contained partial credit card data and payout information. Too Lost says its investigation is ongoing, external forensic specialists have been engaged, and steps have been taken to secure affected systems. Source: Have I Been Pwned.\n\n#TooLost #DataBreach #MusicIndustry #IndependentArtists #PasswordSecurity #IdentityTheft #CyberSecurity #HaveIBeenPwned #TOSMonitor",
       "caption_sha256": "8546e6672ce8c51353f25e253eb805bac49ab63a76209dade0da22d4b0d50e90",
       "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "publishable": false,
+      "status": "cancelled",
+      "instagram_status": "cancelled",
       "site_status": "approved",
+      "hold_reason": "cancelled:merged_into:2026-11-30_breach_november-roundup",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "eligible_today": false
     },
     {
       "id": "2026-11-24_breach_bromcom",
@@ -4731,6 +5136,128 @@
       "eligible_today": false
     },
     {
+      "doc": "Breach Roundup",
+      "post_type": "data_breach",
+      "accent": "#E11D48",
+      "categories": [],
+      "cover_query": "cyber security data breach",
+      "approved": true,
+      "publish_to_site": false,
+      "draft": false,
+      "approved_via": "chat: merge monthly breach posts (2026-12-19)",
+      "id": "2026-11-30_breach_november-roundup",
+      "date": "2026-11-30",
+      "app": "November Breaches",
+      "effective": "November 2026",
+      "headline": "November's data breaches: 6 you may have missed",
+      "subhead": "Uber, Vanguard, Too Lost, Careers360 and more",
+      "changes": [
+        "Too Lost: 724K music accounts leaked, some with passport numbers, driver's licenses and partial card data",
+        "Careers360: 3.6M email addresses leaked with names, phone numbers, academic records and caste categories",
+        "Uber Technologies filed a breach notice with California for an incident on Oct 7",
+        "Vanguard Group filed a breach notice with California for incidents on July 29 to 31",
+        "YouHack: 7.2M email addresses, passwords and IP addresses from a 2013 hacking-forum breach surfaced",
+        "Quantum Health: a cyberattack affected 15,321 Washington residents"
+      ],
+      "stories": [
+        {
+          "line": "Too Lost: 724K music accounts leaked, some with passport numbers, driver's licenses and partial card data",
+          "teaser": "Too Lost: IDs leaked",
+          "publisher": "Have I Been Pwned",
+          "source_url": "https://haveibeenpwned.com/PwnedWebsites#TooLost",
+          "merged_from": "2026-11-20_breach_too-lost"
+        },
+        {
+          "line": "Careers360: 3.6M email addresses leaked with names, phone numbers, academic records and caste categories",
+          "teaser": "Careers360: 3.6M users",
+          "publisher": "Have I Been Pwned",
+          "source_url": "https://haveibeenpwned.com/PwnedWebsites#Careers360",
+          "merged_from": "2026-11-20_breach_careers360"
+        },
+        {
+          "line": "Uber Technologies filed a breach notice with California for an incident on Oct 7",
+          "teaser": "Uber files breach notice",
+          "publisher": "California Attorney General",
+          "source_url": "https://oag.ca.gov/privacy/databreach/list",
+          "merged_from": "2026-11-12_breach_uber-technologies"
+        },
+        {
+          "line": "Vanguard Group filed a breach notice with California for incidents on July 29 to 31",
+          "teaser": "Vanguard files breach notice",
+          "publisher": "California Attorney General",
+          "source_url": "https://oag.ca.gov/privacy/databreach/list",
+          "merged_from": "2026-11-12_breach_vanguard-group"
+        },
+        {
+          "line": "YouHack: 7.2M email addresses, passwords and IP addresses from a 2013 hacking-forum breach surfaced",
+          "teaser": "YouHack: 7.2M emails",
+          "publisher": "Have I Been Pwned",
+          "source_url": "https://haveibeenpwned.com/PwnedWebsites#YouHack",
+          "merged_from": "2026-11-11_breach_youhack"
+        },
+        {
+          "line": "Quantum Health: a cyberattack affected 15,321 Washington residents",
+          "teaser": "Quantum Health cyberattack",
+          "publisher": "Washington Attorney General",
+          "source_url": "https://www.atg.wa.gov/data-breach-notifications",
+          "merged_from": "2026-11-10_breach_quantum-health"
+        }
+      ],
+      "cover_lines": [
+        "Too Lost: IDs leaked",
+        "Careers360: 3.6M users",
+        "Uber files breach notice",
+        "Vanguard files breach notice",
+        "YouHack: 7.2M emails",
+        "Quantum Health cyberattack"
+      ],
+      "verdict": "IMPORTANT",
+      "verdict_text": "Too Lost's leak includes passports and driver's licenses, and Careers360's includes academic and caste records. Unlike a password, those can't be reset.",
+      "actions": [
+        "Check haveibeenpwned.com for every email address you use",
+        "If you used Too Lost, consider a credit freeze in case your ID is misused",
+        "Change any password you reused on these sites and turn on two-factor sign-in"
+      ],
+      "caption": "Six data breaches from November in one place. Music distributor Too Lost leaked 724,000 accounts, some with passport numbers, driver's licenses and partial card data. Careers360 leaked 3.6 million email addresses alongside names, phone numbers, academic records and caste categories. Uber and Vanguard both filed breach notices with the California Attorney General. A 2013 breach of the YouHack forum surfaced with 7.2 million email addresses and passwords, and a Quantum Health cyberattack affected 15,321 Washington residents. Check haveibeenpwned.com for your email, and change any password you reused on these sites. Sources: Have I Been Pwned, California and Washington Attorney General breach lists.",
+      "hashtags": [
+        "DataBreach",
+        "CyberSecurity",
+        "DataPrivacy",
+        "HaveIBeenPwned",
+        "PasswordSecurity",
+        "InfoSec",
+        "Uber",
+        "Vanguard"
+      ],
+      "merged_from": [
+        "2026-11-20_breach_too-lost",
+        "2026-11-20_breach_careers360",
+        "2026-11-12_breach_uber-technologies",
+        "2026-11-12_breach_vanguard-group",
+        "2026-11-11_breach_youhack",
+        "2026-11-10_breach_quantum-health"
+      ],
+      "instagram_only": true,
+      "source_type": "breach",
+      "post_source": "posts/breaches/2026-11-30_breach_november-roundup_post.json",
+      "slide_folder": "",
+      "media_urls": [],
+      "media_files": [],
+      "slide_count": 0,
+      "has_slides": false,
+      "media_error": "no rendered slide folder",
+      "priority": 100,
+      "instagram_caption": "📤 Know someone who could be affected? Send them this. 🔖 Save it for later.\n\nSix data breaches from November in one place. Music distributor Too Lost leaked 724,000 accounts, some with passport numbers, driver's licenses and partial card data. Careers360 leaked 3.6 million email addresses alongside names, phone numbers, academic records and caste categories. Uber and Vanguard both filed breach notices with the California Attorney General. A 2013 breach of the YouHack forum surfaced with 7.2 million email addresses and passwords, and a Quantum Health cyberattack affected 15,321 Washington residents. Check haveibeenpwned.com for your email, and change any password you reused on these sites. Sources: Have I Been Pwned, California and Washington Attorney General breach lists.\n\n#DataBreach #CyberSecurity #DataPrivacy #HaveIBeenPwned #PasswordSecurity #InfoSec #Uber #Vanguard #TOSMonitor",
+      "caption_sha256": "dc24caf2c97c0cd96eee47780ad97d4867d1ef01b34654deef34c616ddbcd224",
+      "published": false,
+      "publishable": false,
+      "status": "requires_review",
+      "instagram_status": "requires_review",
+      "site_status": "approved",
+      "post_days": "any",
+      "eligible_today": false
+    },
+    {
       "id": "2026-12-01_breach_decathlon",
       "date": "2026-12-01",
       "app": "Decathlon",
@@ -4784,6 +5311,7 @@
       "publish_to_site": true,
       "approved_at": "2026-12-19T16:28:48+00:00",
       "approved_via": "content-manager",
+      "instagram_cancelled": "merged_into:2026-12-19_breach_december-roundup",
       "source_type": "breach",
       "post_source": "posts/breaches/2026-12-01_breach_decathlon_post.json",
       "slide_folder": "2026-12-01_breach_decathlon",
@@ -4810,13 +5338,13 @@
       "instagram_caption": "📤 Know someone who could be affected? Send them this. 🔖 Save it for later.\n\nIn November 2026, French sporting goods retailer Decathlon disclosed a data breach at one of its external service providers. The stolen data, covering records dating back to 2021, was posted to a hacking forum and included names, email addresses, phone numbers, physical addresses, and order and delivery details for around 137,500 people. Decathlon confirmed the incident and stated that no passwords or banking information were affected. Even without financial data, the combination of personal and purchase details could be used for convincing phishing scams, so stay alert to suspicious messages. Source: Have I Been Pwned\n\n#Decathlon #DataBreach #PersonalData #CyberSecurity #DataPrivacy #PhishingAlert #ConsumerSecurity #TOSMonitor",
       "caption_sha256": "43a067a4de116c64b85e48406c0df2aebabc61fcee45ab5dc5bab1e2907a8f38",
       "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "publishable": false,
+      "status": "cancelled",
+      "instagram_status": "cancelled",
       "site_status": "approved",
+      "hold_reason": "cancelled:merged_into:2026-12-19_breach_december-roundup",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "eligible_today": false
     },
     {
       "app": "Uber",
@@ -4948,6 +5476,7 @@
       "publish_to_site": true,
       "approved_at": "2026-12-19T16:28:43+00:00",
       "approved_via": "content-manager",
+      "instagram_cancelled": "merged_into:2026-12-19_breach_december-roundup",
       "source_type": "breach",
       "post_source": "posts/breaches/2026-12-02_breach_breachforums-2026_post.json",
       "slide_folder": "2026-12-02_breach_breachforums-2026",
@@ -4974,13 +5503,13 @@
       "instagram_caption": "🔖 Save this, and send it to anyone who might be affected.\n\nBreachForums, a hacking forum, was itself breached by a rival forum in December 2026, and the stolen data was published publicly. The leak contained 711,462 unique email addresses belonging to registered users as well as individuals whose data appeared in forum posts and private messages. Registered user records also included usernames and Argon2 password hashes. Even though Argon2 is a strong hashing method, your password should be considered at risk. If you used the same password elsewhere, change it on every site right now. Source: Have I Been Pwned\n\n#DataBreach #BreachForums #PasswordSecurity #HaveIBeenPwned #CyberSecurity #PrivateMessages #AccountSecurity #DataLeak #TOSMonitor",
       "caption_sha256": "a9806eccb12be05037fe55195e7e812274e25725c18f4505043a74640522af14",
       "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "publishable": false,
+      "status": "cancelled",
+      "instagram_status": "cancelled",
       "site_status": "approved",
+      "hold_reason": "cancelled:merged_into:2026-12-19_breach_december-roundup",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "eligible_today": false
     },
     {
       "app": "FanDuel",
@@ -5449,6 +5978,7 @@
       "publish_to_site": true,
       "approved_at": "2026-12-19T16:29:05+00:00",
       "approved_via": "content-manager",
+      "instagram_cancelled": "merged_into:2026-12-19_breach_december-roundup",
       "source_type": "breach",
       "post_source": "posts/breaches/2026-12-10_breach_proliance-surgeons-inc_post.json",
       "slide_folder": "2026-12-10_breach_proliance-surgeons-inc",
@@ -5475,13 +6005,13 @@
       "instagram_caption": "🔖 Save this, and send it to anyone who might be affected.\n\nProliance Surgeons, Inc, a surgical care provider, reported a data breach involving unauthorized access to its systems on September 2, 2026. More than 1.6 million Washington residents were affected. The scale of this breach is significant. If you are or were a patient or had any dealings with Proliance Surgeons, you should take steps now to protect yourself. Consider placing a fraud alert or credit freeze, and watch for any unexpected communications claiming to be from the organization. The breach was listed by the Washington Attorney General.\n\n#DataBreach #ProlianceSurgeons #Washington #HealthcareBreach #CyberSecurity #UnauthorizedAccess #PatientData #PrivacyAlert #TOSMonitor",
       "caption_sha256": "fba5ba934caee463553831fed0a214cd02ca8a03e821fc2f7a9df38685a7c11d",
       "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "publishable": false,
+      "status": "cancelled",
+      "instagram_status": "cancelled",
       "site_status": "approved",
+      "hold_reason": "cancelled:merged_into:2026-12-19_breach_december-roundup",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "eligible_today": false
     },
     {
       "id": "2026-12-11_breach_breachforums-breached-st",
@@ -5538,6 +6068,7 @@
       "publish_to_site": true,
       "approved_at": "2026-12-19T16:24:46+00:00",
       "approved_via": "content-manager",
+      "instagram_cancelled": "merged_into:2026-12-19_breach_december-roundup",
       "source_type": "breach",
       "post_source": "posts/breaches/2026-12-11_breach_breachforums-breached-st_post.json",
       "slide_folder": "2026-12-11_breach_breachforums-breached-st",
@@ -5564,13 +6095,13 @@
       "instagram_caption": "📤 Know someone who could be affected? Send them this. 🔖 Save it for later.\n\nBreachForums, a well-known hacking forum operating at breached.st, was itself the victim of a data breach in December 2026. Information from 330,428 accounts was leaked to a rival forum, including email addresses, usernames, and display names. If you ever registered on BreachForums, your email address may now be in the hands of other threat actors. While no passwords or financial data were listed as exposed, your email could be used for targeted phishing attempts. Check Have I Been Pwned to see if your address was included. Source: Have I Been Pwned\n\n#DataBreach #BreachForums #CyberSecurity #EmailExposed #HaveIBeenPwned #PrivacyAlert #InfoSec #OnlineSafety #TOSMonitor",
       "caption_sha256": "fabd451fb32232c605988cef31f198cda652e47d3fc9510cb97e8f541b6fcb96",
       "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "publishable": false,
+      "status": "cancelled",
+      "instagram_status": "cancelled",
       "site_status": "approved",
+      "hold_reason": "cancelled:merged_into:2026-12-19_breach_december-roundup",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "eligible_today": false
     },
     {
       "app": "Google",
@@ -5859,6 +6390,7 @@
       "publish_to_site": true,
       "approved_at": "2026-12-19T16:24:41+00:00",
       "approved_via": "content-manager",
+      "instagram_cancelled": "merged_into:2026-12-19_breach_december-roundup",
       "source_type": "breach",
       "post_source": "posts/breaches/2026-12-13_breach_fnatic_post.json",
       "slide_folder": "2026-12-13_breach_fnatic",
@@ -5885,13 +6417,135 @@
       "instagram_caption": "📤 Know someone who could be affected? Send them this. 🔖 Save it for later.\n\nEsports brand Fnatic confirmed a data breach affecting nearly 270,000 accounts. The exposed data includes email addresses, usernames, dates of birth, countries, linked social media profiles, membership purchases, and hashed passwords for some users. Fnatic stated the breach was caused by a sophisticated, AI-assisted cyber attack. If you have a Fnatic account, treat your password as compromised and update it now, especially if you use the same password elsewhere. Keep an eye out for suspicious emails using your personal details. Source: Have I Been Pwned\n\n#Fnatic #DataBreach #Esports #CyberSecurity #PasswordSecurity #DataPrivacy #HaveIBeenPwned #InfoSec #TOSMonitor",
       "caption_sha256": "f2b4841090b5948066a0d92ff4483738e183aa8929b408823af92585bc8d0179",
       "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "publishable": false,
+      "status": "cancelled",
+      "instagram_status": "cancelled",
+      "site_status": "approved",
+      "hold_reason": "cancelled:merged_into:2026-12-19_breach_december-roundup",
+      "post_days": "any",
+      "eligible_today": false
+    },
+    {
+      "doc": "Breach Roundup",
+      "post_type": "data_breach",
+      "accent": "#E11D48",
+      "categories": [],
+      "cover_query": "cyber security data breach",
+      "approved": true,
+      "publish_to_site": false,
+      "draft": false,
+      "approved_via": "chat: merge monthly breach posts (2026-12-19)",
+      "id": "2026-12-19_breach_december-roundup",
+      "date": "2026-12-19",
+      "app": "December Breaches",
+      "effective": "December 1–13, 2026",
+      "headline": "December's data breaches so far: 6 you should know",
+      "subhead": "DoorDash, Proliance Surgeons, Fnatic, Decathlon and more",
+      "changes": [
+        "DoorDash: 274M email addresses leaked along with names, phone numbers and home addresses",
+        "Proliance Surgeons: unauthorized access affected 1.69M Washington residents",
+        "Fnatic: 270K esports accounts exposed, including hashed passwords, birth dates and purchases",
+        "Decathlon: 138K customers' names, addresses, phone numbers and purchases leaked through an outside vendor",
+        "BreachForums (bf.st): rival hackers leaked 711K emails, passwords and private messages",
+        "BreachForums (breached.st): 330K emails and usernames posted to a rival forum"
+      ],
+      "stories": [
+        {
+          "line": "DoorDash: 274M email addresses leaked along with names, phone numbers and home addresses",
+          "teaser": "DoorDash: 274M emails",
+          "publisher": "Have I Been Pwned",
+          "source_url": "https://haveibeenpwned.com/PwnedWebsites#DoorDash2026",
+          "merged_from": "2026-12-08_breach_doordash-2026"
+        },
+        {
+          "line": "Proliance Surgeons: unauthorized access affected 1.69M Washington residents",
+          "teaser": "Proliance: 1.69M patients",
+          "publisher": "Washington Attorney General",
+          "source_url": "https://www.atg.wa.gov/data-breach-notifications",
+          "merged_from": "2026-12-10_breach_proliance-surgeons-inc"
+        },
+        {
+          "line": "Fnatic: 270K esports accounts exposed, including hashed passwords, birth dates and purchases",
+          "teaser": "Fnatic: 270K accounts",
+          "publisher": "Have I Been Pwned",
+          "source_url": "https://haveibeenpwned.com/PwnedWebsites#Fnatic",
+          "merged_from": "2026-12-13_breach_fnatic"
+        },
+        {
+          "line": "Decathlon: 138K customers' names, addresses, phone numbers and purchases leaked through an outside vendor",
+          "teaser": "Decathlon: 138K customers",
+          "publisher": "Have I Been Pwned",
+          "source_url": "https://haveibeenpwned.com/PwnedWebsites#Decathlon",
+          "merged_from": "2026-12-01_breach_decathlon"
+        },
+        {
+          "line": "BreachForums (bf.st): rival hackers leaked 711K emails, passwords and private messages",
+          "teaser": "BreachForums hacked",
+          "publisher": "Have I Been Pwned",
+          "source_url": "https://haveibeenpwned.com/PwnedWebsites#BreachForums2026",
+          "merged_from": "2026-12-02_breach_breachforums-2026"
+        },
+        {
+          "line": "BreachForums (breached.st): 330K emails and usernames posted to a rival forum",
+          "teaser": "breached.st leaked",
+          "publisher": "Have I Been Pwned",
+          "source_url": "https://haveibeenpwned.com/PwnedWebsites#BreachForumsBreachedSt",
+          "merged_from": "2026-12-11_breach_breachforums-breached-st"
+        }
+      ],
+      "cover_lines": [
+        "DoorDash: 274M emails",
+        "Proliance: 1.69M patients",
+        "Fnatic: 270K accounts",
+        "Decathlon: 138K customers",
+        "BreachForums hacked",
+        "breached.st leaked"
+      ],
+      "verdict": "IMPORTANT",
+      "verdict_text": "DoorDash alone put 274 million email addresses, with names and home addresses, into circulation. That's everything a convincing phishing message needs.",
+      "actions": [
+        "Check haveibeenpwned.com for every email address you use",
+        "Change any password you reused on Fnatic or these forums and turn on two-factor sign-in",
+        "Treat messages that use your name and address as suspect; go to the company's site directly"
+      ],
+      "caption": "December's data breaches so far, in one place. DoorDash leaked 274 million email addresses along with names, phone numbers and home addresses. Proliance Surgeons reported unauthorized access affecting 1.69 million Washington residents. Esports brand Fnatic exposed 270,000 accounts including hashed passwords, and Decathlon leaked 138,000 customers' details through an outside vendor. Two versions of the BreachForums hacking forum were themselves breached and leaked by rivals. Check haveibeenpwned.com for your email, change reused passwords, and be wary of messages that use your name and address. Sources: Have I Been Pwned, Washington Attorney General breach list.",
+      "hashtags": [
+        "DataBreach",
+        "CyberSecurity",
+        "DataPrivacy",
+        "HaveIBeenPwned",
+        "PasswordSecurity",
+        "InfoSec",
+        "DoorDash",
+        "Fnatic"
+      ],
+      "merged_from": [
+        "2026-12-08_breach_doordash-2026",
+        "2026-12-10_breach_proliance-surgeons-inc",
+        "2026-12-13_breach_fnatic",
+        "2026-12-01_breach_decathlon",
+        "2026-12-02_breach_breachforums-2026",
+        "2026-12-11_breach_breachforums-breached-st"
+      ],
+      "instagram_only": true,
+      "source_type": "breach",
+      "post_source": "posts/breaches/2026-12-19_breach_december-roundup_post.json",
+      "slide_folder": "",
+      "media_urls": [],
+      "media_files": [],
+      "slide_count": 0,
+      "has_slides": false,
+      "media_error": "no rendered slide folder",
+      "priority": 100,
+      "instagram_caption": "🔖 Worth saving. 📤 Worth sending to anyone who might be affected.\n\nDecember's data breaches so far, in one place. DoorDash leaked 274 million email addresses along with names, phone numbers and home addresses. Proliance Surgeons reported unauthorized access affecting 1.69 million Washington residents. Esports brand Fnatic exposed 270,000 accounts including hashed passwords, and Decathlon leaked 138,000 customers' details through an outside vendor. Two versions of the BreachForums hacking forum were themselves breached and leaked by rivals. Check haveibeenpwned.com for your email, change reused passwords, and be wary of messages that use your name and address. Sources: Have I Been Pwned, Washington Attorney General breach list.\n\n#DataBreach #CyberSecurity #DataPrivacy #HaveIBeenPwned #PasswordSecurity #InfoSec #DoorDash #Fnatic #TOSMonitor",
+      "caption_sha256": "91193cad652b75e6e38a679b32dac9c3b11dd06ac76d25f8e7a0f8a0626d373e",
+      "published": false,
+      "publishable": false,
+      "status": "requires_review",
+      "instagram_status": "requires_review",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "eligible_today": false
     },
     {
       "id": "2026-12-20_breach_coinbase",
@@ -8308,11 +8962,12 @@
       "eligible_today": false
     }
   ],
-  "total": 102,
-  "queued_count": 12,
+  "total": 109,
+  "queued_count": 3,
   "published_count": 79,
   "baseline_count": 6,
-  "held_count": 0,
+  "held_count": 1,
   "expired_count": 3,
+  "cancelled_count": 11,
   "eligible_today_count": 0
 }

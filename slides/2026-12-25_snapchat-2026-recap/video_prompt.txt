@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Snapchat)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Your Snapchat Recap shows what Snap keeps.. Snapchat's 2026 Recap landed December 15 in Memories It's stitched from Snaps you saved to Memories, plus stats on how you used the app Memories are stored by Snap, not just on your phone, until you delete them With Camera Roll understanding on, Snap can build Recaps from your phone's photos too Deleting a Memory can't be undone, so save a copy first if you want one Our verdict: minor. Nothing new is being collected here. The Recap just makes visible what Snap already holds, which makes it a good moment to tidy up. Full breakdown in the carousel - follow at tos underscore monitor for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #FFFC00 accent lighting looks at the
+camera and says: 'Your Snapchat Recap shows what Snap keeps.. Nothing new is being collected here. The Recap just makes visible what Snap already holds, which makes it a good moment to tidy up.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the policy text.
