@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-21T22:06:47Z",
+  "generated_at": "2026-12-21T22:44:51Z",
   "post_date": "2026-12-21",
   "posts": [
     {
@@ -444,13 +444,16 @@
       "media_error": "",
       "instagram_caption": "🔖 Worth saving. 📤 Worth sending to anyone who uses Discord.\n\nDiscord's new terms took effect December 15, and one change puts your messages on the open web.\n\nIt's called Channel Messages. Public channels in Discoverable servers (the big ones listed in Discord's directory) can now appear on web pages that search engines index. Discord says the rollout is gradual and only covers messages sent after the new terms began.\n\nWho's affected: adults in the US are opted in by default. In the EU, UK, Canada, Brazil, Australia and South Korea it stays off unless you turn it on. DMs, group chats, private servers and teen accounts are excluded.\n\nYour username and avatar aren't shown, but what you type is. Mention your school, town or job and that's public too.\n\nTwo catches: switching it off only stops new messages, and deleting a message removes it from Discord but not from search engines that already cached it.\n\nTo turn it off: User Settings > Data & Privacy on desktop or in a browser. Admins can control it per channel under Server Settings > Web Presence.\n\nSource: Discord, Important Policy Updates (effective Dec 15, 2026).\n\n#discord #privacy #dataprivacy #tosmonitor #google #privacysettings #onlineprivacy #termsofservice",
       "caption_sha256": "ab0e6e17737bfd9b6eafe150d3c781e9da373fcb5584897188c976d3880061a3",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-21T16:35:56Z",
+      "instagram_post_id": "18115357763268755",
+      "instagram_permalink": "https://www.instagram.com/p/DhN67rbEUQN/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-11-02_flock-safety-court-ruling",
@@ -591,7 +594,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-11-02_apple-ios-27-2-age-verification",
@@ -737,7 +740,7 @@
       "status": "held",
       "instagram_status": "held",
       "site_status": "approved",
-      "hold_reason": "app_cooldown:another_post_queued_first",
+      "hold_reason": "app_cooldown:last_published_2026-12-21",
       "post_days": "any",
       "eligible_today": false
     },
@@ -5274,7 +5277,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-12-01_breach_decathlon",
@@ -6581,7 +6584,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-12-20_breach_coinbase",
@@ -6745,7 +6748,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-09-01_two-minute-fix_2026-08-23_amazon-privacy",
@@ -9003,11 +9006,11 @@
     }
   ],
   "total": 109,
-  "queued_count": 6,
-  "published_count": 79,
+  "queued_count": 5,
+  "published_count": 80,
   "baseline_count": 6,
   "held_count": 2,
   "expired_count": 3,
   "cancelled_count": 11,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
