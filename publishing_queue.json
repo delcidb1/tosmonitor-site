@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-22T13:36:03Z",
+  "generated_at": "2026-12-22T16:35:40Z",
   "post_date": "2026-12-22",
   "posts": [
     {
@@ -587,13 +587,16 @@
       "media_error": "",
       "instagram_caption": "🔖 Worth saving. 📤 Worth sending to anyone who uses Snapchat.\n\nSnapchat is asking some users for something bigger than camera access: their entire camera roll.\n\nThe feature is called Camera Roll understanding. It's optional and, for now, limited to eligible US users 18 and older. If you tap Allow, Snap uploads photos, videos and screenshots from your phone to its servers on an ongoing basis, uses AI to recognize places, activities and objects, and keeps what it learns about your interests.\n\nSnap says it uses that for Recaps, Flashbacks and Featured Stories, and to personalize Spotlight, Lenses, Map picks, shopping and ads. It says it never shares your camera roll with advertisers and that face recognition isn't part of this feature.\n\nSay no, and you may get a screenshots-only option instead. That one reads the text on your screenshots too.\n\nThe good part: choosing Disable stops uploads and deletes the media and what Snap learned from it. What Snap's help page doesn't say is how long uploads are kept while the setting is on, or whether they're used to train AI.\n\nTo check: Profile > Settings > Memories > Camera Roll.\n\nSources: Snapchat Support, \"What is Camera Roll understanding on Snapchat?\"; Social Media Today, Dec 17, 2026.\n\n#snapchat #privacy #dataprivacy #tosmonitor #ai #aiprivacy #privacysettings #cameraroll",
       "caption_sha256": "14f085d188fe52d0f17918cd9c123be279118c0fcdd0f19f738d248efa406160",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-22T16:34:15Z",
+      "instagram_post_id": "17948746920382385",
+      "instagram_permalink": "https://www.instagram.com/p/DhQfiUGkYYk/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-11-02_apple-ios-27-2-age-verification",
@@ -1067,7 +1070,7 @@
       "status": "held",
       "instagram_status": "held",
       "site_status": "approved",
-      "hold_reason": "app_cooldown:another_post_queued_first",
+      "hold_reason": "app_cooldown:last_published_2026-12-22",
       "post_days": "any",
       "eligible_today": false
     },
@@ -5276,7 +5279,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-12-01_breach_decathlon",
@@ -6583,7 +6586,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-12-20_breach_coinbase",
@@ -6747,7 +6750,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-09-01_two-minute-fix_2026-08-23_amazon-privacy",
@@ -9005,11 +9008,11 @@
     }
   ],
   "total": 109,
-  "queued_count": 5,
-  "published_count": 80,
+  "queued_count": 4,
+  "published_count": 81,
   "baseline_count": 6,
   "held_count": 2,
   "expired_count": 3,
   "cancelled_count": 11,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
