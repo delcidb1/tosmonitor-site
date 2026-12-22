@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-22T20:27:37Z",
+  "generated_at": "2026-12-22T20:29:35Z",
   "post_date": "2026-12-22",
   "posts": [
     {
@@ -9005,9 +9005,87 @@
         "Sunday"
       ],
       "eligible_today": false
+    },
+    {
+      "id": "2026-12-22_two-minute-fix_2026-12-11_google-privacy",
+      "date": "2026-12-22",
+      "effective": "Updated December 22, 2026",
+      "app": "Google",
+      "doc": "The 2-Minute Fix",
+      "post_type": "series",
+      "accent": "#4285F4",
+      "categories": [
+        {
+          "tag": "third_party_sharing",
+          "explanation": "Google added language allowing it to receive users' general age range from third parties and to share data with advertising partners for certain YouTube content when directed by the user."
+        },
+        {
+          "tag": "permissions",
+          "explanation": "Google expanded its activity data collection list to include 'unique identifiers' alongside existing items like IP addresses, broadening the device-level data it may collect."
+        }
+      ],
+      "source_doc": "TOSMonitor series based on a monitored policy · 2026-12-11_google-privacy",
+      "source_post_id": "2026-12-11_google-privacy",
+      "series_id": "two-minute-fix",
+      "series_title": "The 2-Minute Fix",
+      "approved": false,
+      "publish_to_site": false,
+      "priority": 300,
+      "draft": true,
+      "headline": "The 2-minute privacy check for Google",
+      "subhead": "Three account checks based on the policy change TOSMonitor tracked.",
+      "changes": [
+        "Review your Google Account's third-party app and data sharing settings",
+        "Check My Activity to see what interaction and identifier data Google stores",
+        "Visit Privacy Checkup at google.com/account to audit your current settings"
+      ],
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "Several concrete expansions to data collection and sharing, especially around age data and YouTube advertising, affect most Google users.",
+      "actions": [
+        "Review your Google Account's third-party app and data sharing settings",
+        "Check My Activity to see what interaction and identifier data Google stores",
+        "Visit Privacy Checkup at google.com/account to audit your current settings"
+      ],
+      "how_to_sources": [
+        "",
+        "",
+        ""
+      ],
+      "caption_rendered": "THE 2-MINUTE FIX · Google\n\nA policy update is only useful if it leads to an action. Three checks from the Google update we tracked, and how to do each one:\n\n1. Review your Google Account's third-party app and data sharing settings\n2. Check My Activity to see what interaction and identifier data Google stores\n3. Visit Privacy Checkup at google.com/account to audit your current settings\n\nMenus move. If a path above has changed in your app, tell us in the comments.\n\n#PrivacySettings #DataPrivacy #ConsumerRights #PrivacyTips #TOSMonitor",
+      "source_type": "evergreen",
+      "post_source": "posts/evergreen/2026-12-22_two-minute-fix_2026-12-11_google-privacy_post.json",
+      "slide_folder": "2026-12-22_two-minute-fix_2026-12-11_google-privacy",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-22_two-minute-fix_2026-12-11_google-privacy/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-22_two-minute-fix_2026-12-11_google-privacy/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-22_two-minute-fix_2026-12-11_google-privacy/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-22_two-minute-fix_2026-12-11_google-privacy/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-22_two-minute-fix_2026-12-11_google-privacy/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-22_two-minute-fix_2026-12-11_google-privacy/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "instagram_caption": "🔖 Save this for later, and send it to someone who uses Google.\n\nTHE 2-MINUTE FIX · Google\n\nA policy update is only useful if it leads to an action. Three checks from the Google update we tracked, and how to do each one:\n\n1. Review your Google Account's third-party app and data sharing settings\n2. Check My Activity to see what interaction and identifier data Google stores\n3. Visit Privacy Checkup at google.com/account to audit your current settings\n\nMenus move. If a path above has changed in your app, tell us in the comments.\n\n#PrivacySettings #DataPrivacy #ConsumerRights #PrivacyTips #TOSMonitor",
+      "caption_sha256": "205cd99390a684fdf8aab13e55e7288e5183465c69ae8045a7b1cbf630ab4df0",
+      "published": false,
+      "publishable": false,
+      "status": "requires_review",
+      "instagram_status": "requires_review",
+      "site_status": "requires_review",
+      "post_days": "any",
+      "eligible_today": false
     }
   ],
-  "total": 109,
+  "total": 110,
   "queued_count": 4,
   "published_count": 81,
   "baseline_count": 6,
