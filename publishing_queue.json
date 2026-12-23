@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-23T00:24:01Z",
-  "post_date": "2026-12-22",
+  "generated_at": "2026-12-23T13:24:12Z",
+  "post_date": "2026-12-23",
   "posts": [
     {
       "app": "Flock Safety",
@@ -5278,8 +5278,7 @@
       "instagram_status": "queued",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "eligible_today": true
     },
     {
       "id": "2026-12-01_breach_decathlon",
@@ -6586,7 +6585,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "waiting_reason": "one_post_per_day"
     },
     {
       "id": "2026-12-20_breach_coinbase",
@@ -6750,7 +6749,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "waiting_reason": "one_post_per_day"
     },
     {
       "id": "2026-09-01_two-minute-fix_2026-08-23_amazon-privacy",
@@ -9092,5 +9091,5 @@
   "held_count": 2,
   "expired_count": 3,
   "cancelled_count": 11,
-  "eligible_today_count": 0
+  "eligible_today_count": 1
 }
