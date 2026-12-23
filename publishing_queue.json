@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-23T19:51:22Z",
+  "generated_at": "2026-12-23T22:35:51Z",
   "post_date": "2026-12-23",
   "posts": [
     {
@@ -6755,6 +6755,90 @@
       "waiting_reason": "already_posted_today"
     },
     {
+      "id": "2026-12-23_breach_stanley-black-decker",
+      "date": "2026-12-23",
+      "app": "Stanley Black & Decker",
+      "doc": "Data Breach",
+      "post_type": "data_breach",
+      "source_doc": "https://haveibeenpwned.com/PwnedWebsites#StanleyBlackAndDecker",
+      "breach_source": "Have I Been Pwned",
+      "breach_record_id": "StanleyBlackAndDecker",
+      "accent": "#E11D48",
+      "effective": "Reported 2026-12-23",
+      "categories": [],
+      "breach_evidence": [
+        "Organisation: Stanley Black & Decker",
+        "Listed by: Have I Been Pwned on 2026-12-23",
+        "Website: stanleyblackanddecker.com",
+        "Date(s) of breach: 2026-12-17",
+        "People affected: 4,571,203 email addresses were in the leaked data",
+        "Data exposed: Email addresses, Names, Phone numbers, Physical addresses, Support tickets, Warranty claims",
+        "Details: In December 2026, the Redwire extortion group claimed to have breached tool manufacturer Stanley Black & Decker , the parent company of brands including DeWalt, Craftsman and Black+Decker. Redwire subsequently published over 7M support tickets and 9M customer records allegedly sourced from the company's global Zendesk support platform. The data contained 4.6M unique email addresses along with names, phone numbers and physical addresses. The support tickets also contained product, purchase and warranty information. Victims later reported receiving emails purporting to be from Redwire containing an \"SBD Data Breach Notice\" and a link to the leaked data."
+      ],
+      "materiality": "4,571,203 accounts in HIBP",
+      "headline": "Stanley Black & Decker data breach confirmed",
+      "subhead": "What leaked and what to do now",
+      "changes": [
+        "Have I Been Pwned listed a Stanley Black & Decker data breach on 2026-12-23.",
+        "4,571,203 email addresses were in the leaked data.",
+        "Data exposed: Email addresses, Names, Phone numbers, Physical addresses, Support tickets, Warranty claims.",
+        "Breach date(s) on record: 2026-12-17."
+      ],
+      "verdict": "IMPORTANT",
+      "verdict_text": "Sensitive data or a very large number of people are involved. Act now.",
+      "actions": [
+        "Turn on two-factor authentication for this account.",
+        "Distrust emails or texts mentioning Stanley Black & Decker - phishing follows breaches.",
+        "Check haveibeenpwned.com for your own email address."
+      ],
+      "caption": "Stanley Black & Decker has a confirmed data breach on record with Have I Been Pwned (listed 2026-12-23). 4,571,203 email addresses were in the leaked data. Exposed data includes email addresses, names, phone numbers, physical addresses, support tickets. If you have an account, here is what to do: Turn on two-factor authentication for this account. Distrust emails or texts mentioning Stanley Black & Decker - phishing follows breaches. Check haveibeenpwned.com for your own email address. Source: https://haveibeenpwned.com/PwnedWebsites#StanleyBlackAndDecker",
+      "hashtags": [
+        "StanleyBlackDecker",
+        "StanleyBlackDeckerBreach",
+        "DataBreach",
+        "Cybersecurity",
+        "DataPrivacy",
+        "IdentityTheft",
+        "PrivacyAlert"
+      ],
+      "approved": false,
+      "draft": true,
+      "approval_note": "Deterministic draft (AI step failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiKGE6iVxpPYqLSTXsFxN'}). Breach posts always need approval - check the source link first.",
+      "caption_rendered": "Stanley Black & Decker has a confirmed data breach on record with Have I Been Pwned (listed 2026-12-23). 4,571,203 email addresses were in the leaked data. Exposed data includes email addresses, names, phone numbers, physical addresses, support tickets. If you have an account, here is what to do: Turn on two-factor authentication for this account. Distrust emails or texts mentioning Stanley Black & Decker - phishing follows breaches. Check haveibeenpwned.com for your own email address. Source: https://haveibeenpwned.com/PwnedWebsites#StanleyBlackAndDecker\n\n#StanleyBlackDecker #StanleyBlackDeckerBreach #DataBreach #Cybersecurity #DataPrivacy #IdentityTheft #PrivacyAlert #TOSMonitor",
+      "source_type": "breach",
+      "post_source": "posts/breaches/2026-12-23_breach_stanley-black-decker_post.json",
+      "slide_folder": "2026-12-23_breach_stanley-black-decker",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-23_breach_stanley-black-decker/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-23_breach_stanley-black-decker/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-23_breach_stanley-black-decker/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-23_breach_stanley-black-decker/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-23_breach_stanley-black-decker/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-23_breach_stanley-black-decker/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "priority": 100,
+      "instagram_caption": "📤 Know someone who could be affected? Send them this. 🔖 Save it for later.\n\nStanley Black & Decker has a confirmed data breach on record with Have I Been Pwned (listed 2026-12-23). 4,571,203 email addresses were in the leaked data. Exposed data includes email addresses, names, phone numbers, physical addresses, support tickets. If you have an account, here is what to do: Turn on two-factor authentication for this account. Distrust emails or texts mentioning Stanley Black & Decker - phishing follows breaches. Check haveibeenpwned.com for your own email address. Source: https://haveibeenpwned.com/PwnedWebsites#StanleyBlackAndDecker\n\n#StanleyBlackDecker #StanleyBlackDeckerBreach #DataBreach #Cybersecurity #DataPrivacy #IdentityTheft #PrivacyAlert #TOSMonitor",
+      "caption_sha256": "7757cd3d8c5e32726c0d15d97cfd4f398b6d09c4cf8f781428a4e5f1cd25edd7",
+      "published": false,
+      "publishable": false,
+      "status": "requires_review",
+      "instagram_status": "requires_review",
+      "site_status": "requires_review",
+      "post_days": "any",
+      "eligible_today": false
+    },
+    {
       "id": "2026-09-01_two-minute-fix_2026-08-23_amazon-privacy",
       "date": "2026-09-01",
       "app": "Amazon",
@@ -9087,7 +9171,7 @@
       "eligible_today": false
     }
   ],
-  "total": 110,
+  "total": 111,
   "queued_count": 3,
   "published_count": 82,
   "baseline_count": 6,
