@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-23T13:36:55Z",
+  "generated_at": "2026-12-23T16:35:43Z",
   "post_date": "2026-12-23",
   "posts": [
     {
@@ -5272,13 +5272,16 @@
       "priority": 100,
       "instagram_caption": "📤 Know someone who could be affected? Send them this. 🔖 Save it for later.\n\nSix data breaches from November in one place. Music distributor Too Lost leaked 724,000 accounts, some with passport numbers, driver's licenses and partial card data. Careers360 leaked 3.6 million email addresses alongside names, phone numbers, academic records and caste categories. Uber and Vanguard both filed breach notices with the California Attorney General. A 2013 breach of the YouHack forum surfaced with 7.2 million email addresses and passwords, and a Quantum Health cyberattack affected 15,321 Washington residents. Check haveibeenpwned.com for your email, and change any password you reused on these sites. Sources: Have I Been Pwned, California and Washington Attorney General breach lists.\n\n#DataBreach #CyberSecurity #DataPrivacy #HaveIBeenPwned #PasswordSecurity #InfoSec #Uber #Vanguard #TOSMonitor",
       "caption_sha256": "dc24caf2c97c0cd96eee47780ad97d4867d1ef01b34654deef34c616ddbcd224",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-23T16:32:21Z",
+      "instagram_post_id": "18151409962605275",
+      "instagram_permalink": "https://www.instagram.com/p/DhTEHPtEdBs/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-12-01_breach_decathlon",
@@ -6585,7 +6588,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-12-20_breach_coinbase",
@@ -6749,7 +6752,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-09-01_two-minute-fix_2026-08-23_amazon-privacy",
@@ -9085,11 +9088,11 @@
     }
   ],
   "total": 110,
-  "queued_count": 4,
-  "published_count": 81,
+  "queued_count": 3,
+  "published_count": 82,
   "baseline_count": 6,
   "held_count": 2,
   "expired_count": 3,
   "cancelled_count": 11,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
