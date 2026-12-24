@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-23T22:37:23Z",
+  "generated_at": "2026-12-24T00:12:07Z",
   "post_date": "2026-12-23",
   "posts": [
     {
@@ -738,13 +738,13 @@
       "instagram_caption": "📤 Know someone who uses Discord? Send them this. 🔖 Save it for later.\n\nTHE 2-MINUTE FIX · Discord\n\nDiscord's updated terms (effective Dec 15, 2026) say disputes from US and Canadian users go to binding arbitration, not a courtroom. There's one exit, and it has a deadline: email an opt-out notice within 30 days of December 22, 2026. New accounts get 30 days from sign-up.\n\n1. Email arbitration-opt-out@discord.com from the address on your account.\n2. Say you're opting out of arbitration. Add your username and email.\n3. Send it by January 21, 2027 and keep a copy. Opted out before? Send it again, because the new terms don't say whether old opt-outs carry over.\n\nOpting out changes nothing else about your account.\n\nNot legal advice. Source: Discord Terms of Service, effective Dec 15, 2026.\n\n#Discord #Arbitration #ConsumerRights #PrivacyTips #TOSMonitor",
       "caption_sha256": "3c111e4772d1709d756cf82bbc17cfec9a033fcf6c358ae940fa9bec61a9a709",
       "published": false,
-      "publishable": false,
-      "status": "held",
-      "instagram_status": "held",
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
       "site_status": "approved",
-      "hold_reason": "app_cooldown:last_published_2026-12-21",
       "post_days": "any",
-      "eligible_today": false
+      "eligible_today": false,
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-11-02_meta-muse-shared-chats",
@@ -9176,10 +9176,10 @@
     }
   ],
   "total": 111,
-  "queued_count": 4,
+  "queued_count": 5,
   "published_count": 82,
   "baseline_count": 6,
-  "held_count": 2,
+  "held_count": 1,
   "expired_count": 3,
   "cancelled_count": 11,
   "eligible_today_count": 0
