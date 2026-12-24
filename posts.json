@@ -1,5 +1,64 @@
 [
   {
+    "id": "2026-12-26_privacy-receipt_2026-11-24_discord-privacy",
+    "app": "Discord",
+    "doc": "Privacy Receipt",
+    "post_type": "series",
+    "accent": "#5865F2",
+    "headline": "Your Discord privacy receipt",
+    "subhead": "5 things Discord's privacy policy says it does with your data.",
+    "effective": "Updated December 26, 2026",
+    "changes": [
+      "Game you're playing: While Discord runs it can log limited device info, like the game you're playing, plus IP, OS and mic and camera settings.",
+      "Posts in big servers: Content in larger spaces may be used to develop and power Discord's services, including the models it builds.",
+      "Your ID or selfie: Outside vendors check it and must delete it. Discord keeps your age group and a log of how you confirmed it.",
+      "Your messages: No fixed retention period. Kept until Discord decides it's no longer needed.",
+      "Data from others: Advertisers and third-party data providers may send Discord demographic and engagement data about you."
+    ],
+    "verdict": "WORTH_KNOWING",
+    "verdict_text": "Discord says it doesn't sell your data. But it can log what you play, use posts in big servers to build its models, and keep messages with no set end date.",
+    "actions": [
+      "User Settings > Data & Privacy > turn on \"Limit our ability to use your data to improve our services.\"",
+      "Same page: request a copy of your data to see what Discord holds on you.",
+      "Delete old messages before you leave a server. Once you lose access, you can't."
+    ],
+    "categories": [
+      {
+        "tag": "ai_training",
+        "explanation": "Discord's privacy policy says content in larger spaces may be used to develop, improve and power its services, including the models it builds, and offers a setting to limit this."
+      },
+      {
+        "tag": "data_retention",
+        "explanation": "The policy sets no fixed retention period for messages and keeps data until Discord determines it is no longer needed; account deletion anonymizes some data rather than erasing it."
+      },
+      {
+        "tag": "permissions",
+        "explanation": "Discord may collect limited device information while running, such as the game you are playing, along with IP address, OS and microphone and camera settings."
+      }
+    ],
+    "source_doc": "TOSMonitor series based on a monitored policy \u00b7 2026-11-24_discord-privacy",
+    "date": "2026-12-26",
+    "slide_folder": "2026-12-26_privacy-receipt_2026-11-24_discord-privacy",
+    "slide_count": 6,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_verdict.png",
+      "05_action.png",
+      "06_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/evergreen/2026-12-26_privacy-receipt_2026-11-24_discord-privacy_post.json",
+    "effective_date": "2026-12-26",
+    "site_status": "approved",
+    "instagram_status": "held",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
     "id": "2026-12-25_snapchat-2026-recap",
     "app": "Snapchat",
     "doc": "2026 Recap",
@@ -134,6 +193,59 @@
     "published": false,
     "post_source": "posts/breaches/2026-12-23_breach_stanley-black-decker_post.json",
     "effective_date": "2026-12-23",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
+    "id": "2026-12-22_two-minute-fix_2026-12-11_google-privacy",
+    "app": "Google",
+    "doc": "The 2-Minute Fix",
+    "post_type": "series",
+    "accent": "#4285F4",
+    "headline": "The 2-minute privacy check for Google",
+    "subhead": "Three account checks based on the policy change TOSMonitor tracked.",
+    "effective": "Updated December 22, 2026",
+    "changes": [
+      "Review your Google Account's third-party app and data sharing settings",
+      "Check My Activity to see what interaction and identifier data Google stores",
+      "Visit Privacy Checkup at google.com/account to audit your current settings"
+    ],
+    "verdict": "WORTH_KNOWING",
+    "verdict_text": "Several concrete expansions to data collection and sharing, especially around age data and YouTube advertising, affect most Google users.",
+    "actions": [
+      "Review your Google Account's third-party app and data sharing settings",
+      "Check My Activity to see what interaction and identifier data Google stores",
+      "Visit Privacy Checkup at google.com/account to audit your current settings"
+    ],
+    "categories": [
+      {
+        "tag": "third_party_sharing",
+        "explanation": "Google added language allowing it to receive users' general age range from third parties and to share data with advertising partners for certain YouTube content when directed by the user."
+      },
+      {
+        "tag": "permissions",
+        "explanation": "Google expanded its activity data collection list to include 'unique identifiers' alongside existing items like IP addresses, broadening the device-level data it may collect."
+      }
+    ],
+    "source_doc": "TOSMonitor series based on a monitored policy \u00b7 2026-12-11_google-privacy",
+    "date": "2026-12-22",
+    "slide_folder": "2026-12-22_two-minute-fix_2026-12-11_google-privacy",
+    "slide_count": 6,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_verdict.png",
+      "05_action.png",
+      "06_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/evergreen/2026-12-22_two-minute-fix_2026-12-11_google-privacy_post.json",
+    "effective_date": "2026-12-22",
     "site_status": "approved",
     "instagram_status": "queued",
     "instagram_permalink": "",
@@ -276,6 +388,48 @@
     ],
     "published": false,
     "post_source": "posts/breaches/2026-12-20_breach_nestl_post.json",
+    "effective_date": "2026-12-20",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
+    "id": "2026-12-20_breach_coinbase",
+    "app": "Coinbase",
+    "doc": "Data Breach",
+    "post_type": "data_breach",
+    "accent": "#E11D48",
+    "headline": "Coinbase data breach confirmed",
+    "subhead": "What we know and what to do now",
+    "effective": "Reported 2026-12-18",
+    "changes": [
+      "The California Attorney General listed a Coinbase data breach on 2026-12-18.",
+      "Breach date(s) on record: 2026-10-19, 2026-11-25."
+    ],
+    "verdict": "WORTH_KNOWING",
+    "verdict_text": "If you have an account with them, take a few minutes to secure it.",
+    "actions": [
+      "Change your Coinbase password and any reused elsewhere.",
+      "Turn on two-factor authentication for this account.",
+      "Distrust emails or texts mentioning Coinbase - phishing follows breaches."
+    ],
+    "categories": [],
+    "source_doc": "https://oag.ca.gov/privacy/databreach/list",
+    "date": "2026-12-20",
+    "slide_folder": "2026-12-20_breach_coinbase",
+    "slide_count": 5,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_verdict.png",
+      "04_action.png",
+      "05_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/breaches/2026-12-20_breach_coinbase_post.json",
     "effective_date": "2026-12-20",
     "site_status": "approved",
     "instagram_status": "queued",

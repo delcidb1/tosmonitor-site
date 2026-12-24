@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-24T00:12:07Z",
+  "generated_at": "2026-12-24T03:59:25Z",
   "post_date": "2026-12-23",
   "posts": [
     {
@@ -844,10 +844,10 @@
       "source_post_id": "2026-11-24_discord-privacy",
       "series_id": "privacy-receipt",
       "series_title": "Privacy Receipt",
-      "approved": false,
-      "publish_to_site": false,
+      "approved": true,
+      "publish_to_site": true,
       "priority": 4,
-      "draft": true,
+      "draft": false,
       "headline": "Your Discord privacy receipt",
       "subhead": "5 things Discord's privacy policy says it does with your data.",
       "changes": [
@@ -900,6 +900,8 @@
         "https://discord.com/privacy"
       ],
       "caption_rendered": "PRIVACY RECEIPT · Discord\n\nThe receipt you never get after using Discord. Straight from its current privacy policy (effective Dec 15, 2026):\n\n🧾 Game you're playing (collected): While Discord runs it can log limited device info, like the game you're playing, plus IP, OS and mic and camera settings.\n🧾 Posts in big servers (AI training): Content in larger spaces may be used to develop and power Discord's services, including the models it builds.\n🧾 Your ID or selfie (kept): Outside vendors check it and must delete it. Discord keeps your age group and a log of how you confirmed it.\n🧾 Your messages (kept): No fixed retention period. Kept until Discord decides it's no longer needed.\n🧾 Data from others (collected): Advertisers and third-party data providers may send Discord demographic and engagement data about you.\n\nWhat you can do:\n1. User Settings > Data & Privacy > turn on \"Limit our ability to use your data to improve our services.\"\n2. Same page: request a copy of your data to see what Discord holds on you.\n3. Delete old messages before you leave a server. Once you lose access, you can't.\n\nSave this receipt and check it against your own settings.\n\n#PrivacyReceipt #DataPrivacy #KnowYourData #Discord #TOSMonitor",
+      "approved_at": "2026-12-24T03:58:52+00:00",
+      "approved_via": "content-manager",
       "source_type": "evergreen",
       "post_source": "posts/evergreen/2026-12-26_privacy-receipt_2026-11-24_discord-privacy_post.json",
       "slide_folder": "2026-12-26_privacy-receipt_2026-11-24_discord-privacy",
@@ -926,9 +928,10 @@
       "caption_sha256": "0fdf8c0642b4f288fb7d7640102b85a613beead9f026a26585cc12d9df41866c",
       "published": false,
       "publishable": false,
-      "status": "requires_review",
-      "instagram_status": "requires_review",
-      "site_status": "requires_review",
+      "status": "held",
+      "instagram_status": "held",
+      "site_status": "approved",
+      "hold_reason": "app_cooldown:another_post_queued_first",
       "post_days": [
         "Saturday"
       ],
@@ -1034,6 +1037,7 @@
       ],
       "caption_rendered": "Snapchat's 2026 Recap dropped December 15: a short video of your year plus stats on how you used the app. It's fun. It's also a clear look at what Snap keeps.\n\nThe Recap is built from Snaps you saved to Memories, and Memories are stored by Snap until you delete them. If you've switched on the new Camera Roll understanding setting, Snap can build Recaps and Flashbacks from the photos on your phone too.\n\nNothing new is collected by the Recap itself. But if it surfaces something you'd rather not have sitting on Snap's servers, this is a good week to clean up. Deleting a Memory is permanent, so save a copy first.\n\nTo request everything Snap holds on you: Settings > My Data.\n\nSources: Snapchat, 2026 Recap (Dec 15, 2026); Snapchat Support, Camera Roll understanding.\n\n#snapchat #privacy #dataprivacy #tosmonitor #snapchatrecap #yearinreview #privacytips",
       "cover_query": "friends phone year review",
+      "not_before": "2026-12-28",
       "source_type": "manual",
       "post_source": "posts/manual/snapchat-2026-recap_post.json",
       "approved": true,
@@ -6631,10 +6635,13 @@
         "IdentityTheft",
         "PrivacyAlert"
       ],
-      "approved": false,
-      "draft": true,
+      "approved": true,
+      "draft": false,
       "approval_note": "Deterministic draft (AI step failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiDUWWCChH3yPKGt2zcn2'}). Breach posts always need approval - check the source link first.",
       "caption_rendered": "Coinbase has a confirmed data breach on record with the California Attorney General (listed 2026-12-18). If you have an account, here is what to do: Change your Coinbase password and any reused elsewhere. Turn on two-factor authentication for this account. Distrust emails or texts mentioning Coinbase - phishing follows breaches. Source: https://oag.ca.gov/privacy/databreach/list\n\n#Coinbase #CoinbaseBreach #DataBreach #Cybersecurity #DataPrivacy #IdentityTheft #PrivacyAlert #TOSMonitor",
+      "publish_to_site": true,
+      "approved_at": "2026-12-24T03:58:56+00:00",
+      "approved_via": "content-manager",
       "source_type": "breach",
       "post_source": "posts/breaches/2026-12-20_breach_coinbase_post.json",
       "slide_folder": "2026-12-20_breach_coinbase",
@@ -6659,12 +6666,13 @@
       "instagram_caption": "🔖 Worth saving. 📤 Worth sending to anyone who might be affected.\n\nCoinbase has a confirmed data breach on record with the California Attorney General (listed 2026-12-18). If you have an account, here is what to do: Change your Coinbase password and any reused elsewhere. Turn on two-factor authentication for this account. Distrust emails or texts mentioning Coinbase - phishing follows breaches. Source: https://oag.ca.gov/privacy/databreach/list\n\n#Coinbase #CoinbaseBreach #DataBreach #Cybersecurity #DataPrivacy #IdentityTheft #PrivacyAlert #TOSMonitor",
       "caption_sha256": "379ff0e66ed1a8d36b970a7772b715335fb98e8ca9e843721c82e38086624155",
       "published": false,
-      "publishable": false,
-      "status": "requires_review",
-      "instagram_status": "requires_review",
-      "site_status": "requires_review",
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
+      "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false
+      "eligible_today": false,
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-12-20_breach_nestl",
@@ -9118,10 +9126,10 @@
       "source_post_id": "2026-12-11_google-privacy",
       "series_id": "two-minute-fix",
       "series_title": "The 2-Minute Fix",
-      "approved": false,
-      "publish_to_site": false,
+      "approved": true,
+      "publish_to_site": true,
       "priority": 300,
-      "draft": true,
+      "draft": false,
       "headline": "The 2-minute privacy check for Google",
       "subhead": "Three account checks based on the policy change TOSMonitor tracked.",
       "changes": [
@@ -9142,6 +9150,8 @@
         ""
       ],
       "caption_rendered": "THE 2-MINUTE FIX · Google\n\nA policy update is only useful if it leads to an action. Three checks from the Google update we tracked, and how to do each one:\n\n1. Review your Google Account's third-party app and data sharing settings\n2. Check My Activity to see what interaction and identifier data Google stores\n3. Visit Privacy Checkup at google.com/account to audit your current settings\n\nMenus move. If a path above has changed in your app, tell us in the comments.\n\n#PrivacySettings #DataPrivacy #ConsumerRights #PrivacyTips #TOSMonitor",
+      "approved_at": "2026-12-24T03:59:00+00:00",
+      "approved_via": "content-manager",
       "source_type": "evergreen",
       "post_source": "posts/evergreen/2026-12-22_two-minute-fix_2026-12-11_google-privacy_post.json",
       "slide_folder": "2026-12-22_two-minute-fix_2026-12-11_google-privacy",
@@ -9167,19 +9177,20 @@
       "instagram_caption": "🔖 Save this for later, and send it to someone who uses Google.\n\nTHE 2-MINUTE FIX · Google\n\nA policy update is only useful if it leads to an action. Three checks from the Google update we tracked, and how to do each one:\n\n1. Review your Google Account's third-party app and data sharing settings\n2. Check My Activity to see what interaction and identifier data Google stores\n3. Visit Privacy Checkup at google.com/account to audit your current settings\n\nMenus move. If a path above has changed in your app, tell us in the comments.\n\n#PrivacySettings #DataPrivacy #ConsumerRights #PrivacyTips #TOSMonitor",
       "caption_sha256": "205cd99390a684fdf8aab13e55e7288e5183465c69ae8045a7b1cbf630ab4df0",
       "published": false,
-      "publishable": false,
-      "status": "requires_review",
-      "instagram_status": "requires_review",
-      "site_status": "requires_review",
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
+      "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false
+      "eligible_today": false,
+      "waiting_reason": "already_posted_today"
     }
   ],
   "total": 111,
-  "queued_count": 5,
+  "queued_count": 7,
   "published_count": 82,
   "baseline_count": 6,
-  "held_count": 1,
+  "held_count": 2,
   "expired_count": 3,
   "cancelled_count": 11,
   "eligible_today_count": 0
