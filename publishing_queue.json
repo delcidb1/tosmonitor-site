@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-25T19:55:23Z",
+  "generated_at": "2026-12-25T22:35:55Z",
   "post_date": "2026-12-25",
   "posts": [
     {
@@ -7099,6 +7099,87 @@
       "eligible_today": false
     },
     {
+      "id": "2026-12-25_breach_consumer-portfolio-services",
+      "date": "2026-12-25",
+      "app": "Consumer Portfolio Services",
+      "doc": "Data Breach",
+      "post_type": "data_breach",
+      "source_doc": "https://www.atg.wa.gov/data-breach-notifications",
+      "breach_source": "Washington Attorney General",
+      "breach_record_id": "64312369cf4d614d",
+      "accent": "#E11D48",
+      "effective": "Reported 2026-12-18",
+      "categories": [],
+      "breach_evidence": [
+        "Organisation: Consumer Portfolio Services",
+        "Listed by: Washington Attorney General on 2026-12-18",
+        "Date(s) of breach: 2026-11-19",
+        "People affected: 71,185 Washington residents were affected",
+        "Details: Cause: Unauthorized Access"
+      ],
+      "materiality": "71,185 Washington residents",
+      "headline": "Consumer Portfolio Services data breach confirmed",
+      "subhead": "What we know and what to do now",
+      "changes": [
+        "The Washington Attorney General listed a Consumer Portfolio Services data breach on 2026-12-18.",
+        "71,185 Washington residents were affected.",
+        "Breach date(s) on record: 2026-11-19."
+      ],
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "If you have an account with them, take a few minutes to secure it.",
+      "actions": [
+        "Change your Consumer Portfolio Services password and any reused elsewhere.",
+        "Turn on two-factor authentication for this account.",
+        "Distrust emails or texts mentioning Consumer Portfolio Services - phishing follows breaches."
+      ],
+      "caption": "Consumer Portfolio Services has a confirmed data breach on record with the Washington Attorney General (listed 2026-12-18). 71,185 Washington residents were affected. If you have an account, here is what to do: Change your Consumer Portfolio Services password and any reused elsewhere. Turn on two-factor authentication for this account. Distrust emails or texts mentioning Consumer Portfolio Services - phishing follows breaches. Source: https://www.atg.wa.gov/data-breach-notifications",
+      "hashtags": [
+        "ConsumerPortfolioServices",
+        "ConsumerPortfolioServicesBreach",
+        "DataBreach",
+        "Cybersecurity",
+        "DataPrivacy",
+        "IdentityTheft",
+        "PrivacyAlert"
+      ],
+      "approved": false,
+      "draft": true,
+      "approval_note": "Deterministic draft (AI step failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiP3U3h5DghrLRKHZp3Dr'}). Breach posts always need approval - check the source link first.",
+      "caption_rendered": "Consumer Portfolio Services has a confirmed data breach on record with the Washington Attorney General (listed 2026-12-18). 71,185 Washington residents were affected. If you have an account, here is what to do: Change your Consumer Portfolio Services password and any reused elsewhere. Turn on two-factor authentication for this account. Distrust emails or texts mentioning Consumer Portfolio Services - phishing follows breaches. Source: https://www.atg.wa.gov/data-breach-notifications\n\n#ConsumerPortfolioServices #ConsumerPortfolioServicesBreach #DataBreach #Cybersecurity #DataPrivacy #IdentityTheft #PrivacyAlert #TOSMonitor",
+      "source_type": "breach",
+      "post_source": "posts/breaches/2026-12-25_breach_consumer-portfolio-services_post.json",
+      "slide_folder": "2026-12-25_breach_consumer-portfolio-services",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-25_breach_consumer-portfolio-services/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-25_breach_consumer-portfolio-services/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-25_breach_consumer-portfolio-services/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-25_breach_consumer-portfolio-services/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-25_breach_consumer-portfolio-services/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-25_breach_consumer-portfolio-services/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "priority": 100,
+      "instagram_caption": "📤 Know someone who could be affected? Send them this. 🔖 Save it for later.\n\nConsumer Portfolio Services has a confirmed data breach on record with the Washington Attorney General (listed 2026-12-18). 71,185 Washington residents were affected. If you have an account, here is what to do: Change your Consumer Portfolio Services password and any reused elsewhere. Turn on two-factor authentication for this account. Distrust emails or texts mentioning Consumer Portfolio Services - phishing follows breaches. Source: https://www.atg.wa.gov/data-breach-notifications\n\n#ConsumerPortfolioServices #ConsumerPortfolioServicesBreach #DataBreach #Cybersecurity #DataPrivacy #IdentityTheft #PrivacyAlert #TOSMonitor",
+      "caption_sha256": "d8dedbae92ab03661d9b77bd87d848002d33bdca91637c67c8642bedc75cf58b",
+      "published": false,
+      "publishable": false,
+      "status": "requires_review",
+      "instagram_status": "requires_review",
+      "site_status": "requires_review",
+      "post_days": "any",
+      "eligible_today": false
+    },
+    {
       "id": "2026-09-01_two-minute-fix_2026-08-23_amazon-privacy",
       "date": "2026-09-01",
       "app": "Amazon",
@@ -9503,7 +9584,7 @@
       "eligible_today": false
     }
   ],
-  "total": 115,
+  "total": 116,
   "queued_count": 6,
   "published_count": 84,
   "baseline_count": 6,
