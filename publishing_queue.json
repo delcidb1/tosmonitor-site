@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-24T22:35:52Z",
+  "generated_at": "2026-12-25T00:06:10Z",
   "post_date": "2026-12-24",
   "posts": [
     {
@@ -1072,13 +1072,14 @@
       "instagram_caption": "🔖 Worth saving. 📤 Worth sending to anyone who uses Snapchat.\n\nSnapchat's 2026 Recap dropped December 15: a short video of your year plus stats on how you used the app. It's fun. It's also a clear look at what Snap keeps.\n\nThe Recap is built from Snaps you saved to Memories, and Memories are stored by Snap until you delete them. If you've switched on the new Camera Roll understanding setting, Snap can build Recaps and Flashbacks from the photos on your phone too.\n\nNothing new is collected by the Recap itself. But if it surfaces something you'd rather not have sitting on Snap's servers, this is a good week to clean up. Deleting a Memory is permanent, so save a copy first.\n\nTo request everything Snap holds on you: Settings > My Data.\n\nSources: Snapchat, 2026 Recap (Dec 15, 2026); Snapchat Support, Camera Roll understanding.\n\n#snapchat #privacy #dataprivacy #tosmonitor #snapchatrecap #yearinreview #privacytips",
       "caption_sha256": "0888a94d7eb8032f3e1684d37a3bff14f0c8d13219046019e569e23faabee385",
       "published": false,
-      "publishable": false,
-      "status": "held",
-      "instagram_status": "held",
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
       "site_status": "approved",
-      "hold_reason": "app_cooldown:last_published_2026-12-22",
       "post_days": "any",
-      "eligible_today": false
+      "eligible_today": false,
+      "scheduled_for": "2026-12-28",
+      "waiting_reason": "not_before:2026-12-28"
     },
     {
       "id": "2026-12-08_breach_doordash-2026",
@@ -9501,10 +9502,10 @@
     }
   ],
   "total": 115,
-  "queued_count": 6,
+  "queued_count": 7,
   "published_count": 83,
   "baseline_count": 6,
-  "held_count": 2,
+  "held_count": 1,
   "expired_count": 3,
   "cancelled_count": 11,
   "eligible_today_count": 0
