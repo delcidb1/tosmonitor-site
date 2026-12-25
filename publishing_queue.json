@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-25T13:35:48Z",
+  "generated_at": "2026-12-25T16:35:52Z",
   "post_date": "2026-12-25",
   "posts": [
     {
@@ -6588,13 +6588,16 @@
       "priority": 100,
       "instagram_caption": "🔖 Worth saving. 📤 Worth sending to anyone who might be affected.\n\nDecember's data breaches so far, in one place. DoorDash leaked 274 million email addresses along with names, phone numbers and home addresses. Proliance Surgeons reported unauthorized access affecting 1.69 million Washington residents. Esports brand Fnatic exposed 270,000 accounts including hashed passwords, and Decathlon leaked 138,000 customers' details through an outside vendor. Two versions of the BreachForums hacking forum were themselves breached and leaked by rivals. Check haveibeenpwned.com for your email, change reused passwords, and be wary of messages that use your name and address. Sources: Have I Been Pwned, Washington Attorney General breach list.\n\n#DataBreach #CyberSecurity #DataPrivacy #HaveIBeenPwned #PasswordSecurity #InfoSec #DoorDash #Fnatic #TOSMonitor",
       "caption_sha256": "91193cad652b75e6e38a679b32dac9c3b11dd06ac76d25f8e7a0f8a0626d373e",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-25T16:32:45Z",
+      "instagram_post_id": "18096991607216393",
+      "instagram_permalink": "https://www.instagram.com/p/DhYNv5hoKpe/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-12-20_breach_coinbase",
@@ -6674,7 +6677,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-12-20_breach_nestl",
@@ -6762,7 +6765,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-12-23_breach_stanley-black-decker",
@@ -6850,7 +6853,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-12-24_breach_avant",
@@ -9428,7 +9431,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-12-24_clause-really-means_2026-12-12_telegram-privacy",
@@ -9501,11 +9504,11 @@
     }
   ],
   "total": 115,
-  "queued_count": 7,
-  "published_count": 83,
+  "queued_count": 6,
+  "published_count": 84,
   "baseline_count": 6,
   "held_count": 1,
   "expired_count": 3,
   "cancelled_count": 11,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
