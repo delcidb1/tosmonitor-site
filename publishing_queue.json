@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-27T18:55:02Z",
+  "generated_at": "2026-12-27T19:00:38Z",
   "post_date": "2026-12-27",
   "posts": [
     {
@@ -9583,9 +9583,114 @@
       "site_status": "requires_review",
       "post_days": "any",
       "eligible_today": false
+    },
+    {
+      "id": "2026-12-27_weekly-recap",
+      "date": "2026-12-27",
+      "effective": "Dec 21–27, 2026",
+      "app": "This Week in Privacy",
+      "doc": "This Week in Privacy",
+      "post_type": "series",
+      "accent": "#38BDF8",
+      "categories": [],
+      "cover_query": "cyber security padlock data",
+      "source_doc": "TOSMonitor weekly recap for Dec 21–27, 2026",
+      "series_id": "weekly-recap",
+      "series_title": "This Week in Privacy",
+      "headline": "3 privacy stories you may have missed",
+      "subhead": "3 privacy and breach stories you may have missed",
+      "changes": [
+        "Stanley Black & Decker data breach confirmed",
+        "Discord: Your Discord messages can now show up on Google",
+        "Snapchat wants to upload your whole camera roll"
+      ],
+      "cover_lines": [
+        "",
+        "",
+        ""
+      ],
+      "watch": [],
+      "edition": 6,
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "Every story here comes down to the same question: who holds your data, and what they do with it when you are not looking.",
+      "actions": [
+        "Check haveibeenpwned.com for any email you use to sign in",
+        "Turn on two-factor sign-in for your email and bank accounts",
+        "Open one app you use daily and review its privacy settings"
+      ],
+      "stories": [
+        {
+          "line": "Stanley Black & Decker data breach confirmed",
+          "publisher": "TOSMonitor",
+          "source_url": "https://haveibeenpwned.com/PwnedWebsites#StanleyBlackAndDecker",
+          "published": "2026-12-23",
+          "origin": "tosmonitor",
+          "teaser": "",
+          "app": "Stanley Black & Decker"
+        },
+        {
+          "line": "Discord: Your Discord messages can now show up on Google",
+          "publisher": "TOSMonitor",
+          "source_url": "https://delcidb1.github.io/tosmonitor-site/",
+          "published": "2026-12-21",
+          "origin": "tosmonitor",
+          "teaser": "",
+          "app": "Discord"
+        },
+        {
+          "line": "Snapchat wants to upload your whole camera roll",
+          "publisher": "TOSMonitor",
+          "source_url": "https://delcidb1.github.io/tosmonitor-site/",
+          "published": "2026-12-22",
+          "origin": "tosmonitor",
+          "teaser": "",
+          "app": "Snapchat"
+        }
+      ],
+      "story_sources": [
+        "https://haveibeenpwned.com/PwnedWebsites#StanleyBlackAndDecker",
+        "https://delcidb1.github.io/tosmonitor-site/",
+        "https://delcidb1.github.io/tosmonitor-site/"
+      ],
+      "window_start": "2026-12-21",
+      "window_end": "2026-12-27",
+      "caption_rendered": "THIS WEEK IN PRIVACY · Dec 21–27, 2026\n\nThe privacy and data-breach stories worth knowing from this week:\n1. Stanley Black & Decker data breach confirmed (tracked by TOSMonitor)\n2. Discord: Your Discord messages can now show up on Google (tracked by TOSMonitor)\n3. Snapchat wants to upload your whole camera roll (tracked by TOSMonitor)\n\n🔖 Save this for the next time a company emails you about your data.\n📤 Send this to someone who reuses passwords.\n🔔 Follow @tos_monitor. One recap every Sunday, so you don't have to read 50 articles.\n\n#DataPrivacy #DataBreach #PrivacyNews #CyberSecurity #WeekInReview #TOSMonitor",
+      "approved": false,
+      "publish_to_site": false,
+      "priority": 300,
+      "draft": true,
+      "source_type": "evergreen",
+      "post_source": "posts/evergreen/2026-12-27_weekly-recap_post.json",
+      "slide_folder": "2026-12-27_weekly-recap",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-27_weekly-recap/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-27_weekly-recap/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-27_weekly-recap/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-27_weekly-recap/04_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_outro.png"
+      ],
+      "slide_count": 4,
+      "has_slides": true,
+      "media_error": "",
+      "instagram_caption": "🔖 Save this for later, and send it to someone who should see it.\n\nTHIS WEEK IN PRIVACY · Dec 21–27, 2026\n\nThe privacy and data-breach stories worth knowing from this week:\n1. Stanley Black & Decker data breach confirmed (tracked by TOSMonitor)\n2. Discord: Your Discord messages can now show up on Google (tracked by TOSMonitor)\n3. Snapchat wants to upload your whole camera roll (tracked by TOSMonitor)\n\n🔖 Save this for the next time a company emails you about your data.\n📤 Send this to someone who reuses passwords.\n🔔 Follow @tos_monitor. One recap every Sunday, so you don't have to read 50 articles.\n\n#DataPrivacy #DataBreach #PrivacyNews #CyberSecurity #WeekInReview #TOSMonitor",
+      "caption_sha256": "810cd061d83ccda60f6645b909fbb051ad92c2bfd1fb3732b7aef5738210c18f",
+      "published": false,
+      "publishable": false,
+      "status": "requires_review",
+      "instagram_status": "requires_review",
+      "site_status": "requires_review",
+      "post_days": [
+        "Sunday"
+      ],
+      "eligible_today": false
     }
   ],
-  "total": 116,
+  "total": 117,
   "queued_count": 6,
   "published_count": 85,
   "baseline_count": 6,
