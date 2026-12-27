@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-26T23:36:11Z",
-  "post_date": "2026-12-26",
+  "generated_at": "2026-12-27T13:24:21Z",
+  "post_date": "2026-12-27",
   "posts": [
     {
       "app": "Flock Safety",
@@ -929,11 +929,10 @@
       "instagram_caption": "🔖 Save this for later, and send it to someone who uses Discord.\n\nPRIVACY RECEIPT · Discord\n\nThe receipt you never get after using Discord. Straight from its current privacy policy (effective Dec 15, 2026):\n\n🧾 Game you're playing (collected): While Discord runs it can log limited device info, like the game you're playing, plus IP, OS and mic and camera settings.\n🧾 Posts in big servers (AI training): Content in larger spaces may be used to develop and power Discord's services, including the models it builds.\n🧾 Your ID or selfie (kept): Outside vendors check it and must delete it. Discord keeps your age group and a log of how you confirmed it.\n🧾 Your messages (kept): No fixed retention period. Kept until Discord decides it's no longer needed.\n🧾 Data from others (collected): Advertisers and third-party data providers may send Discord demographic and engagement data about you.\n\nWhat you can do:\n1. User Settings > Data & Privacy > turn on \"Limit our ability to use your data to improve our services.\"\n2. Same page: request a copy of your data to see what Discord holds on you.\n3. Delete old messages before you leave a server. Once you lose access, you can't.\n\nSave this receipt and check it against your own settings.\n\n#PrivacyReceipt #DataPrivacy #KnowYourData #Discord #TOSMonitor",
       "caption_sha256": "0fdf8c0642b4f288fb7d7640102b85a613beead9f026a26585cc12d9df41866c",
       "published": false,
-      "publishable": false,
-      "status": "held",
-      "instagram_status": "held",
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
       "site_status": "approved",
-      "hold_reason": "app_cooldown:last_published_2026-12-24",
       "post_days": [
         "Saturday"
       ],
@@ -6676,8 +6675,7 @@
       "instagram_status": "queued",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "eligible_today": true
     },
     {
       "id": "2026-12-20_breach_nestl",
@@ -6765,7 +6763,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "waiting_reason": "one_post_per_day"
     },
     {
       "id": "2026-12-23_breach_stanley-black-decker",
@@ -6853,7 +6851,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "waiting_reason": "one_post_per_day"
     },
     {
       "id": "2026-12-24_breach_avant",
@@ -9515,7 +9513,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "waiting_reason": "one_post_per_day"
     },
     {
       "id": "2026-12-24_clause-really-means_2026-12-12_telegram-privacy",
@@ -9588,11 +9586,11 @@
     }
   ],
   "total": 116,
-  "queued_count": 5,
+  "queued_count": 6,
   "published_count": 85,
   "baseline_count": 6,
-  "held_count": 1,
+  "held_count": 0,
   "expired_count": 3,
   "cancelled_count": 11,
-  "eligible_today_count": 0
+  "eligible_today_count": 1
 }
