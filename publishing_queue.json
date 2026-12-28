@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-27T23:43:58Z",
-  "post_date": "2026-12-27",
+  "generated_at": "2026-12-28T13:24:31Z",
+  "post_date": "2026-12-28",
   "posts": [
     {
       "app": "Flock Safety",
@@ -1076,9 +1076,7 @@
       "instagram_status": "queued",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false,
-      "scheduled_for": "2026-12-28",
-      "waiting_reason": "not_before:2026-12-28"
+      "eligible_today": true
     },
     {
       "id": "2026-12-08_breach_doordash-2026",
@@ -6766,7 +6764,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "waiting_reason": "one_post_per_day"
     },
     {
       "id": "2026-12-23_breach_stanley-black-decker",
@@ -6854,7 +6852,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "waiting_reason": "one_post_per_day"
     },
     {
       "id": "2026-12-24_breach_avant",
@@ -9516,7 +9514,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "waiting_reason": "one_post_per_day"
     },
     {
       "id": "2026-12-24_clause-really-means_2026-12-12_telegram-privacy",
@@ -9684,8 +9682,8 @@
       "caption_sha256": "810cd061d83ccda60f6645b909fbb051ad92c2bfd1fb3732b7aef5738210c18f",
       "published": false,
       "publishable": false,
-      "status": "requires_review",
-      "instagram_status": "requires_review",
+      "status": "expired",
+      "instagram_status": "expired",
       "site_status": "requires_review",
       "post_days": [
         "Sunday"
@@ -9698,7 +9696,7 @@
   "published_count": 86,
   "baseline_count": 6,
   "held_count": 0,
-  "expired_count": 3,
+  "expired_count": 4,
   "cancelled_count": 11,
-  "eligible_today_count": 0
+  "eligible_today_count": 1
 }
