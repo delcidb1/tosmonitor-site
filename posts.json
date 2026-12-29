@@ -386,14 +386,14 @@
       "05_action.png",
       "06_outro.png"
     ],
-    "published": false,
+    "published": true,
     "post_source": "posts/breaches/2026-12-20_breach_nestl_post.json",
     "effective_date": "2026-12-20",
     "site_status": "approved",
-    "instagram_status": "queued",
-    "instagram_permalink": "",
-    "instagram_post_id": "",
-    "published_at": ""
+    "instagram_status": "published",
+    "instagram_permalink": "https://www.instagram.com/p/DhiPqrFG2R6/",
+    "instagram_post_id": "18200208760394189",
+    "published_at": "2026-12-29T14:01:55Z"
   },
   {
     "id": "2026-12-20_breach_coinbase",
