@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-28T23:51:05Z",
+  "generated_at": "2026-12-29T02:54:51Z",
   "post_date": "2026-12-28",
   "posts": [
     {
@@ -7182,6 +7182,90 @@
       "eligible_today": false
     },
     {
+      "id": "2026-12-28_breach_leaked-cx",
+      "date": "2026-12-28",
+      "app": "Leaked.cx",
+      "doc": "Data Breach",
+      "post_type": "data_breach",
+      "source_doc": "https://haveibeenpwned.com/PwnedWebsites#LeakedCx",
+      "breach_source": "Have I Been Pwned",
+      "breach_record_id": "LeakedCx",
+      "accent": "#E11D48",
+      "effective": "Reported 2026-12-28",
+      "categories": [],
+      "breach_evidence": [
+        "Organisation: Leaked.cx",
+        "Listed by: Have I Been Pwned on 2026-12-28",
+        "Website: leaked.cx",
+        "Date(s) of breach: 2026-12-27",
+        "People affected: 327,296 email addresses were in the leaked data",
+        "Data exposed: Email addresses, Geographic locations, Passwords, Private messages, Usernames",
+        "Details: In December 2026, the unreleased music forum Leaked.cx suffered a data breach when an attacker copied its entire database. The data was subsequently published online and included 327k unique email addresses along with usernames, geographic locations, bcrypt password hashes and private messages between members. In a statement announcing the permanent closure of the forum , the site's owner acknowledged that \"updates were left undone for too long, weaknesses stayed open that should have been closed\"."
+      ],
+      "materiality": "327,296 accounts in HIBP",
+      "headline": "Leaked.cx data breach confirmed",
+      "subhead": "What leaked and what to do now",
+      "changes": [
+        "Have I Been Pwned listed a Leaked.cx data breach on 2026-12-28.",
+        "327,296 email addresses were in the leaked data.",
+        "Data exposed: Email addresses, Geographic locations, Passwords, Private messages, Usernames.",
+        "Breach date(s) on record: 2026-12-27."
+      ],
+      "verdict": "IMPORTANT",
+      "verdict_text": "Sensitive data or a very large number of people are involved. Act now.",
+      "actions": [
+        "Change your Leaked.cx password and any reused elsewhere.",
+        "Turn on two-factor authentication for this account.",
+        "Distrust emails or texts mentioning Leaked.cx - phishing follows breaches."
+      ],
+      "caption": "Leaked.cx has a confirmed data breach on record with Have I Been Pwned (listed 2026-12-28). 327,296 email addresses were in the leaked data. Exposed data includes email addresses, geographic locations, passwords, private messages, usernames. If you have an account, here is what to do: Change your Leaked.cx password and any reused elsewhere. Turn on two-factor authentication for this account. Distrust emails or texts mentioning Leaked.cx - phishing follows breaches. Source: https://haveibeenpwned.com/PwnedWebsites#LeakedCx",
+      "hashtags": [
+        "LeakedCx",
+        "LeakedCxBreach",
+        "DataBreach",
+        "Cybersecurity",
+        "DataPrivacy",
+        "IdentityTheft",
+        "PrivacyAlert"
+      ],
+      "approved": false,
+      "draft": true,
+      "approval_note": "Deterministic draft (AI step failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiV2aWbA93zuC2GYJsgPH'}). Breach posts always need approval - check the source link first.",
+      "caption_rendered": "Leaked.cx has a confirmed data breach on record with Have I Been Pwned (listed 2026-12-28). 327,296 email addresses were in the leaked data. Exposed data includes email addresses, geographic locations, passwords, private messages, usernames. If you have an account, here is what to do: Change your Leaked.cx password and any reused elsewhere. Turn on two-factor authentication for this account. Distrust emails or texts mentioning Leaked.cx - phishing follows breaches. Source: https://haveibeenpwned.com/PwnedWebsites#LeakedCx\n\n#LeakedCx #LeakedCxBreach #DataBreach #Cybersecurity #DataPrivacy #IdentityTheft #PrivacyAlert #TOSMonitor",
+      "source_type": "breach",
+      "post_source": "posts/breaches/2026-12-28_breach_leaked-cx_post.json",
+      "slide_folder": "2026-12-28_breach_leaked-cx",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-28_breach_leaked-cx/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-28_breach_leaked-cx/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-28_breach_leaked-cx/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-28_breach_leaked-cx/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-28_breach_leaked-cx/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-28_breach_leaked-cx/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "priority": 100,
+      "instagram_caption": "🔖 Save this, and send it to anyone who might be affected.\n\nLeaked.cx has a confirmed data breach on record with Have I Been Pwned (listed 2026-12-28). 327,296 email addresses were in the leaked data. Exposed data includes email addresses, geographic locations, passwords, private messages, usernames. If you have an account, here is what to do: Change your Leaked.cx password and any reused elsewhere. Turn on two-factor authentication for this account. Distrust emails or texts mentioning Leaked.cx - phishing follows breaches. Source: https://haveibeenpwned.com/PwnedWebsites#LeakedCx\n\n#LeakedCx #LeakedCxBreach #DataBreach #Cybersecurity #DataPrivacy #IdentityTheft #PrivacyAlert #TOSMonitor",
+      "caption_sha256": "8c0dfeb13fea7e86a9a3117882c96927d5a5a7fe8e06d279b7e64e57b7c470f4",
+      "published": false,
+      "publishable": false,
+      "status": "requires_review",
+      "instagram_status": "requires_review",
+      "site_status": "requires_review",
+      "post_days": "any",
+      "eligible_today": false
+    },
+    {
       "id": "2026-09-01_two-minute-fix_2026-08-23_amazon-privacy",
       "date": "2026-09-01",
       "app": "Amazon",
@@ -9694,7 +9778,7 @@
       "eligible_today": false
     }
   ],
-  "total": 117,
+  "total": 118,
   "queued_count": 4,
   "published_count": 87,
   "baseline_count": 6,
