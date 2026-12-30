@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-30T22:08:21Z",
+  "generated_at": "2026-12-30T22:15:16Z",
   "post_date": "2026-12-30",
   "posts": [
     {
@@ -485,6 +485,7 @@
       ],
       "caption_rendered": "Snapchat just agreed to major rule changes, and they aren't only about teens.\n\nSnap settled with 38 attorneys general over claims it hooked young users and misled the public about safety. It will pay about $337 million, and up to $500 million if more states join. Snap admits no wrongdoing.\n\nThe headlines are about teen time limits: 90 minutes a day by default, and most of the app closed from midnight to 6 a.m. Those are due around August 2027. Messaging stays open.\n\nThe part most people will miss is age checks. To know who gets the teen rules, Snap has to work out who is a teen, and the birthday you typed at sign-up won't be enough. By February 2028 it must run an age check on every user in the states that signed, adults included. That could mean an ID check, a face scan that estimates age, or Snap's own method.\n\nThe deal says data collected only for age checks must be deleted once your age is settled. If you're wrongly labeled a minor, Snap has to offer an appeal.\n\nAlso changing: teen chats will be kept for at least 7 days by default, up from 24 hours. Teens and parents can change that.\n\nEach state's court still has to approve the deal, and states that didn't sign, including Texas and Florida, aren't covered.\n\nWould you scan your face to keep using Snapchat?\n\nSources: Snap Inc. Form 8-K (Dec 30, 2026); Connecticut and Washington Attorneys General (Dec 30, 2026); PPC Land's review of the settlement agreement (Dec 30, 2026).\n\n#snapchat #privacy #dataprivacy #tosmonitor #ageverification #onlinesafety #parenting #technews",
       "cover_query": "face scan smartphone",
+      "breaking": true,
       "source_type": "manual",
       "post_source": "posts/manual/snapchat-age-check-settlement_post.json",
       "approved": true,
@@ -517,13 +518,12 @@
       "instagram_caption": "🔖 Worth saving. 📤 Worth sending to anyone who uses Snapchat.\n\nSnapchat just agreed to major rule changes, and they aren't only about teens.\n\nSnap settled with 38 attorneys general over claims it hooked young users and misled the public about safety. It will pay about $337 million, and up to $500 million if more states join. Snap admits no wrongdoing.\n\nThe headlines are about teen time limits: 90 minutes a day by default, and most of the app closed from midnight to 6 a.m. Those are due around August 2027. Messaging stays open.\n\nThe part most people will miss is age checks. To know who gets the teen rules, Snap has to work out who is a teen, and the birthday you typed at sign-up won't be enough. By February 2028 it must run an age check on every user in the states that signed, adults included. That could mean an ID check, a face scan that estimates age, or Snap's own method.\n\nThe deal says data collected only for age checks must be deleted once your age is settled. If you're wrongly labeled a minor, Snap has to offer an appeal.\n\nAlso changing: teen chats will be kept for at least 7 days by default, up from 24 hours. Teens and parents can change that.\n\nEach state's court still has to approve the deal, and states that didn't sign, including Texas and Florida, aren't covered.\n\nWould you scan your face to keep using Snapchat?\n\nSources: Snap Inc. Form 8-K (Dec 30, 2026); Connecticut and Washington Attorneys General (Dec 30, 2026); PPC Land's review of the settlement agreement (Dec 30, 2026).\n\n#snapchat #privacy #dataprivacy #tosmonitor #ageverification #onlinesafety #parenting #technews",
       "caption_sha256": "dcb80a441410bb15549aefb47309960dd2b0a88cbe142d1f848002bf543e0787",
       "published": false,
-      "publishable": false,
-      "status": "held",
-      "instagram_status": "held",
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
       "site_status": "approved",
-      "hold_reason": "app_cooldown:last_published_2026-12-28",
       "post_days": "any",
-      "eligible_today": false
+      "eligible_today": true
     },
     {
       "id": "2026-11-02_flock-safety-court-ruling",
@@ -10011,11 +10011,11 @@
     }
   ],
   "total": 121,
-  "queued_count": 2,
+  "queued_count": 3,
   "published_count": 89,
   "baseline_count": 6,
-  "held_count": 1,
+  "held_count": 0,
   "expired_count": 4,
   "cancelled_count": 11,
-  "eligible_today_count": 0
+  "eligible_today_count": 1
 }
