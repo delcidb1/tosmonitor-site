@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-30T13:35:45Z",
+  "generated_at": "2026-12-30T16:35:46Z",
   "post_date": "2026-12-30",
   "posts": [
     {
@@ -6850,13 +6850,16 @@
       "priority": 100,
       "instagram_caption": "📤 Know someone who could be affected? Send them this. 🔖 Save it for later.\n\nStanley Black & Decker has a confirmed data breach on record with Have I Been Pwned (listed 2026-12-23). 4,571,203 email addresses were in the leaked data. Exposed data includes email addresses, names, phone numbers, physical addresses, support tickets. If you have an account, here is what to do: Turn on two-factor authentication for this account. Distrust emails or texts mentioning Stanley Black & Decker - phishing follows breaches. Check haveibeenpwned.com for your own email address. Source: https://haveibeenpwned.com/PwnedWebsites#StanleyBlackAndDecker\n\n#StanleyBlackDecker #StanleyBlackDeckerBreach #DataBreach #Cybersecurity #DataPrivacy #IdentityTheft #PrivacyAlert #TOSMonitor",
       "caption_sha256": "7757cd3d8c5e32726c0d15d97cfd4f398b6d09c4cf8f781428a4e5f1cd25edd7",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2026-12-30T14:04:21Z",
+      "instagram_post_id": "18184544659452345",
+      "instagram_permalink": "https://www.instagram.com/p/Dhk0vW0IEE3/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-12-24_breach_avant",
@@ -9602,7 +9605,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-12-24_clause-really-means_2026-12-12_telegram-privacy",
@@ -9854,11 +9857,11 @@
     }
   ],
   "total": 119,
-  "queued_count": 3,
-  "published_count": 88,
+  "queued_count": 2,
+  "published_count": 89,
   "baseline_count": 6,
   "held_count": 0,
   "expired_count": 4,
   "cancelled_count": 11,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
