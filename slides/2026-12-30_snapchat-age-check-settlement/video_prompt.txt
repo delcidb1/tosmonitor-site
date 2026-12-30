@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Snapchat)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Snapchat will have to check your age. Adults too.. Snap settled with 38 attorneys general over teen safety, for $337M and up to $500M By February 2028, it must age-check every user in the states that signed, adults included Your sign-up birthday won't be enough. Options include an ID check or a face-scan estimate Data collected only for age checks must be deleted once your age is settled Teens get a 90-minute daily limit and a midnight to 6 a.m. block. Messaging stays open Teen chats will be kept at least 7 days by default, up from 24 hours Our verdict: important. Protecting teens means working out who is one, so everyone gets checked. The deletion rule is a real safeguard. What matters now is which method Snap picks and who runs it. Courts still have to approve the deal. Full breakdown in the carousel - follow at tos underscore monitor for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #FFFC00 accent lighting looks at the
+camera and says: 'Snapchat will have to check your age. Adults too.. Protecting teens means working out who is one, so everyone gets checked. The deletion rule is a real safeguard. What matters now is which method Snap picks and who runs it. Courts still have to approve the deal.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the policy text.

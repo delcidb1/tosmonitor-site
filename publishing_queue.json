@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-30T20:48:20Z",
+  "generated_at": "2026-12-30T22:08:21Z",
   "post_date": "2026-12-30",
   "posts": [
     {
@@ -452,6 +452,76 @@
       "status": "published",
       "instagram_status": "published",
       "site_status": "approved",
+      "post_days": "any",
+      "eligible_today": false
+    },
+    {
+      "id": "2026-12-30_snapchat-age-check-settlement",
+      "date": "2026-12-30",
+      "app": "Snapchat",
+      "doc": "Teen Safety Settlement",
+      "post_type": "tldr",
+      "accent": "#FFFC00",
+      "headline": "Snapchat will have to check your age. Adults too.",
+      "effective": "Settlement announced December 30, 2026",
+      "changes": [
+        "Snap settled with 38 attorneys general over teen safety, for $337M and up to $500M",
+        "By February 2028, it must age-check every user in the states that signed, adults included",
+        "Your sign-up birthday won't be enough. Options include an ID check or a face-scan estimate",
+        "Data collected only for age checks must be deleted once your age is settled",
+        "Teens get a 90-minute daily limit and a midnight to 6 a.m. block. Messaging stays open",
+        "Teen chats will be kept at least 7 days by default, up from 24 hours"
+      ],
+      "verdict": "IMPORTANT",
+      "verdict_text": "Protecting teens means working out who is one, so everyone gets checked. The deletion rule is a real safeguard. What matters now is which method Snap picks and who runs it. Courts still have to approve the deal.",
+      "actions": [
+        "Asked to verify? Read who runs the check and what they keep before you scan",
+        "Wrongly labeled a minor? Snap has to offer you an appeal",
+        "Parents: set up Family Center now. Loosening teen limits will need a linked adult"
+      ],
+      "categories": [
+        "permissions",
+        "data_retention"
+      ],
+      "caption_rendered": "Snapchat just agreed to major rule changes, and they aren't only about teens.\n\nSnap settled with 38 attorneys general over claims it hooked young users and misled the public about safety. It will pay about $337 million, and up to $500 million if more states join. Snap admits no wrongdoing.\n\nThe headlines are about teen time limits: 90 minutes a day by default, and most of the app closed from midnight to 6 a.m. Those are due around August 2027. Messaging stays open.\n\nThe part most people will miss is age checks. To know who gets the teen rules, Snap has to work out who is a teen, and the birthday you typed at sign-up won't be enough. By February 2028 it must run an age check on every user in the states that signed, adults included. That could mean an ID check, a face scan that estimates age, or Snap's own method.\n\nThe deal says data collected only for age checks must be deleted once your age is settled. If you're wrongly labeled a minor, Snap has to offer an appeal.\n\nAlso changing: teen chats will be kept for at least 7 days by default, up from 24 hours. Teens and parents can change that.\n\nEach state's court still has to approve the deal, and states that didn't sign, including Texas and Florida, aren't covered.\n\nWould you scan your face to keep using Snapchat?\n\nSources: Snap Inc. Form 8-K (Dec 30, 2026); Connecticut and Washington Attorneys General (Dec 30, 2026); PPC Land's review of the settlement agreement (Dec 30, 2026).\n\n#snapchat #privacy #dataprivacy #tosmonitor #ageverification #onlinesafety #parenting #technews",
+      "cover_query": "face scan smartphone",
+      "source_type": "manual",
+      "post_source": "posts/manual/snapchat-age-check-settlement_post.json",
+      "approved": true,
+      "publish_to_site": true,
+      "priority": 1,
+      "caption_field": "caption_rendered",
+      "configured_slide_folder": "2026-12-30_snapchat-age-check-settlement",
+      "slide_folder": "2026-12-30_snapchat-age-check-settlement",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-30_snapchat-age-check-settlement/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-30_snapchat-age-check-settlement/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-30_snapchat-age-check-settlement/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-30_snapchat-age-check-settlement/04_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-30_snapchat-age-check-settlement/05_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-30_snapchat-age-check-settlement/06_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-30_snapchat-age-check-settlement/07_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_changes.png",
+        "05_verdict.png",
+        "06_action.png",
+        "07_outro.png"
+      ],
+      "slide_count": 7,
+      "has_slides": true,
+      "media_error": "",
+      "instagram_caption": "🔖 Worth saving. 📤 Worth sending to anyone who uses Snapchat.\n\nSnapchat just agreed to major rule changes, and they aren't only about teens.\n\nSnap settled with 38 attorneys general over claims it hooked young users and misled the public about safety. It will pay about $337 million, and up to $500 million if more states join. Snap admits no wrongdoing.\n\nThe headlines are about teen time limits: 90 minutes a day by default, and most of the app closed from midnight to 6 a.m. Those are due around August 2027. Messaging stays open.\n\nThe part most people will miss is age checks. To know who gets the teen rules, Snap has to work out who is a teen, and the birthday you typed at sign-up won't be enough. By February 2028 it must run an age check on every user in the states that signed, adults included. That could mean an ID check, a face scan that estimates age, or Snap's own method.\n\nThe deal says data collected only for age checks must be deleted once your age is settled. If you're wrongly labeled a minor, Snap has to offer an appeal.\n\nAlso changing: teen chats will be kept for at least 7 days by default, up from 24 hours. Teens and parents can change that.\n\nEach state's court still has to approve the deal, and states that didn't sign, including Texas and Florida, aren't covered.\n\nWould you scan your face to keep using Snapchat?\n\nSources: Snap Inc. Form 8-K (Dec 30, 2026); Connecticut and Washington Attorneys General (Dec 30, 2026); PPC Land's review of the settlement agreement (Dec 30, 2026).\n\n#snapchat #privacy #dataprivacy #tosmonitor #ageverification #onlinesafety #parenting #technews",
+      "caption_sha256": "dcb80a441410bb15549aefb47309960dd2b0a88cbe142d1f848002bf543e0787",
+      "published": false,
+      "publishable": false,
+      "status": "held",
+      "instagram_status": "held",
+      "site_status": "approved",
+      "hold_reason": "app_cooldown:last_published_2026-12-28",
       "post_days": "any",
       "eligible_today": false
     },
@@ -7270,6 +7340,90 @@
       "eligible_today": false
     },
     {
+      "id": "2026-12-30_breach_vail-resorts",
+      "date": "2026-12-30",
+      "app": "Vail Resorts",
+      "doc": "Data Breach",
+      "post_type": "data_breach",
+      "source_doc": "https://haveibeenpwned.com/PwnedWebsites#Vail",
+      "breach_source": "Have I Been Pwned",
+      "breach_record_id": "Vail",
+      "accent": "#E11D48",
+      "effective": "Reported 2026-12-30",
+      "categories": [],
+      "breach_evidence": [
+        "Organisation: Vail Resorts",
+        "Listed by: Have I Been Pwned on 2026-12-30",
+        "Website: vail.com",
+        "Date(s) of breach: 2026-12-01",
+        "People affected: 8,945,406 email addresses were in the leaked data",
+        "Data exposed: Dates of birth, Email addresses, Family members' names, Genders, Income levels, Job titles, Names, Partial credit card data, Phone numbers, Physical addresses, Purchases, Survey results",
+        "Details: In December 2026, ski resort operator Vail Resorts confirmed a data breach . The company had been named by the Inception extortion group, which subsequently published the data on its leak site. The breach exposed 8.9M unique email addresses. Other data varied by individual and included names, contact details, dates of birth, survey responses, Epic Pass purchases and partial credit card data. Some guest records included estimated income bands, whilst employee records included job titles and pay rates. Vail Resorts told staff that \"an unauthorized party accessed a limited portion of our computer systems\"."
+      ],
+      "materiality": "8,945,406 accounts in HIBP",
+      "headline": "Vail Resorts data breach confirmed",
+      "subhead": "What leaked and what to do now",
+      "changes": [
+        "Have I Been Pwned listed a Vail Resorts data breach on 2026-12-30.",
+        "8,945,406 email addresses were in the leaked data.",
+        "Data exposed: Dates of birth, Email addresses, Family members' names, Genders, Income levels, Job titles.",
+        "Breach date(s) on record: 2026-12-01."
+      ],
+      "verdict": "IMPORTANT",
+      "verdict_text": "Sensitive data or a very large number of people are involved. Act now.",
+      "actions": [
+        "Freeze your credit at Equifax, Experian and TransUnion.",
+        "Turn on two-factor authentication for this account.",
+        "Distrust emails or texts mentioning Vail Resorts - phishing follows breaches."
+      ],
+      "caption": "Vail Resorts has a confirmed data breach on record with Have I Been Pwned (listed 2026-12-30). 8,945,406 email addresses were in the leaked data. Exposed data includes dates of birth, email addresses, family members' names, genders, income levels. If you have an account, here is what to do: Freeze your credit at Equifax, Experian and TransUnion. Turn on two-factor authentication for this account. Distrust emails or texts mentioning Vail Resorts - phishing follows breaches. Source: https://haveibeenpwned.com/PwnedWebsites#Vail",
+      "hashtags": [
+        "VailResorts",
+        "VailResortsBreach",
+        "DataBreach",
+        "Cybersecurity",
+        "DataPrivacy",
+        "IdentityTheft",
+        "PrivacyAlert"
+      ],
+      "approved": false,
+      "draft": true,
+      "approval_note": "Deterministic draft (AI step failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiYaAYYoE3zxZ9UCpfnEL'}). Breach posts always need approval - check the source link first.",
+      "caption_rendered": "Vail Resorts has a confirmed data breach on record with Have I Been Pwned (listed 2026-12-30). 8,945,406 email addresses were in the leaked data. Exposed data includes dates of birth, email addresses, family members' names, genders, income levels. If you have an account, here is what to do: Freeze your credit at Equifax, Experian and TransUnion. Turn on two-factor authentication for this account. Distrust emails or texts mentioning Vail Resorts - phishing follows breaches. Source: https://haveibeenpwned.com/PwnedWebsites#Vail\n\n#VailResorts #VailResortsBreach #DataBreach #Cybersecurity #DataPrivacy #IdentityTheft #PrivacyAlert #TOSMonitor",
+      "source_type": "breach",
+      "post_source": "posts/breaches/2026-12-30_breach_vail-resorts_post.json",
+      "slide_folder": "2026-12-30_breach_vail-resorts",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-30_breach_vail-resorts/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-30_breach_vail-resorts/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-30_breach_vail-resorts/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-30_breach_vail-resorts/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-30_breach_vail-resorts/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-30_breach_vail-resorts/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "priority": 100,
+      "instagram_caption": "🔖 Worth saving. 📤 Worth sending to anyone who might be affected.\n\nVail Resorts has a confirmed data breach on record with Have I Been Pwned (listed 2026-12-30). 8,945,406 email addresses were in the leaked data. Exposed data includes dates of birth, email addresses, family members' names, genders, income levels. If you have an account, here is what to do: Freeze your credit at Equifax, Experian and TransUnion. Turn on two-factor authentication for this account. Distrust emails or texts mentioning Vail Resorts - phishing follows breaches. Source: https://haveibeenpwned.com/PwnedWebsites#Vail\n\n#VailResorts #VailResortsBreach #DataBreach #Cybersecurity #DataPrivacy #IdentityTheft #PrivacyAlert #TOSMonitor",
+      "caption_sha256": "8de595759b00bcacaf12202121fb2395074fb534a413f1ddd71630300302525a",
+      "published": false,
+      "publishable": false,
+      "status": "requires_review",
+      "instagram_status": "requires_review",
+      "site_status": "requires_review",
+      "post_days": "any",
+      "eligible_today": false
+    },
+    {
       "id": "2026-09-01_two-minute-fix_2026-08-23_amazon-privacy",
       "date": "2026-09-01",
       "app": "Amazon",
@@ -9856,11 +10010,11 @@
       "eligible_today": false
     }
   ],
-  "total": 119,
+  "total": 121,
   "queued_count": 2,
   "published_count": 89,
   "baseline_count": 6,
-  "held_count": 0,
+  "held_count": 1,
   "expired_count": 4,
   "cancelled_count": 11,
   "eligible_today_count": 0

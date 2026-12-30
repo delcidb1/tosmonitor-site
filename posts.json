@@ -1,5 +1,54 @@
 [
   {
+    "id": "2026-12-30_snapchat-age-check-settlement",
+    "app": "Snapchat",
+    "doc": "Teen Safety Settlement",
+    "post_type": "tldr",
+    "accent": "#FFFC00",
+    "headline": "Snapchat will have to check your age. Adults too.",
+    "effective": "Settlement announced December 30, 2026",
+    "changes": [
+      "Snap settled with 38 attorneys general over teen safety, for $337M and up to $500M",
+      "By February 2028, it must age-check every user in the states that signed, adults included",
+      "Your sign-up birthday won't be enough. Options include an ID check or a face-scan estimate",
+      "Data collected only for age checks must be deleted once your age is settled",
+      "Teens get a 90-minute daily limit and a midnight to 6 a.m. block. Messaging stays open",
+      "Teen chats will be kept at least 7 days by default, up from 24 hours"
+    ],
+    "verdict": "IMPORTANT",
+    "verdict_text": "Protecting teens means working out who is one, so everyone gets checked. The deletion rule is a real safeguard. What matters now is which method Snap picks and who runs it. Courts still have to approve the deal.",
+    "actions": [
+      "Asked to verify? Read who runs the check and what they keep before you scan",
+      "Wrongly labeled a minor? Snap has to offer you an appeal",
+      "Parents: set up Family Center now. Loosening teen limits will need a linked adult"
+    ],
+    "categories": [
+      "permissions",
+      "data_retention"
+    ],
+    "date": "2026-12-30",
+    "slide_folder": "2026-12-30_snapchat-age-check-settlement",
+    "slide_count": 7,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_changes.png",
+      "05_verdict.png",
+      "06_action.png",
+      "07_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/manual/snapchat-age-check-settlement_post.json",
+    "effective_date": "2026-12-30",
+    "site_status": "approved",
+    "instagram_status": "held",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
     "id": "2026-12-26_privacy-receipt_2026-11-24_discord-privacy",
     "app": "Discord",
     "doc": "Privacy Receipt",
