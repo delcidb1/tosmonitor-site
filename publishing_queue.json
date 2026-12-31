@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-31T00:59:35Z",
-  "post_date": "2026-12-30",
+  "generated_at": "2026-12-31T13:24:05Z",
+  "post_date": "2026-12-31",
   "posts": [
     {
       "app": "Flock Safety",
@@ -9759,7 +9759,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "waiting_reason": "one_post_per_day"
     },
     {
       "id": "2026-12-24_clause-really-means_2026-12-12_telegram-privacy",
