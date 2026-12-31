@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-31T20:56:58Z",
+  "generated_at": "2026-12-31T20:59:19Z",
   "post_date": "2026-12-31",
   "posts": [
     {
@@ -10011,9 +10011,86 @@
       "site_status": "requires_review",
       "post_days": "any",
       "eligible_today": false
+    },
+    {
+      "id": "2026-12-31_clause-really-means_2026-12-05_uber-privacy-drivers",
+      "date": "2026-12-31",
+      "effective": "Updated December 31, 2026",
+      "app": "Uber",
+      "doc": "What This Clause Really Means",
+      "post_type": "series",
+      "accent": "#000000",
+      "categories": [
+        {
+          "tag": "ai_training",
+          "explanation": "The updated notice explicitly lists trip recordings as a data input for research and development, including training machine learning models used to enable Uber's services."
+        },
+        {
+          "tag": "permissions",
+          "explanation": "New data types are now collected from drivers, including health coverage information, vehicle battery range, vehicle capacity, and driver trip preferences, expanding the scope of data Uber gathers from workers."
+        },
+        {
+          "tag": "third_party_sharing",
+          "explanation": "Vehicle rental companies are newly named as a source from which Uber may receive driver data, alongside existing fleet transportation companies."
+        }
+      ],
+      "source_doc": "TOSMonitor series based on a monitored policy · 2026-12-05_uber-privacy-drivers",
+      "source_post_id": "2026-12-05_uber-privacy-drivers",
+      "series_id": "clause-really-means",
+      "series_title": "What This Clause Really Means",
+      "approved": false,
+      "publish_to_site": false,
+      "priority": 300,
+      "draft": true,
+      "headline": "What Uber's policy change really means",
+      "subhead": "Plain English for the part most people would otherwise skip.",
+      "changes": [
+        "Uber now collects health coverage info, vehicle battery range, and trip preferences from drivers.",
+        "Trip recordings (Record My Ride video/audio) now explicitly feed safety, support, legal, and R&D uses.",
+        "Matching and pricing sections now explicitly name personal data inputs, including prior negative experiences."
+      ],
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "More data types are collected and more uses are named explicitly, including AI/ML training and expanded matching inputs. No new third-party sale disclosed.",
+      "actions": [
+        "Review your in-app privacy settings and opt-out options under Section III.",
+        "Check whether Record My Ride is enabled and understand when recordings are accessed.",
+        "If you work in EEA, UK, or Switzerland, confirm which asterisked data uses are restricted for you."
+      ],
+      "caption_rendered": "WHAT THIS CLAUSE REALLY MEANS · Uber\n\nUber updated its Driver privacy policy\n\nIn plain English:\n• Uber now collects health coverage info, vehicle battery range, and trip preferences from drivers.\n• Trip recordings (Record My Ride video/audio) now explicitly feed safety, support, legal, and R&D uses.\n• Matching and pricing sections now explicitly name personal data inputs, including prior negative experiences.\n\nRead the source policy before making account decisions.\n\n#PrivacyExplained #TermsOfService #DataPrivacy #ConsumerRights #TOSMonitor",
+      "source_type": "evergreen",
+      "post_source": "posts/evergreen/2026-12-31_clause-really-means_2026-12-05_uber-privacy-drivers_post.json",
+      "slide_folder": "2026-12-31_clause-really-means_2026-12-05_uber-privacy-drivers",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-31_clause-really-means_2026-12-05_uber-privacy-drivers/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-31_clause-really-means_2026-12-05_uber-privacy-drivers/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-31_clause-really-means_2026-12-05_uber-privacy-drivers/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-31_clause-really-means_2026-12-05_uber-privacy-drivers/04_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-31_clause-really-means_2026-12-05_uber-privacy-drivers/05_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-31_clause-really-means_2026-12-05_uber-privacy-drivers/06_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_verdict.png",
+        "05_action.png",
+        "06_outro.png"
+      ],
+      "slide_count": 6,
+      "has_slides": true,
+      "media_error": "",
+      "instagram_caption": "🔖 Worth saving. 📤 Worth sending to anyone who uses Uber.\n\nWHAT THIS CLAUSE REALLY MEANS · Uber\n\nUber updated its Driver privacy policy\n\nIn plain English:\n• Uber now collects health coverage info, vehicle battery range, and trip preferences from drivers.\n• Trip recordings (Record My Ride video/audio) now explicitly feed safety, support, legal, and R&D uses.\n• Matching and pricing sections now explicitly name personal data inputs, including prior negative experiences.\n\nRead the source policy before making account decisions.\n\n#PrivacyExplained #TermsOfService #DataPrivacy #ConsumerRights #TOSMonitor",
+      "caption_sha256": "8b193a3fd8003509b4c5e1359de98bb9b01e65fed747df0ebe3c105df5721aaa",
+      "published": false,
+      "publishable": false,
+      "status": "requires_review",
+      "instagram_status": "requires_review",
+      "site_status": "requires_review",
+      "post_days": "any",
+      "eligible_today": false
     }
   ],
-  "total": 121,
+  "total": 122,
   "queued_count": 2,
   "published_count": 90,
   "baseline_count": 6,
