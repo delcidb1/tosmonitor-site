@@ -1,5 +1,53 @@
 [
   {
+    "id": "2026-12-31_breach_funko",
+    "app": "Funko",
+    "doc": "Data Breach",
+    "post_type": "data_breach",
+    "accent": "#E11D48",
+    "headline": "Funko customer data was stolen",
+    "subhead": "What was taken and what to do now",
+    "effective": "Theft confirmed December 24, 2026",
+    "changes": [
+      "Someone got into Funko's order management system and took customer data",
+      "May include your name, email, phone, shipping and billing addresses, and order history",
+      "Customer service messages may be included too, along with any attachments you sent",
+      "Card type and last 4 digits may be exposed, plus the expiration date if you saved a card",
+      "Funko says full card numbers, security codes and passwords were not taken",
+      "Funko says it contained the breach on December 24 and took the affected systems offline"
+    ],
+    "verdict": "WORTH_KNOWING",
+    "verdict_text": "No passwords or full card numbers, per Funko. But a scammer who knows your address and what you ordered can write a very convincing fake. Funko's notice doesn't say how many people are affected.",
+    "actions": [
+      "Be wary of delivery, refund or payment messages that mention a Funko order",
+      "Never share card details or passwords by text, email or phone. Funko says it won't ask",
+      "Think back on what you sent customer service. Attachments may have been taken"
+    ],
+    "categories": [],
+    "source_doc": "https://frenchbreaches.com/en/blog/funko-pop-cyberattack-customer-data-leak",
+    "date": "2026-12-31",
+    "slide_folder": "2026-12-31_breach_funko",
+    "slide_count": 7,
+    "has_slides": true,
+    "media_files": [
+      "01_hook.png",
+      "02_changes.png",
+      "03_changes.png",
+      "04_changes.png",
+      "05_verdict.png",
+      "06_action.png",
+      "07_outro.png"
+    ],
+    "published": false,
+    "post_source": "posts/breaches/2026-12-31_breach_funko_post.json",
+    "effective_date": "2026-12-31",
+    "site_status": "approved",
+    "instagram_status": "queued",
+    "instagram_permalink": "",
+    "instagram_post_id": "",
+    "published_at": ""
+  },
+  {
     "id": "2026-12-30_snapchat-age-check-settlement",
     "app": "Snapchat",
     "doc": "Teen Safety Settlement",

@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2027-01-01T01:21:13Z",
+  "generated_at": "2027-01-01T02:51:52Z",
   "post_date": "2026-12-31",
   "posts": [
     {
@@ -7427,6 +7427,84 @@
       "eligible_today": false
     },
     {
+      "id": "2026-12-31_breach_funko",
+      "date": "2026-12-31",
+      "app": "Funko",
+      "doc": "Data Breach",
+      "post_type": "data_breach",
+      "source_doc": "https://frenchbreaches.com/en/blog/funko-pop-cyberattack-customer-data-leak",
+      "breach_source": "Funko customer notice",
+      "accent": "#E11D48",
+      "effective": "Theft confirmed December 24, 2026",
+      "categories": [],
+      "headline": "Funko customer data was stolen",
+      "subhead": "What was taken and what to do now",
+      "changes": [
+        "Someone got into Funko's order management system and took customer data",
+        "May include your name, email, phone, shipping and billing addresses, and order history",
+        "Customer service messages may be included too, along with any attachments you sent",
+        "Card type and last 4 digits may be exposed, plus the expiration date if you saved a card",
+        "Funko says full card numbers, security codes and passwords were not taken",
+        "Funko says it contained the breach on December 24 and took the affected systems offline"
+      ],
+      "verdict": "WORTH_KNOWING",
+      "verdict_text": "No passwords or full card numbers, per Funko. But a scammer who knows your address and what you ordered can write a very convincing fake. Funko's notice doesn't say how many people are affected.",
+      "actions": [
+        "Be wary of delivery, refund or payment messages that mention a Funko order",
+        "Never share card details or passwords by text, email or phone. Funko says it won't ask",
+        "Think back on what you sent customer service. Attachments may have been taken"
+      ],
+      "hashtags": [
+        "Funko",
+        "FunkoPop",
+        "DataBreach",
+        "Cybersecurity",
+        "DataPrivacy",
+        "PhishingScam",
+        "PrivacyAlert"
+      ],
+      "caption": "Funko is telling customers that someone broke into its order management system and took customer data. It spotted suspicious activity on December 22 and confirmed the theft on December 24.\n\nWhat may have been taken:\n• Name, email and phone number\n• Shipping and billing addresses\n• Customer number and order history\n• Customer service messages, including any attachments you sent\n• Card type and last four digits, plus the expiration date if you saved a card to your account\n\nFunko says full card numbers, security codes and passwords were not taken.\n\nThe risk to watch for is a convincing fake. A scammer who knows your name, address and what you ordered can write a very believable \"problem with your delivery\" or \"refund\" message. Funko says it will never ask for full card details or passwords by text, email or phone.\n\nThe customer notice doesn't say how many people are affected or how the intruder got in.\n\nDid you get the email?\n\nSources: Funko customer notice (December 2026); FrenchBreaches (Dec 30, 2026).",
+      "caption_rendered": "Funko is telling customers that someone broke into its order management system and took customer data. It spotted suspicious activity on December 22 and confirmed the theft on December 24.\n\nWhat may have been taken:\n• Name, email and phone number\n• Shipping and billing addresses\n• Customer number and order history\n• Customer service messages, including any attachments you sent\n• Card type and last four digits, plus the expiration date if you saved a card to your account\n\nFunko says full card numbers, security codes and passwords were not taken.\n\nThe risk to watch for is a convincing fake. A scammer who knows your name, address and what you ordered can write a very believable \"problem with your delivery\" or \"refund\" message. Funko says it will never ask for full card details or passwords by text, email or phone.\n\nThe customer notice doesn't say how many people are affected or how the intruder got in.\n\nDid you get the email?\n\nSources: Funko customer notice (December 2026); FrenchBreaches (Dec 30, 2026).\n\n#Funko #FunkoPop #DataBreach #Cybersecurity #DataPrivacy #PhishingScam #PrivacyAlert #TOSMonitor",
+      "cover_image": "slides/2026-11-12_temu-privacy/_cover_bg.jpg",
+      "approved": true,
+      "draft": false,
+      "source_type": "breach",
+      "post_source": "posts/breaches/2026-12-31_breach_funko_post.json",
+      "slide_folder": "2026-12-31_breach_funko",
+      "media_urls": [
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-31_breach_funko/01_hook.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-31_breach_funko/02_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-31_breach_funko/03_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-31_breach_funko/04_changes.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-31_breach_funko/05_verdict.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-31_breach_funko/06_action.png",
+        "https://raw.githubusercontent.com/delcidb1/tosmonitor-site/main/slides/2026-12-31_breach_funko/07_outro.png"
+      ],
+      "media_files": [
+        "01_hook.png",
+        "02_changes.png",
+        "03_changes.png",
+        "04_changes.png",
+        "05_verdict.png",
+        "06_action.png",
+        "07_outro.png"
+      ],
+      "slide_count": 7,
+      "has_slides": true,
+      "media_error": "",
+      "priority": 100,
+      "instagram_caption": "📤 Know someone who could be affected? Send them this. 🔖 Save it for later.\n\nFunko is telling customers that someone broke into its order management system and took customer data. It spotted suspicious activity on December 22 and confirmed the theft on December 24.\n\nWhat may have been taken:\n• Name, email and phone number\n• Shipping and billing addresses\n• Customer number and order history\n• Customer service messages, including any attachments you sent\n• Card type and last four digits, plus the expiration date if you saved a card to your account\n\nFunko says full card numbers, security codes and passwords were not taken.\n\nThe risk to watch for is a convincing fake. A scammer who knows your name, address and what you ordered can write a very believable \"problem with your delivery\" or \"refund\" message. Funko says it will never ask for full card details or passwords by text, email or phone.\n\nThe customer notice doesn't say how many people are affected or how the intruder got in.\n\nDid you get the email?\n\nSources: Funko customer notice (December 2026); FrenchBreaches (Dec 30, 2026).\n\n#Funko #FunkoPop #DataBreach #Cybersecurity #DataPrivacy #PhishingScam #PrivacyAlert #TOSMonitor",
+      "caption_sha256": "c62b14aacc5243fcf842bfd976a35f2e944c50dab47027bef516e1d165ebfe51",
+      "published": false,
+      "publishable": true,
+      "status": "queued",
+      "instagram_status": "queued",
+      "site_status": "approved",
+      "post_days": "any",
+      "eligible_today": false,
+      "waiting_reason": "already_posted_today"
+    },
+    {
       "id": "2026-09-01_two-minute-fix_2026-08-23_amazon-privacy",
       "date": "2026-09-01",
       "app": "Amazon",
@@ -10090,8 +10168,8 @@
       "eligible_today": false
     }
   ],
-  "total": 122,
-  "queued_count": 2,
+  "total": 123,
+  "queued_count": 3,
   "published_count": 90,
   "baseline_count": 6,
   "held_count": 0,

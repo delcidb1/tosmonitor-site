@@ -1,0 +1,25 @@
+VIDEO SCRIPT + PROMPTS for this post (Funko)
+=====================================================
+
+--- SPOKEN SCRIPT (paste into HeyGen or read as voiceover) ---
+
+Funko customer data was stolen. Someone got into Funko's order management system and took customer data May include your name, email, phone, shipping and billing addresses, and order history Customer service messages may be included too, along with any attachments you sent Card type and last 4 digits may be exposed, plus the expiration date if you saved a card Funko says full card numbers, security codes and passwords were not taken Funko says it contained the breach on December 24 and took the affected systems offline Our verdict: worth knowing. No passwords or full card numbers, per Funko. But a scammer who knows your address and what you ordered can write a very convincing fake. Funko's notice doesn't say how many people are affected. Full breakdown in the carousel - follow at tos underscore monitor for the next change.
+
+--- OPTION A: HeyGen (recommended - free: 3 videos/month) ---
+1. heygen.com -> Create video -> AI Avatar
+2. Pick a presenter, paste the script above
+3. Portrait 9:16 for Reels. Generate, download, post.
+
+--- OPTION B: Gemini / Veo (short cinematic clip, ~8s) ---
+Paste this prompt into Gemini:
+
+"A friendly tech news presenter in a modern studio with dark navy
+background and #E11D48 accent lighting looks at the
+camera and says: 'Funko customer data was stolen. No passwords or full card numbers, per Funko. But a scammer who knows your address and what you ordered can write a very convincing fake. Funko's notice doesn't say how many people are affected.'
+Clean lighting, vertical 9:16 format, professional but approachable."
+
+--- OPTION C: Voiceover Reel (no AI person) ---
+Record yourself (or a TTS voice) reading the spoken script over the
+slide images in CapCut. Export 9:16, no watermark.
+
+Review before publishing: verify every claim against the diff.
