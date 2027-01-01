@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "generated_at": "2027-01-01T02:51:52Z",
-  "post_date": "2026-12-31",
+  "generated_at": "2027-01-01T13:24:15Z",
+  "post_date": "2027-01-01",
   "posts": [
     {
       "app": "Flock Safety",
@@ -7501,8 +7501,7 @@
       "instagram_status": "queued",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "eligible_today": true
     },
     {
       "id": "2026-09-01_two-minute-fix_2026-08-23_amazon-privacy",
@@ -9840,7 +9839,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "already_posted_today"
+      "waiting_reason": "one_post_per_day"
     },
     {
       "id": "2026-12-24_clause-really-means_2026-12-12_telegram-privacy",
@@ -10175,5 +10174,5 @@
   "held_count": 0,
   "expired_count": 4,
   "cancelled_count": 11,
-  "eligible_today_count": 0
+  "eligible_today_count": 1
 }
