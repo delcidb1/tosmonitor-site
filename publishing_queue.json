@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2027-01-01T13:36:05Z",
+  "generated_at": "2027-01-01T16:35:37Z",
   "post_date": "2027-01-01",
   "posts": [
     {
@@ -7495,13 +7495,16 @@
       "priority": 100,
       "instagram_caption": "📤 Know someone who could be affected? Send them this. 🔖 Save it for later.\n\nFunko is telling customers that someone broke into its order management system and took customer data. It spotted suspicious activity on December 22 and confirmed the theft on December 24.\n\nWhat may have been taken:\n• Name, email and phone number\n• Shipping and billing addresses\n• Customer number and order history\n• Customer service messages, including any attachments you sent\n• Card type and last four digits, plus the expiration date if you saved a card to your account\n\nFunko says full card numbers, security codes and passwords were not taken.\n\nThe risk to watch for is a convincing fake. A scammer who knows your name, address and what you ordered can write a very believable \"problem with your delivery\" or \"refund\" message. Funko says it will never ask for full card details or passwords by text, email or phone.\n\nThe customer notice doesn't say how many people are affected or how the intruder got in.\n\nDid you get the email?\n\nSources: Funko customer notice (December 2026); FrenchBreaches (Dec 30, 2026).\n\n#Funko #FunkoPop #DataBreach #Cybersecurity #DataPrivacy #PhishingScam #PrivacyAlert #TOSMonitor",
       "caption_sha256": "c62b14aacc5243fcf842bfd976a35f2e944c50dab47027bef516e1d165ebfe51",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2027-01-01T14:02:47Z",
+      "instagram_post_id": "18126778216971899",
+      "instagram_permalink": "https://www.instagram.com/p/Dhp-KKNo_xn/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": "any",
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-09-01_two-minute-fix_2026-08-23_amazon-privacy",
@@ -9839,7 +9842,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-12-24_clause-really-means_2026-12-12_telegram-privacy",
@@ -10168,11 +10171,11 @@
     }
   ],
   "total": 123,
-  "queued_count": 3,
-  "published_count": 90,
+  "queued_count": 2,
+  "published_count": 91,
   "baseline_count": 6,
   "held_count": 0,
   "expired_count": 4,
   "cancelled_count": 11,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
