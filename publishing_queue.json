@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2027-01-02T13:36:06Z",
+  "generated_at": "2027-01-02T16:35:37Z",
   "post_date": "2027-01-02",
   "posts": [
     {
@@ -1001,15 +1001,18 @@
       "media_error": "",
       "instagram_caption": "🔖 Save this for later, and send it to someone who uses Discord.\n\nPRIVACY RECEIPT · Discord\n\nThe receipt you never get after using Discord. Straight from its current privacy policy (effective Dec 15, 2026):\n\n🧾 Game you're playing (collected): While Discord runs it can log limited device info, like the game you're playing, plus IP, OS and mic and camera settings.\n🧾 Posts in big servers (AI training): Content in larger spaces may be used to develop and power Discord's services, including the models it builds.\n🧾 Your ID or selfie (kept): Outside vendors check it and must delete it. Discord keeps your age group and a log of how you confirmed it.\n🧾 Your messages (kept): No fixed retention period. Kept until Discord decides it's no longer needed.\n🧾 Data from others (collected): Advertisers and third-party data providers may send Discord demographic and engagement data about you.\n\nWhat you can do:\n1. User Settings > Data & Privacy > turn on \"Limit our ability to use your data to improve our services.\"\n2. Same page: request a copy of your data to see what Discord holds on you.\n3. Delete old messages before you leave a server. Once you lose access, you can't.\n\nSave this receipt and check it against your own settings.\n\n#PrivacyReceipt #DataPrivacy #KnowYourData #Discord #TOSMonitor",
       "caption_sha256": "0fdf8c0642b4f288fb7d7640102b85a613beead9f026a26585cc12d9df41866c",
-      "published": false,
-      "publishable": true,
-      "status": "queued",
-      "instagram_status": "queued",
+      "published": true,
+      "published_at": "2027-01-02T14:05:40Z",
+      "instagram_post_id": "18114316898253280",
+      "instagram_permalink": "https://www.instagram.com/p/DhsjRp4m2yZ/",
+      "publishable": false,
+      "status": "published",
+      "instagram_status": "published",
       "site_status": "approved",
       "post_days": [
         "Saturday"
       ],
-      "eligible_today": true
+      "eligible_today": false
     },
     {
       "id": "2026-11-02_google-privacy-gmail-ads",
@@ -9842,7 +9845,7 @@
       "site_status": "approved",
       "post_days": "any",
       "eligible_today": false,
-      "waiting_reason": "one_post_per_day"
+      "waiting_reason": "already_posted_today"
     },
     {
       "id": "2026-12-24_clause-really-means_2026-12-12_telegram-privacy",
@@ -10171,11 +10174,11 @@
     }
   ],
   "total": 123,
-  "queued_count": 2,
-  "published_count": 91,
+  "queued_count": 1,
+  "published_count": 92,
   "baseline_count": 6,
   "held_count": 0,
   "expired_count": 4,
   "cancelled_count": 11,
-  "eligible_today_count": 1
+  "eligible_today_count": 0
 }
